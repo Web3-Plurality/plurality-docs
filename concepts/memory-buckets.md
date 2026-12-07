@@ -53,7 +53,7 @@ No. Smart Profiles were Plurality's earlier product. Memory buckets grew out of 
 
 ### How do I create one?
 
-Open Memory Studio and click **Create memory**, or ask a connected agent to call `create_memory_bucket`. Step by step: [Create a memory bucket](../how-to/create-a-memory-bucket.md).
+Open Memory Studio and click **Create Memory**, or ask a connected agent to call `create_memory_bucket`. Step by step: [Create a memory bucket](../how-to/create-a-memory-bucket.md).
 
 ## Related
 

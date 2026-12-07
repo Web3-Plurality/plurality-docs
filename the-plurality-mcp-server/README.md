@@ -97,9 +97,9 @@ For environments where OAuth is impractical (self-hosted agents, headless deploy
 **To use a PAT:**
 
 1. Generate a token in your Plurality dashboard under \
-   &#xNAN;**`Connect via MCP → Manage MCP Tokens → Create Token`**.
+   &#xNAN;**`Connect via MCP → Manage MCP tokens → Create Token`**.
 
-<figure><img src="../.gitbook/assets/image (6).png" alt="Memory Studio Connect via MCP screen with Manage MCP Tokens and the Create Token button"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (6).png" alt="Memory Studio Connect via MCP screen with Manage MCP tokens and the Create Token button"><figcaption></figcaption></figure>
 
 1. When you click on Create Token, you need to give your token a name and set its expiry. Copy the PAT that gets generated (we show it only once)
 2. In your MCP client's configuration, add an `Authorization` header:

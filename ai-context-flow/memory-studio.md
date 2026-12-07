@@ -14,17 +14,13 @@ Memory Studio is one of the three parts of [AI Context Flow](../user-guides.md),
 
 | Task | What it means |
 | --- | --- |
-| Create buckets | Click **Create memory**, name the bucket (for example _Work_) and add starter context. |
+| Create buckets | Click **Create Memory** in the sidebar, name the bucket (for example _Work_) and add starter context. |
 | Add content | Paste notes, write in the editor, or upload files such as PDFs and docs. |
 | Edit and download | Use the built-in editor to view, format, edit and download any item. |
 | Version history | See which agent or teammate changed a memory and roll back to an earlier version. |
 | Search and filter | Semantic search and filters across everything you have saved. |
 | Share | Give someone viewer or editor access to a bucket. Revoke anytime. |
-| Connect via MCP | Manage MCP tokens under **Connect via MCP → Manage MCP Tokens**. |
-
-{% hint style="warning" %}
-**[verify]** The upload, editor, version history, search and sharing capabilities come from plurality.network/ai-context-flow, not from earlier docs. Confirm the exact menu names in the current Memory Studio UI.
-{% endhint %}
+| Connect via MCP | Click **Connect via MCP** in the sidebar to copy the MCP server URL (`https://app.plurality.network/mcp`) and see the quick setup steps. For a headless agent, click **Manage MCP tokens** in the same window to create a Personal Access Token. |
 
 ## How do I get started?
 
@@ -44,7 +40,7 @@ Not yet. See [supported platforms](https://plurality.network/ai-context-flow/pla
 
 ### Where do I create a Personal Access Token?
 
-In Memory Studio under **Connect via MCP → Manage MCP Tokens → Create Token**. See [Create a Personal Access Token](../how-to/create-a-personal-access-token.md).
+In Memory Studio under **Connect via MCP → Manage MCP tokens → Create Token**. See [Create a Personal Access Token](../how-to/create-a-personal-access-token.md).
 
 ## Related
 

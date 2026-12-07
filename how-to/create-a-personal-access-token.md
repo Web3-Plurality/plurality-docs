@@ -4,7 +4,7 @@ description: 'Create a Plurality Personal Access Token for headless agents, scri
 
 # How to Create a Personal Access Token (PAT)
 
-> **TL;DR** In Memory Studio go to **Connect via MCP → Manage MCP Tokens → Create Token**, name the token and set its expiry, copy it (it is shown only once), and send it as `Authorization: Bearer plur_pat_xxx` from your MCP client.
+> **TL;DR** In Memory Studio go to **Connect via MCP → Manage MCP tokens → Create Token**, name the token and set its expiry, copy it (it is shown only once), and send it as `Authorization: Bearer plur_pat_xxx` from your MCP client.
 
 ## When should I use a PAT instead of OAuth?
 
@@ -12,7 +12,7 @@ Use OAuth for desktop apps and IDEs where a browser window can open. Use a PAT w
 
 ## How do I create one?
 
-1. Open your Plurality dashboard and go to **Connect via MCP → Manage MCP Tokens → Create Token**.
+1. Open your Plurality dashboard and go to **Connect via MCP → Manage MCP tokens → Create Token**.
 2. Give the token a name and set its expiry.
 3. Copy the token that is generated. It is shown only once.
 4. Add it to your MCP client's configuration as a header:
@@ -21,7 +21,7 @@ Use OAuth for desktop apps and IDEs where a browser window can open. Use a PAT w
 Authorization: Bearer plur_pat_xxx
 ```
 
-<figure><img src="../.gitbook/assets/image (6).png" alt="Memory Studio Connect via MCP screen with Manage MCP Tokens and the Create Token button"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (6).png" alt="Memory Studio Connect via MCP screen with Manage MCP tokens and the Create Token button"><figcaption></figcaption></figure>
 
 ## Example configuration
 

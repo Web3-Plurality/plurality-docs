@@ -14,7 +14,7 @@ description: 'Give n8n workflows persistent memory: call the AI Context Flow MCP
 
 #### Setup
 
-1. Create a Personal Access Token in Memory Studio under **Connect via MCP → Manage MCP Tokens → Create Token**. Copy it; it is shown only once.
+1. Create a Personal Access Token in Memory Studio under **Connect via MCP → Manage MCP tokens → Create Token**. Copy it; it is shown only once.
 2. In your n8n workflow, add an MCP client node and point it at `https://app.plurality.network/mcp` with streamable HTTP transport.
 3. Add the header `Authorization: Bearer plur_pat_xxx` with your token.
 4. Choose which Plurality tools the node may call, for example `search_memory` and `save_memory`.

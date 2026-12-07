@@ -14,7 +14,7 @@ description: 'Create a memory bucket, connect ChatGPT, Claude or Cursor through 
 
 #### Step 1: Create your first memory bucket
 
-Open [Memory Studio](https://app.plurality.network/) and click **Create memory** . Give it a name (e.g. _Work_) and add a few starter pieces of context e.g. your role, current projects, anything you'd want a smart assistant to know.
+Open [Memory Studio](https://app.plurality.network/) and click **Create Memory** . Give it a name (e.g. _Work_) and add a few starter pieces of context e.g. your role, current projects, anything you'd want a smart assistant to know.
 
 #### Step 2: Connect to your AI tool
 
