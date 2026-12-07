@@ -9,7 +9,7 @@
 > \
 > You own everything in the bottom layer (your memory buckets).
 
-#### The four layers
+#### The three layers
 
 ```
                     ┌─────────────────────────────────┐
@@ -34,7 +34,7 @@
 
 #### Layer 1 — Memory Buckets (the primitive)
 
-A memory bucket is an encrypted, user-owned container of context. You can have multiple bucket for different parts of your life e.g. work, personal, health, a side project, and each one holds whatever context belongs to that slice of you.
+A memory bucket is an encrypted, user-owned container of context. You can have multiple buckets for different parts of your life e.g. work, personal, health, a side project, and each one holds whatever context belongs to that slice of you.
 
 #### Layer 2a — AI Context Flow (the product)
 

@@ -20,7 +20,7 @@ description: 'Last updated: April, 2026'
 4. Start a new chat. On first use, ChatGPT opens a browser window for OAuth login.
 5. Sign in with your Plurality account. Once authenticated, your memory buckets are available in conversation.
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image.png" alt="ChatGPT settings showing the Plurality Memory app connected through the MCP server URL"><figcaption></figcaption></figure>
 
 #### Verify
 

@@ -7,7 +7,7 @@ metaLinks:
 
 # AI Context Flow
 
-> **TL;DR** AI Context Flow is the product that makes your context useful. It captures what you know and care about, helps you organizes it into memory buckets, lets you control what gets shared, and exposes it to your AI agents through the Plurality MCP Server.
+> **TL;DR** AI Context Flow is the product that makes your context useful. It captures what you know and care about, helps you organize it into memory buckets, lets you control what gets shared, and exposes it to your AI agents through the Plurality MCP Server.
 
 ### What it is
 
@@ -18,7 +18,7 @@ AI Context Flow is the application layer of the Open Context Layer. If memory bu
 * **Memory Studio:** The [dashboard](https://app.plurality.network/) where you can see your memory buckets, edit it, share them with friends, and more. Memory studio is your command center.
 * **Browser Extension:**  The [chrome extension](https://chromewebstore.google.com/detail/ai-context-flow-use-your/cfegfckldnmbdnimjgfamhjnmjpcmgnf) that lets you capture information from any webpage, helps you optimize your prompts with the correct context, and gives you a sidebar that you can open on any website and cross reference the page's content with what you have stored in your memory.&#x20;
 
-Together, these two parts combinedly are what we refer to as the "AI Context Flow".\
+Together, these two parts are what we call "AI Context Flow".\
 \
 See the video below to see what AI Context Flow offers.
 

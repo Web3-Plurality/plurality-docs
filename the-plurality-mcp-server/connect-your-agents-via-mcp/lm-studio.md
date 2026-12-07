@@ -18,7 +18,7 @@ description: 'Last updated: April, 2026'
    * If you don't see it, enable Developer Mode in **Settings → Advanced**.
 2. Click on mcp.json and add the following json
 
-<figure><img src="../../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (7).png" alt="LM Studio Developer tab with mcp.json open for adding the Plurality MCP server"><figcaption></figcaption></figure>
 
 ```json
 {
@@ -26,7 +26,7 @@ description: 'Last updated: April, 2026'
     "plurality-memory": {
       "url": "https://app.plurality.network/mcp",
       "headers": {
-        "Authorization": "Bearer <plur_pat_your-acces-token"
+        "Authorization": "Bearer <plur_pat_your-access-token>"
       }
     }
   }
@@ -34,10 +34,10 @@ description: 'Last updated: April, 2026'
 ```
 
 3. Make sure require authentication is turned on in server settings.\
-   ![](<../../.gitbook/assets/image (8).png>)
+   ![LM Studio server settings with Require Authentication turned on](<../../.gitbook/assets/image (8).png>)
 4. Open a new chat and load a model with tool calling capability. Then on the right side in the program tab, make sure you turn plurality mcp on.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (9).png" alt="LM Studio chat with the Plurality MCP integration switched on in the Program tab"><figcaption></figcaption></figure>
 
 5. Now chat to the model and it will call the plurality mcp tools where necessary.
 
