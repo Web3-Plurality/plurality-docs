@@ -45,7 +45,7 @@ No. The extension inserts context when you ask for it. Over MCP, the AI decides 
 
 ### What happens to my data if I delete my account?
 
-Deleting your account permanently erases your memories, files and account data, except records Plurality is legally required to keep, such as invoices. See the [AI Context Flow FAQ](https://plurality.network/ai-context-flow/).
+Deleting your account permanently erases your memories, files and account data, except records Plurality is legally required to keep, such as invoices. To delete it, open your profile icon in [app.plurality.network](https://app.plurality.network) and go to **Help & Support → Account → Delete Account**. See [Export or delete your data](../how-to/export-or-delete-your-data.md).
 
 ## Related
 
