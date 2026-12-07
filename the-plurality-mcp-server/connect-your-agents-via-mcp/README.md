@@ -24,6 +24,9 @@ Each guide takes about five minutes. Most use OAuth, so there are no API keys to
 | [Lovable](lovable.md)                         | 2 min      | OAuth or PAT |
 | [TypingMind](typingmind.md)                   | 2 min      | PAT          |
 | [OpenClaw](openclaw.md)                       | 5 min      |  PAT         |
+| [Grok and Grok bots](grok.md)                 | 2 min      | OAuth or PAT |
+| [n8n](n8n.md)                                 | 5 min      | PAT          |
+| [Replit](replit.md)                           | 2 min      | OAuth or PAT |
 | [Other MCP clients](other-mcp-clients.md)     | varies     | OAuth or PAT |
 
 > Want to know what's happening under the hood? See The [Plurality MCP Server.](../)
