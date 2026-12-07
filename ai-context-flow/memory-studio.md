@@ -17,7 +17,7 @@ Memory Studio is one of the three parts of [AI Context Flow](../user-guides.md),
 | Create buckets | Click **Create Memory** in the sidebar, name the bucket (for example _Work_) and add starter context. |
 | Add content | Paste notes, write in the editor, or upload files such as PDFs and docs. |
 | Edit and download | Use the built-in editor to view, format, edit and download any item. |
-| Version history | See which agent or teammate changed a memory and roll back to an earlier version. |
+| Version history | See which agent or teammate changed a memory and roll back to an earlier version. Open the memory, click the three dots and choose **Version history**. |
 | Search and filter | Semantic search and filters across everything you have saved. |
 | Share | Give someone viewer or contributor access to a bucket. Revoke anytime. |
 | Connect via MCP | Click **Connect via MCP** in the sidebar to copy the MCP server URL (`https://app.plurality.network/mcp`) and see the quick setup steps. For a headless agent, click **Manage MCP tokens** in the same window to create a Personal Access Token. |

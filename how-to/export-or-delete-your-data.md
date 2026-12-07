@@ -8,11 +8,11 @@ description: 'Export individual Plurality memories as Markdown, delete individua
 
 ## How do I export my memories?
 
-Open a memory in [Memory Studio](https://app.plurality.network) and download it as Markdown. Export works one memory at a time, not for a whole bucket.
+Open a memory in [Memory Studio](https://app.plurality.network), click the three dots and choose **Download as text**. Export works one memory at a time, not for a whole bucket.
 
 ## How do I delete a memory?
 
-Open the item in Memory Studio and delete it. If an agent saved something wrong, you can also restore an earlier version from version history instead of deleting.
+Open the item in Memory Studio and delete it. If an agent saved something wrong, you can also restore an earlier version instead of deleting: click the three dots on the memory and choose **Version history**.
 
 ## How do I delete my account?
 

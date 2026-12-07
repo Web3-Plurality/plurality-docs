@@ -33,12 +33,8 @@ A typical day: the Learn bot researches on its morning schedule and saves summar
 ## How do I keep agents safe and accountable?
 
 * **Scoped connections.** Every agent and token gets its own connection. Cut off one agent without touching the others.
-* **Activity and version history.** See which agent read or changed a bucket and when, and restore an earlier version if an agent saves something wrong.
+* **Version history.** See which agent or teammate changed a memory and when, and restore an earlier version if an agent saves something wrong. Open the memory in Memory Studio, click the three dots and choose **Version history**.
 * **Human gate.** AI Context Flow never posts, sends or pays for you. For agents that do, add an approval step, for example in your task manager.
-
-{% hint style="warning" %}
-**[verify]** The "see which agent read or changed a bucket" activity view comes from the AI workflows marketing page. Confirm it exists in Memory Studio and where.
-{% endhint %}
 
 ## Frequently asked questions
 
