@@ -35,6 +35,7 @@ description: 'Every AI tool that works with Plurality: ChatGPT, Claude, Claude C
 | Perplexity | Yes | Yes |
 | Grok | Yes | Yes |
 | Any other website | Capture content | Yes |
+| Sidebar | Available on all websites | Available on all websites |
 
 Browsers: Chrome, Edge and Brave. Firefox and Safari are not supported. See [Browser extension](../ai-context-flow/browser-extension.md).
 
