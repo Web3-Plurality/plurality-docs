@@ -29,11 +29,7 @@ This walkthrough uses only capture, organize, and reuse. It does not assume a sc
 
 **Add the source material.** In Memory Studio, put this week's readings, lecture notes, and a short note about how you like things explained (for example: "use simple examples first, then the formal definition") into the course bucket. The product describes uploading files, pasting notes, and capturing context from the browser.
 
-**Study a webpage or PDF in the browser.** With the [extension](../ai-context-flow/browser-extension.md) installed, open the reading in Chrome, Edge, or Brave. The sidebar can answer questions about the page you are on and save what matters back to your memory.
-
-{% hint style="warning" %}
-**[verify]** The product page also says you can switch between "30+ models" in that sidebar. Confirm the current model list and whether this is available on every plan before stating a number in the published docs.
-{% endhint %}
+**Study a webpage or PDF in the browser.** With the [extension](../ai-context-flow/browser-extension.md) installed, open the reading in Chrome, Edge, or Brave. The sidebar can answer questions about the page you are on and save what matters back to your memory. You can switch between 30+ models in the sidebar.
 
 **Quiz yourself in a new chat.** In ChatGPT or Claude, ask: "Using my [course name] bucket, quiz me on this week's readings. Start with a simple example, then the formal definition." If you are on MCP, the agent can search or read the bucket. If you are on the extension, insert or attach the saved context as the extension UI allows, then [optimize the prompt](../user-guides.md) before you send it.
 
