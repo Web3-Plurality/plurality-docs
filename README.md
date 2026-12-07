@@ -1,5 +1,5 @@
 ---
-description: 'Docs for Plurality: user-owned memory buckets, the AI Context Flow extension and an MCP server that gives ChatGPT, Claude and Cursor your context.'
+description: 'The Open Context Layer from Plurality is a user-owned system for managing and sharing context across AI agents and apps.'
 icon: telescope
 metaLinks:
   alternates:
