@@ -6,7 +6,7 @@ description: 'Definitions of Plurality terms: memory bucket, AI Context Flow, Me
 
 > **TL;DR** Short definitions of the terms used across the Plurality docs.
 
-**AI Context Flow.** Plurality's product for capturing, organizing and sharing context with AI. It has two parts: [Memory Studio](../ai-context-flow/memory-studio.md) and the [browser extension](../ai-context-flow/browser-extension.md). See [AI Context Flow](../user-guides.md).
+**AI Context Flow.** Plurality's product for capturing, organizing and sharing context with AI. It has three parts: [Memory Studio](../ai-context-flow/memory-studio.md), the [browser extension](../ai-context-flow/browser-extension.md) and the [AI Context Flow MCP server](../the-plurality-mcp-server/README.md) (also called the Plurality MCP server). See [AI Context Flow](../user-guides.md).
 
 **Browser extension.** The AI Context Flow extension for Chrome, Edge and Brave. It inserts saved context and optimizes prompts on ChatGPT, Claude, Gemini, Perplexity and Grok, and captures content from any website.
 

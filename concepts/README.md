@@ -22,9 +22,8 @@ This section explains the ideas behind the product. If you want to set something
 ## How do the pieces fit together?
 
 1. **Memory buckets** store your context.
-2. **AI Context Flow** ([Memory Studio](../ai-context-flow/memory-studio.md) and the [browser extension](../ai-context-flow/browser-extension.md)) lets you capture, organize and share that context.
-3. **The [Plurality MCP Server](../the-plurality-mcp-server/README.md)** exposes your buckets to MCP-compatible AI agents.
-4. **Your AI agents** read the context you allow, and can save new context back.
+2. **AI Context Flow** lets you capture, organize and share that context. It has three parts: [Memory Studio](../ai-context-flow/memory-studio.md), the [browser extension](../ai-context-flow/browser-extension.md) and the [AI Context Flow MCP server](../the-plurality-mcp-server/README.md), which connects your buckets to MCP-compatible AI agents.
+3. **Your AI agents** read the context you allow, and can save new context back.
 
 See [Architecture at a glance](../overview/architecture-at-a-glance.md) for the diagram.
 

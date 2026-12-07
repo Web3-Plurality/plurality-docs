@@ -1,5 +1,5 @@
 ---
-description: 'How Plurality works end to end: encrypted memory buckets, the AI Context Flow extension, the MCP server and the AI agents that read your context.'
+description: 'How Plurality works end to end: encrypted memory buckets, AI Context Flow (Memory Studio, the browser extension and the MCP server) and the AI agents that read your context.'
 ---
 
 # Plurality Architecture: Memory Buckets, MCP Server & Agents
@@ -7,8 +7,7 @@ description: 'How Plurality works end to end: encrypted memory buckets, the AI C
 > **TL;DR** OCL has three layers. \
 > \
 > 1\. Memory Buckets store your context. \
-> 2a. AI Context Flow lets you manage, share, and work with your context on any website or agent. \
-> 2b. The Plurality MCP Server exposes your context to MCP-compatible AI agents and tools. \
+> 2\. AI Context Flow lets you manage, share, and work with your context. It has three parts: Memory Studio, the browser extension and the AI Context Flow MCP server. \
 > 3\. Your AI agents and tools consume the context. \
 > \
 > You own everything in the bottom layer (your memory buckets).
@@ -21,15 +20,16 @@ description: 'How Plurality works end to end: encrypted memory buckets, the AI C
                     │  Claude · ChatGPT · Cursor      │
                     └────────────────┬────────────────┘
                                      │  MCP
-   ┌─────────────────────────┐  ┌────▼─────────────────────┐
-   │  AI Context Flow        │  │  Plurality MCP Server    │   The clients
-   │  (Browser Extension)    │  │                          │
-   │  capture · organize ·   │  │  exposes memory buckets  │
-   │  permission · share     │  │  to AI agents            │
-   └────────────┬────────────┘  └─────────────┬────────────┘
-                │                             │
-                │   read / write              │   read / write
-                ▼                             ▼
+   ┌─────────────────────────────────▼────────────────────┐
+   │  AI Context Flow                                     │   The product
+   │  ┌───────────────┐ ┌───────────────┐ ┌────────────┐  │
+   │  │ Browser       │ │ Memory Studio │ │ MCP Server │  │
+   │  │ Extension     │ │               │ │            │  │
+   │  └───────────────┘ └───────────────┘ └────────────┘  │
+   │  capture · organize · permission · share             │
+   └──────────────────────────┬───────────────────────────┘
+                              │   read / write
+                              ▼
    ┌──────────────────────────────────────────────────────┐
    │  Memory Buckets                                      │   The primitive
    │  user-owned · encrypted · portable                   │
@@ -40,25 +40,29 @@ description: 'How Plurality works end to end: encrypted memory buckets, the AI C
 
 A memory bucket is an encrypted, user-owned container of context. You can have multiple buckets for different parts of your life e.g. work, personal, health, a side project, and each one holds whatever context belongs to that slice of you.
 
-#### Layer 2a: AI Context Flow (the product)
+#### Layer 2: AI Context Flow (the product)
 
-Memory buckets on their own are just storage. AI Context Flow is the product layer that makes them useful. It's a browser extension that helps you capture context from your activity, help you organize it into the right bucket, and lets you set permissions on what gets shared and with whom.
+Memory buckets on their own are just storage. AI Context Flow is the product layer that makes them useful. It helps you capture context from your activity, organize it into the right bucket, and set permissions on what gets shared and with whom. It has three parts:
+
+* **Memory Studio:** your command center, where every bucket lives and everything routes through.
+* **Browser extension:** captures and reuses context on any webpage or AI website.
+* **MCP server:** gives any MCP-compatible AI agent live access to your memory.
 
 Think of it as the operating system for your context: capture, sort, permission, share.
 
 → Read more: [AI Context Flow](../user-guides.md)
 
-→ Download here: [AI Context Flow](https://chromewebstore.google.com/detail/ai-context-flow-use-your/cfegfckldnmbdnimjgfamhjnmjpcmgnf)
+→ Download the extension: [AI Context Flow for Chrome](https://chromewebstore.google.com/detail/ai-context-flow-use-your/cfegfckldnmbdnimjgfamhjnmjpcmgnf)
 
-#### Layer 2b: The Plurality MCP Server (the bridge)
+#### Inside Layer 2: The AI Context Flow MCP server
 
-The Plurality MCP Server speaks the [Model Context Protocol](https://modelcontextprotocol.io), an open standard for connecting AI agents to data sources. By exposing your Memory Buckets through MCP, any compatible agent can request context from your profile and (with your permission) receive it in real time.
+The AI Context Flow MCP server (also called the Plurality MCP server) speaks the [Model Context Protocol](https://modelcontextprotocol.io), an open standard for connecting AI agents to data sources. By exposing your Memory Buckets through MCP, any compatible agent can request context from your profile and (with your permission) receive it in real time.
 
 With MCP, you can also set it up as a context store for your programmatic agents to read and write from e.g. OpenClaw.
 
 You don't paste your background into every new ChatGPT conversation or every new agent session. The agent asks; the MCP Server answers, under the rules you set.
 
-→ Read more: [The Plurality MCP Server](../the-plurality-mcp-server/)
+→ Read more: [The AI Context Flow MCP server](../the-plurality-mcp-server/)
 
 #### Layer 3: Your AI agents (the consumers)
 
@@ -71,7 +75,7 @@ The agents you already use. Claude (Desktop and Code), ChatGPT, Cursor, Windsurf
 When you ask Claude _"what was I working on last week?"_ and have setup the MCP connection:
 
 1. **Claude** receives your question and recognizes it needs context.
-2. **Claude** queries the **Plurality MCP Server** through the standard protocol.
+2. **Claude** queries the **AI Context Flow MCP server** through the standard protocol.
 3. **The MCP Server** checks which bucket has the relevant context and retrieves it from the correct bucket.&#x20;
 4. The context is returned to Claude, which uses it to answer.
 

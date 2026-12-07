@@ -8,7 +8,7 @@ description: 'Memory Studio is the AI Context Flow web app at app.plurality.netw
 
 ## What is Memory Studio?
 
-Memory Studio is one of the two parts of [AI Context Flow](../user-guides.md), and its command center. Everything you save, whether from the [browser extension](browser-extension.md) or from an AI agent over the [MCP server](../the-plurality-mcp-server/README.md), lands in your memory buckets in Memory Studio.
+Memory Studio is one of the three parts of [AI Context Flow](../user-guides.md), and its command center. Everything you save, whether from the [browser extension](browser-extension.md) or from an AI agent over the [MCP server](../the-plurality-mcp-server/README.md), lands in your memory buckets in Memory Studio.
 
 ## What can I do in Memory Studio?
 

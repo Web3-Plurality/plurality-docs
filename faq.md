@@ -15,7 +15,7 @@ Plurality Network builds the Open Context Layer (OCL), a user-owned system for m
 
 ### What is AI Context Flow?
 
-One AI memory for every agent, tool and team. It has two parts: [Memory Studio](ai-context-flow/memory-studio.md), the web app where your buckets live, and the [browser extension](ai-context-flow/browser-extension.md). The [MCP server](the-plurality-mcp-server/README.md) connects the same memory to MCP clients.
+One AI memory for every agent, tool and team. It has three parts: [Memory Studio](ai-context-flow/memory-studio.md), the web app where your buckets live, the [browser extension](ai-context-flow/browser-extension.md), and the [AI Context Flow MCP server](the-plurality-mcp-server/README.md), which connects the same memory to MCP clients.
 
 ### What is a memory bucket?
 

@@ -1,5 +1,5 @@
 ---
-description: 'AI Context Flow captures context from chats and webpages, organizes it into memory buckets and shares it with AI agents through the Plurality MCP server.'
+description: 'AI Context Flow is one product with three parts: Memory Studio, the browser extension and the AI Context Flow MCP server. Capture context, organize it into memory buckets and share it with your AI tools and agents.'
 icon: plug-circle-check
 metaLinks:
   alternates:
@@ -8,20 +8,22 @@ metaLinks:
 
 # AI Context Flow: Capture, Organize & Share Context with AI
 
-> **TL;DR** AI Context Flow is the product that makes your context useful. It captures what you know and care about, helps you organize it into memory buckets, lets you control what gets shared, and exposes it to your AI agents through the Plurality MCP Server.
+> **TL;DR** AI Context Flow is the product that makes your context useful. It has three parts: Memory Studio, the browser extension and the AI Context Flow MCP server. Together they capture what you know and care about, organize it into memory buckets, let you control what gets shared, and give your AI tools and agents access to it.
 
 ### What it is
 
 AI Context Flow is the application layer of the Open Context Layer. If memory buckets are the underlying primitive (encrypted, user-owned containers of context), then AI Context Flow is how you actually create, fill, and use them in everyday work.
 
-### Two parts of AI Context Flow
+### Three parts of AI Context Flow
 
 * **Memory Studio:** The [dashboard](https://app.plurality.network/) where you can see your memory buckets, edit it, share them with friends, and more. Memory studio is your command center.
 * **Browser Extension:**  The [chrome extension](https://chromewebstore.google.com/detail/ai-context-flow-use-your/cfegfckldnmbdnimjgfamhjnmjpcmgnf) that lets you capture information from any webpage, helps you optimize your prompts with the correct context, and gives you a sidebar that you can open on any website and cross reference the page's content with what you have stored in your memory.&#x20;
 
-Read more: [Memory Studio](ai-context-flow/memory-studio.md) · [Browser extension](ai-context-flow/browser-extension.md)
+* **MCP Server:** The [AI Context Flow MCP server](the-plurality-mcp-server/README.md) (also called the Plurality MCP server) that gives Claude, ChatGPT, Cursor and any MCP-compatible tool or agent live access to your memory buckets, so they can read and save context on their own.
 
-Together, these two parts are what we call "AI Context Flow".\
+Read more: [Memory Studio](ai-context-flow/memory-studio.md) · [Browser extension](ai-context-flow/browser-extension.md) · [MCP server](the-plurality-mcp-server/README.md)
+
+Together, these three parts are what we call "AI Context Flow". Everything routes through Memory Studio, and the extension and the MCP server are two ways to connect it to your tools.\
 \
 See the video below to see what AI Context Flow offers.
 
@@ -45,7 +47,7 @@ Decide what each AI agent or other users are allowed to see. Permissions are per
 
 #### 4. Connect
 
-Expose your buckets to AI agents through the **Plurality MCP Server**. Once an agent is connected and permissioned, it can read your context the moment it needs to. No more pasting your background into every new conversation or session.
+Connect your buckets to AI agents through the **AI Context Flow MCP server**. Once an agent is connected and permissioned, it can read your context the moment it needs to. No more pasting your background into every new conversation or session.
 
 ### Why this matters
 
@@ -63,9 +65,9 @@ Use **MCP** wherever your AI tool supports it, so the AI pulls in the right cont
 
 ### Frequently asked questions
 
-#### Is AI Context Flow the same as the Plurality MCP Server?
+#### Is the MCP server part of AI Context Flow?
 
-No. AI Context Flow is the product (Memory Studio and the extension). The MCP server is the bridge that exposes the same buckets to MCP-compatible agents.
+Yes. The AI Context Flow MCP server (also called the Plurality MCP server) is one of the three parts of AI Context Flow, together with Memory Studio and the browser extension. All three use the same memory buckets.
 
 #### How is it different from ChatGPT's memory?
 
@@ -78,6 +80,6 @@ See [Use cases](use-cases/README.md) for developers, marketers, consultants, age
 ### What's next
 
 * [Connect your first AI agent](overview/quickstart.md): five-minute setup
-* [The Plurality MCP Server](the-plurality-mcp-server/): the bridge between your context and your tools
+* [The AI Context Flow MCP server](the-plurality-mcp-server/): connect your memory to any MCP-compatible tool
 * [Use cases](use-cases/README.md): how different roles use AI Context Flow
 * [FAQ](faq.md)
