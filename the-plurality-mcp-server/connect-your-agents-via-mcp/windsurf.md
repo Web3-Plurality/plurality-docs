@@ -1,5 +1,5 @@
 ---
-description: 'Add the Plurality MCP server to Windsurf with a Personal Access Token in mcp_config.json so Windsurf can read and save your memory buckets.'
+description: 'Add the AI Context Flow MCP server to Windsurf with a Personal Access Token in mcp_config.json so Windsurf can read and save your memory buckets.'
 ---
 
 # Connect Windsurf to Plurality Memory via MCP (Token Setup)

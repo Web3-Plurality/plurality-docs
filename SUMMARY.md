@@ -11,7 +11,7 @@
 * [AI Context Flow](user-guides.md)
   * [Memory Studio](ai-context-flow/memory-studio.md)
   * [Browser Extension](ai-context-flow/browser-extension.md)
-* [The Plurality MCP Server](the-plurality-mcp-server/README.md)
+* [The AI Context Flow MCP Server](the-plurality-mcp-server/README.md)
   * [Connect Your Agents via MCP](the-plurality-mcp-server/connect-your-agents-via-mcp/README.md)
     * [ChatGPT](the-plurality-mcp-server/connect-your-agents-via-mcp/chatgpt.md)
     * [Claude Desktop/Web](the-plurality-mcp-server/connect-your-agents-via-mcp/claude-desktop-web.md)

@@ -10,7 +10,7 @@ description: 'A memory bucket is an encrypted, user-owned container of context. 
 
 A memory bucket is the underlying primitive of the Open Context Layer. Each bucket holds whatever context belongs to one slice of you: your role, current projects, preferences, documents, decisions or conversation history. Buckets are independent units, so an agent that has access to one bucket does not automatically get access to the others.
 
-You manage buckets in [Memory Studio](../ai-context-flow/memory-studio.md), fill them from the [browser extension](../ai-context-flow/browser-extension.md) or from your AI tools, and expose them to agents through the [Plurality MCP Server](../the-plurality-mcp-server/README.md).
+You manage buckets in [Memory Studio](../ai-context-flow/memory-studio.md), fill them from the [browser extension](../ai-context-flow/browser-extension.md) or from your AI tools, and expose them to agents through the [AI Context Flow MCP Server](../the-plurality-mcp-server/README.md).
 
 ## What can I store in a bucket?
 

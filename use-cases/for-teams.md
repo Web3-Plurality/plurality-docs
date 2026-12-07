@@ -48,7 +48,7 @@ Teams share one source of context instead of copying prompts around, and the sam
 
 ### Can each person use a different AI tool?
 
-Yes, if each tool is connected to the same Plurality memory (extension or MCP). The MCP server exposes the same buckets to any connected client, bounded by the permissions you set. See [The Plurality MCP Server](../the-plurality-mcp-server/README.md) and [permissions and privacy](../concepts/permissions-and-privacy.md).
+Yes, if each tool is connected to the same Plurality memory (extension or MCP). The MCP server exposes the same buckets to any connected client, bounded by the permissions you set. See [The AI Context Flow MCP Server](../the-plurality-mcp-server/README.md) and [permissions and privacy](../concepts/permissions-and-privacy.md).
 
 ### What is the difference between this page and "share a memory bucket"?
 

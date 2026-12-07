@@ -1,8 +1,8 @@
 ---
-description: 'Add the Plurality MCP server to Claude Code with one claude mcp add command so project context and decisions persist across sessions and tools.'
+description: 'Add the AI Context Flow MCP server to Claude Code with one claude mcp add command so project context and decisions persist across sessions and tools.'
 ---
 
-# Give Claude Code Persistent Memory with the Plurality MCP Server
+# Give Claude Code Persistent Memory with the AI Context Flow MCP Server
 
 > **TL;DR** One CLI command, one OAuth flow.
 

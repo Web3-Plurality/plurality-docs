@@ -15,7 +15,7 @@ Memory buckets are user-owned containers you can split by part of life or work (
 ## How do I set this up for the company?
 
 1. In [Memory Studio](../ai-context-flow/memory-studio.md), [create a memory bucket](../how-to/create-a-memory-bucket.md) for the company or for the current product. Add decisions, constraints, positioning, and any docs you already have. Keep a separate personal bucket if you do not want personal context mixed into company work; see [Memory buckets](../concepts/memory-buckets.md).
-2. Connect the tools you already use to the [Plurality MCP server](../the-plurality-mcp-server/README.md) (`https://app.plurality.network/mcp`) and sign in, or install the [browser extension](../ai-context-flow/browser-extension.md) for web assistants. Typical founder setup guides:
+2. Connect the tools you already use to the [AI Context Flow MCP server](../the-plurality-mcp-server/README.md) (`https://app.plurality.network/mcp`) and sign in, or install the [browser extension](../ai-context-flow/browser-extension.md) for web assistants. Typical founder setup guides:
    - [Claude Desktop/Web](../the-plurality-mcp-server/connect-your-agents-via-mcp/claude-desktop-web.md)
    - [ChatGPT](../the-plurality-mcp-server/connect-your-agents-via-mcp/chatgpt.md)
    - [Cursor](../the-plurality-mcp-server/connect-your-agents-via-mcp/cursor.md)

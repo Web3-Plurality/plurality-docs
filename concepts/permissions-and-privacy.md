@@ -8,7 +8,7 @@ description: 'How Plurality controls access to your AI memory: per-agent and per
 
 ## How do permissions work?
 
-The [Plurality MCP Server](../the-plurality-mcp-server/README.md) enforces three rules:
+The [AI Context Flow MCP Server](../the-plurality-mcp-server/README.md) enforces three rules:
 
 1. **Per-agent permissions.** Each connected agent has its own access scope. Granting Claude Desktop access to your _Work_ bucket does not grant any other tool access to it.
 2. **Per-bucket permissions.** Buckets are independent units. An agent permitted on one is not automatically permitted on others.

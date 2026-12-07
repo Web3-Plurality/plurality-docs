@@ -8,7 +8,7 @@ description: 'Connect any MCP client with streamable HTTP to Plurality: OAuth 2.
 
 #### What you need from the client
 
-The Plurality MCP Server uses standard MCP. Your client needs to support:
+The AI Context Flow MCP Server uses standard MCP. Your client needs to support:
 
 * **Streamable HTTP transport** (not just stdio-only clients)
 * **OAuth 2.1 with Dynamic Client Registration (DCR)** for the recommended auth path
@@ -34,7 +34,7 @@ See Authentication on the MCP Server page for the full PAT setup.
 
 #### What the server exposes
 
-Once connected, the client has access to seven tools: `get_user_memory_buckets`, `list_items_in_memory_bucket`, `search_memory`, `read_context`, `save_memory`, `save_conversation`, `create_memory_bucket`. See The Plurality MCP Server for details.
+Once connected, the client has access to seven tools: `get_user_memory_buckets`, `list_items_in_memory_bucket`, `search_memory`, `read_context`, `save_memory`, `save_conversation`, `create_memory_bucket`. See The AI Context Flow MCP Server for details.
 
 #### Verify
 

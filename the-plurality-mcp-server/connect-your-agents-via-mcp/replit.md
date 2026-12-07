@@ -4,7 +4,7 @@ description: 'Connect Replit to your Plurality memory buckets through MCP so app
 
 # Connect Replit to Plurality Memory via MCP
 
-> **TL;DR** Replit speaks MCP. Add the Plurality MCP server (`https://app.plurality.network/mcp`) as a remote MCP server and sign in, or use a Personal Access Token.
+> **TL;DR** Replit speaks MCP. Add the AI Context Flow MCP server (`https://app.plurality.network/mcp`) as a remote MCP server and sign in, or use a Personal Access Token.
 
 #### Prerequisites
 

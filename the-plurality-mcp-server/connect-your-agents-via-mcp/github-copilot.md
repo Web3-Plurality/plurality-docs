@@ -6,7 +6,7 @@ description: 'Connect GitHub Copilot in VS Code to Plurality memory: add the MCP
 
 ### GitHub Copilot (VS Code)
 
-> **TL;DR** Add the Plurality MCP Server through VS Code's native MCP configuration with a Plurality PAT, then use it from Copilot Chat in Agent mode.
+> **TL;DR** Add the AI Context Flow MCP Server through VS Code's native MCP configuration with a Plurality PAT, then use it from Copilot Chat in Agent mode.
 
 #### Prerequisites
 

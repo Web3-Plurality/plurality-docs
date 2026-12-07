@@ -2,7 +2,7 @@
 description: 'Connect Cursor to Plurality memory buckets by adding the MCP server to mcp.json, globally or per project, then sign in with OAuth on first use.'
 ---
 
-# Add Persistent Memory to Cursor with the Plurality MCP Server
+# Add Persistent Memory to Cursor with the AI Context Flow MCP Server
 
 > **TL;DR** Edit one JSON file, restart Cursor, OAuth on first use.
 

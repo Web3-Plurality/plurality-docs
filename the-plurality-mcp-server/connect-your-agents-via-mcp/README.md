@@ -29,7 +29,7 @@ Each guide takes about five minutes. Most use OAuth, so there are no API keys to
 | [Replit](replit.md)                           | 2 min      | OAuth or PAT |
 | [Other MCP clients](other-mcp-clients.md)     | varies     | OAuth or PAT |
 
-> Want to know what's happening under the hood? See The [Plurality MCP Server.](../)
+> Want to know what's happening under the hood? See The [AI Context Flow MCP Server.](../)
 
 ### How do I connect any AI tool in three steps?
 

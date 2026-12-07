@@ -2,7 +2,7 @@
 description: 'Check that ChatGPT, Claude, Cursor or any MCP client is connected to Plurality: ask for your memory buckets and confirm get_user_memory_buckets runs.'
 ---
 
-# How to Verify Your Plurality MCP Connection
+# How to Verify Your AI Context Flow MCP Connection
 
 > **TL;DR** In a new chat, ask _"What's in my Plurality memory?"_. If the assistant calls the `get_user_memory_buckets` tool and lists your buckets, you are connected.
 

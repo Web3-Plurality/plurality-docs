@@ -3,9 +3,9 @@ description: 'Connect any MCP-compatible agent to your Plurality memory buckets.
 icon: link-simple
 ---
 
-# Plurality MCP Server: Give AI Agents Persistent Memory
+# AI Context Flow MCP Server: Give AI Agents Persistent Memory
 
-> **TL;DR** The Plurality MCP Server exposes your memory buckets to any AI agent that speaks the Model Context Protocol. Connect once per tool, authenticate (via OAuth or a personal access token), and your context flows automatically (in both directions).
+> **TL;DR** The AI Context Flow MCP Server exposes your memory buckets to any AI agent that speaks the Model Context Protocol. Connect once per tool, authenticate (via OAuth or a personal access token), and your context flows automatically (in both directions).
 
 ### Quick facts
 
@@ -24,9 +24,9 @@ The [Model Context Protocol](https://modelcontextprotocol.io) is an open standar
 
 MCP support is now standard across the agent ecosystem. Claude Desktop, Claude Code, Cursor, Windsurf, GitHub Copilot, LM Studio, Lovable, Replit, ChatGPT (via custom connectors), OpenClaw, and many others speak it natively.
 
-### What the Plurality MCP Server does
+### What the AI Context Flow MCP Server does
 
-The Plurality MCP Server is the bridge between your memory buckets and the AI tools you use. It runs at:
+The AI Context Flow MCP Server is the bridge between your memory buckets and the AI tools you use. It runs at:
 
 ```
 https://app.plurality.network/mcp
@@ -45,7 +45,7 @@ The server is the _only_ component that talks to outside agents. Your memory buc
                      │  MCP request
                      ▼
    ┌──────────────────────────────────────┐
-   │  Plurality MCP Server                │
+   │  AI Context Flow MCP Server          │
    │  ─ verifies authentication           │
    │  ─ checks permissions                │
    │  ─ fetches/writes context            │
@@ -59,7 +59,7 @@ The server is the _only_ component that talks to outside agents. Your memory buc
 
 ### What's exposed
 
-The Plurality MCP Server exposes the following tools to connected agents:
+The AI Context Flow MCP Server exposes the following tools to connected agents:
 
 | Tool                          | Description                                            |
 | ----------------------------- | ------------------------------------------------------ |
@@ -75,7 +75,7 @@ Connected agents can **read** your context and **write** new context back to you
 
 ### Authentication
 
-The Plurality MCP Server supports two authentication methods. Most users will use OAuth; API keys are available for advanced and programmatic use cases.
+The AI Context Flow MCP Server supports two authentication methods. Most users will use OAuth; API keys are available for advanced and programmatic use cases.
 
 #### OAuth 2.1 (default)
 
@@ -88,11 +88,11 @@ When you connect a tool, it opens a browser window and redirects you to Pluralit
 * No credentials to copy or paste
 * Standard flow supported natively by every major MCP client
 
-The Plurality MCP Server implements OAuth 2.1 with **Dynamic Client Registration (DCR)**, which is what allows any compliant MCP client to connect without prior coordination.
+The AI Context Flow MCP Server implements OAuth 2.1 with **Dynamic Client Registration (DCR)**, which is what allows any compliant MCP client to connect without prior coordination.
 
 #### Personal Access Token (API key)
 
-For environments where OAuth is impractical (self-hosted agents, headless deployments, scripts), the Plurality MCP Server also accepts personal access tokens.
+For environments where OAuth is impractical (self-hosted agents, headless deployments, scripts), the AI Context Flow MCP Server also accepts personal access tokens.
 
 **To use a PAT:**
 
@@ -133,7 +133,7 @@ Check out guides for individual tools and the different MCP setups in the next s
 
 ### Frequently asked questions
 
-#### Is the Plurality MCP server free?
+#### Is the AI Context Flow MCP server free?
 
 The MCP server is included on every plan, including Free. See [plans](https://plurality.network/ai-context-flow/).
 

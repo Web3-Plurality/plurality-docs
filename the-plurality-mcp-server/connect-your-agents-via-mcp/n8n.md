@@ -1,8 +1,8 @@
 ---
-description: 'Give n8n workflows persistent memory: call the Plurality MCP server over HTTP with a Personal Access Token so every run reads what the last one saved.'
+description: 'Give n8n workflows persistent memory: call the AI Context Flow MCP server over HTTP with a Personal Access Token so every run reads what the last one saved.'
 ---
 
-# Add Persistent Memory to n8n Workflows with Plurality MCP
+# Add Persistent Memory to n8n Workflows with AI Context Flow MCP
 
 > **TL;DR** n8n flows cannot complete an OAuth sign-in, so connect them to `https://app.plurality.network/mcp` over HTTP with a Personal Access Token. Each run can read what the last run saved, and the results show up in your Claude or ChatGPT chats too.
 

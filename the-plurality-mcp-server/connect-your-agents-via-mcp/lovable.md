@@ -1,5 +1,5 @@
 ---
-description: 'Add the Plurality MCP server to Lovable as a chat connector with OAuth or a Personal Access Token so app builds start from your saved context.'
+description: 'Add the AI Context Flow MCP server to Lovable as a chat connector with OAuth or a Personal Access Token so app builds start from your saved context.'
 ---
 
 # Connect Lovable to Plurality Memory via MCP
@@ -16,7 +16,7 @@ description: 'Add the Plurality MCP server to Lovable as a chat connector with O
 1. Login to the Lovable website.
 2. Open **Connectors** and go to **Chat connectors**.
 3. Click **New MCP server**.
-4. **Server name**: Enter a clear name for your server (for example, _AI Context Flow or Plurality MCP_).
+4. **Server name**: Enter a clear name for your server (for example, _AI Context Flow MCP_).
 5. **Server URL**: Enter the address where Lovable can reach your MCP server (https://app.plurality.network/mcp)
    1. **Authentication:**
       * **OAuth (default):** Lovable uses OAuth by default. After you click **Add & authorize**, you’ll be prompted to authorize.

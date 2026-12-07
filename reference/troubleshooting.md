@@ -1,8 +1,8 @@
 ---
-description: 'Fix Plurality MCP connection problems in ChatGPT, Claude, Claude Code, Cursor, Windsurf, Copilot, LM Studio, OpenClaw and other clients.'
+description: 'Fix AI Context Flow MCP connection problems in ChatGPT, Claude, Claude Code, Cursor, Windsurf, Copilot, LM Studio, OpenClaw and other clients.'
 ---
 
-# Plurality MCP Troubleshooting
+# AI Context Flow MCP Troubleshooting
 
 > **TL;DR** Most problems come from three things: the client was not fully restarted, the server URL is not exactly `https://app.plurality.network/mcp` (no trailing slash), or authentication did not finish. If OAuth does not work in your client, use a [Personal Access Token](../how-to/create-a-personal-access-token.md).
 

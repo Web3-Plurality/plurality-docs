@@ -2,9 +2,9 @@
 description: 'Connect OpenClaw agents to Plurality memory buckets in openclaw.json with a Personal Access Token so headless agents read and write shared context.'
 ---
 
-# Give OpenClaw Agents Shared Memory with the Plurality MCP Server
+# Give OpenClaw Agents Shared Memory with the AI Context Flow MCP Server
 
-> **TL;DR** Add the Plurality MCP Server to your `openclaw.json`, restart OpenClaw, and authenticate. Your OpenClaw agent gets read and write access to your memory buckets.
+> **TL;DR** Add the AI Context Flow MCP Server to your `openclaw.json`, restart OpenClaw, and authenticate. Your OpenClaw agent gets read and write access to your memory buckets.
 
 #### Prerequisites
 
@@ -15,7 +15,7 @@ description: 'Connect OpenClaw agents to Plurality memory buckets in openclaw.js
 
 #### Why connect OpenClaw to Plurality
 
-OpenClaw runs continuously and executes tasks autonomously: cron jobs, event listeners, background workflows. By default, every task starts from a blank slate. Connecting it to the Plurality MCP Server lets every OpenClaw run draw on your accumulated context: project history, past decisions, preferences, ongoing notes.
+OpenClaw runs continuously and executes tasks autonomously: cron jobs, event listeners, background workflows. By default, every task starts from a blank slate. Connecting it to the AI Context Flow MCP Server lets every OpenClaw run draw on your accumulated context: project history, past decisions, preferences, ongoing notes.
 
 In practice: an OpenClaw agent that reviews your inbox each morning, drafts replies in your usual voice, and stores its summaries back into your memory bucket. The agent stays consistent across runs because the context is yours, not the agent's session.
 
@@ -33,11 +33,11 @@ OpenClaw stores its config at `~/.openclaw/openclaw.json` by default:
 
 If you've set the `OPENCLAW_CONFIG_PATH` environment variable to a custom location, edit that file instead.&#x20;
 
-**Add the Plurality MCP Server with a Personal Access Token (headless setups)**
+**Add the AI Context Flow MCP Server with a Personal Access Token (headless setups)**
 
 For servers, CI pipelines, or any environment where opening a browser isn't practical, use a Personal Access Token instead. Read more [here](../#personal-access-token-api-key) how to create PATs on the Memory Studio.
 
-Open the config file and add the Plurality MCP Server to the `mcp` section. Create one if its not there
+Open the config file and add the AI Context Flow MCP Server to the `mcp` section. Create one if its not there
 
 ```json
 ...

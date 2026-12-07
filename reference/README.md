@@ -5,7 +5,7 @@ icon: book
 
 # Plurality Reference
 
-> **TL;DR** Look-up pages for the Plurality MCP server and AI Context Flow.
+> **TL;DR** Look-up pages for the AI Context Flow MCP server and AI Context Flow.
 
 | Page | Use it for |
 | --- | --- |

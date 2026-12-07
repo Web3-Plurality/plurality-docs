@@ -6,7 +6,7 @@ description: 'Definitions of Plurality terms: memory bucket, AI Context Flow, Me
 
 > **TL;DR** Short definitions of the terms used across the Plurality docs.
 
-**AI Context Flow.** Plurality's product for capturing, organizing and sharing context with AI. It has three parts: [Memory Studio](../ai-context-flow/memory-studio.md), the [browser extension](../ai-context-flow/browser-extension.md) and the [AI Context Flow MCP server](../the-plurality-mcp-server/README.md) (also called the Plurality MCP server). See [AI Context Flow](../user-guides.md).
+**AI Context Flow.** Plurality's product for capturing, organizing and sharing context with AI. It has three parts: [Memory Studio](../ai-context-flow/memory-studio.md), the [browser extension](../ai-context-flow/browser-extension.md) and the [AI Context Flow MCP server](../the-plurality-mcp-server/README.md). See [AI Context Flow](../user-guides.md).
 
 **Browser extension.** The AI Context Flow extension for Chrome, Edge and Brave. It inserts saved context and optimizes prompts on ChatGPT, Claude, Gemini, Perplexity and Grok, and captures content from any website.
 
@@ -16,7 +16,7 @@ description: 'Definitions of Plurality terms: memory bucket, AI Context Flow, Me
 
 **MCP (Model Context Protocol).** An open standard, originally developed by Anthropic, for connecting AI models to external data and tools. See [modelcontextprotocol.io](https://modelcontextprotocol.io).
 
-**MCP server (Plurality).** The bridge at `https://app.plurality.network/mcp` that exposes your memory buckets to MCP-compatible agents. See [The Plurality MCP Server](../the-plurality-mcp-server/README.md).
+**MCP server (Plurality).** The bridge at `https://app.plurality.network/mcp` that exposes your memory buckets to MCP-compatible agents. See [The AI Context Flow MCP Server](../the-plurality-mcp-server/README.md).
 
 **MCP tool.** A function an agent can call on an MCP server. Plurality exposes seven. See [MCP tools](mcp-tools.md).
 
@@ -24,7 +24,7 @@ description: 'Definitions of Plurality terms: memory bucket, AI Context Flow, Me
 
 **Memory Studio.** The web app at [app.plurality.network](https://app.plurality.network) where you create, organize and share buckets.
 
-**OAuth 2.1.** The default way to sign in to the Plurality MCP server from a client: a browser window opens and you log in. Tokens are cached locally by the client.
+**OAuth 2.1.** The default way to sign in to the AI Context Flow MCP server from a client: a browser window opens and you log in. Tokens are cached locally by the client.
 
 **Open Context Layer (OCL).** The user-owned, privacy-preserving system for managing and sharing context across AI agents and apps. See [Overview](../README.md).
 

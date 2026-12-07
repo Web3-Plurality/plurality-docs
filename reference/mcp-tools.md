@@ -1,10 +1,10 @@
 ---
-description: 'Reference for the 7 Plurality MCP server tools: get_user_memory_buckets, list_items_in_memory_bucket, search_memory, read_context, save_memory and more.'
+description: 'Reference for the 7 AI Context Flow MCP server tools: get_user_memory_buckets, list_items_in_memory_bucket, search_memory, read_context, save_memory and more.'
 ---
 
-# Plurality MCP Tools Reference
+# AI Context Flow MCP Tools Reference
 
-> **TL;DR** The Plurality MCP server at `https://app.plurality.network/mcp` exposes seven tools: four to read your memory (`get_user_memory_buckets`, `list_items_in_memory_bucket`, `search_memory`, `read_context`) and three to write (`save_memory`, `save_conversation`, `create_memory_bucket`). Agents only reach the buckets you permit.
+> **TL;DR** The AI Context Flow MCP server at `https://app.plurality.network/mcp` exposes seven tools: four to read your memory (`get_user_memory_buckets`, `list_items_in_memory_bucket`, `search_memory`, `read_context`) and three to write (`save_memory`, `save_conversation`, `create_memory_bucket`). Agents only reach the buckets you permit.
 
 ## Which tools does the server expose?
 
@@ -44,5 +44,5 @@ Every call is checked against the agent's permissions. Write tools fail on bucke
 
 ## Related
 
-* [The Plurality MCP Server](../the-plurality-mcp-server/README.md)
+* [The AI Context Flow MCP Server](../the-plurality-mcp-server/README.md)
 * [Verify your MCP connection](../how-to/verify-your-mcp-connection.md)

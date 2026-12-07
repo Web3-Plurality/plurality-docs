@@ -1,5 +1,5 @@
 ---
-description: 'Connect LM Studio 0.3.5+ to the Plurality MCP server with a Personal Access Token so local tool-calling models can read and save your context.'
+description: 'Connect LM Studio 0.3.5+ to the AI Context Flow MCP server with a Personal Access Token so local tool-calling models can read and save your context.'
 ---
 
 # Use Plurality Memory with Local Models in LM Studio via MCP
@@ -18,7 +18,7 @@ description: 'Connect LM Studio 0.3.5+ to the Plurality MCP server with a Person
    * If you don't see it, enable Developer Mode in **Settings → Advanced**.
 2. Click on mcp.json and add the following json
 
-<figure><img src="../../.gitbook/assets/image (7).png" alt="LM Studio Developer tab with mcp.json open for adding the Plurality MCP server"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (7).png" alt="LM Studio Developer tab with mcp.json open for adding the AI Context Flow MCP server"><figcaption></figcaption></figure>
 
 ```json
 {
@@ -35,11 +35,11 @@ description: 'Connect LM Studio 0.3.5+ to the Plurality MCP server with a Person
 
 3. Make sure require authentication is turned on in server settings.\
    ![LM Studio server settings with Require Authentication turned on](<../../.gitbook/assets/image (8).png>)
-4. Open a new chat and load a model with tool calling capability. Then on the right side in the program tab, make sure you turn plurality mcp on.&#x20;
+4. Open a new chat and load a model with tool calling capability. Then on the right side in the program tab, make sure you turn AI Context Flow MCP on.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (9).png" alt="LM Studio chat with the Plurality MCP integration switched on in the Program tab"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (9).png" alt="LM Studio chat with the AI Context Flow MCP integration switched on in the Program tab"><figcaption></figcaption></figure>
 
-5. Now chat to the model and it will call the plurality mcp tools where necessary.
+5. Now chat to the model and it will call the AI Context Flow MCP tools where necessary.
 
 #### Verify
 
