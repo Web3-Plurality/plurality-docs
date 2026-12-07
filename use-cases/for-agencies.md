@@ -21,7 +21,7 @@ Separate [memory buckets](../concepts/memory-buckets.md) are the documented way 
 
 {% hint style="warning" %}
 
-**[verify]** Confirm permission names (viewer, editor, contributor), whether viewers need an account, and export-as-Markdown for client handover. Those claims appear on the product and audience pages and are flagged on the teams and consultants docs pages until confirmed.
+**[verify]** Confirm whether viewers need an account and export-as-Markdown for client handover. Those claims appear on the product and audience pages and are flagged on the teams and consultants docs pages until confirmed.
 
 {% endhint %}
 

@@ -38,4 +38,4 @@ description: 'Definitions of Plurality terms: memory bucket, AI Context Flow, Me
 
 **Streamable HTTP.** The MCP transport the Plurality server uses. Remote, with nothing to install for most clients.
 
-**Viewer / editor.** Sharing roles for a bucket. Viewers can read but not add information; editors can add and change context.
+**Viewer / contributor.** Sharing roles for a bucket. Viewers can read but not add information; contributors can add and change context.

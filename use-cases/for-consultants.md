@@ -34,13 +34,9 @@ description: 'Keep one memory bucket per client and connect ChatGPT, Claude, Gro
 ## How do I keep clients separate and in control?
 
 * **Separate buckets.** Each client's context lives in its own bucket, not in one shared account memory.
-* **Share and revoke.** Give a colleague or subcontractor access to one client's bucket. Revoke anytime.
+* **Share and revoke.** Give a colleague or subcontractor viewer or contributor access to one client's bucket. Revoke anytime.
 * **Version history.** See what your AI or your team changed and restore an earlier version.
 * **Handover.** Download a client's context as Markdown for handover or your records.
-
-{% hint style="warning" %}
-**[verify]** The consultants page says "viewer or contributor" access while the product FAQ says "viewer or editor". Confirm the permission names.
-{% endhint %}
 
 ## Frequently asked questions
 

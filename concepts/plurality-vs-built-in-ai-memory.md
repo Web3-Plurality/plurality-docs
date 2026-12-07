@@ -12,7 +12,7 @@ description: 'How Plurality AI Context Flow compares with ChatGPT memory, Claude
 | --- | --- | --- |
 | Works across tools | Only inside the product that stores it | ChatGPT, Claude, Gemini, Perplexity, Grok, Cursor, Claude Code and any MCP client |
 | Separate contexts | Usually one memory per account, or per project inside one app | One bucket per project, client or role, so context does not mix |
-| Team sharing | Depends on the product | Share a bucket with viewer or editor access |
+| Team sharing | Depends on the product | Share a bucket with viewer or contributor access |
 | Version history | Not usually exposed | See what changed and roll back |
 | Control | Limited view of what is stored | View, edit, export and delete every memory |
 | Agents and automations | Not reachable from your own agents | Any MCP agent, including headless agents with a Personal Access Token |

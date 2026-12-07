@@ -1,5 +1,5 @@
 ---
-description: 'How Plurality controls access to your AI memory: per-agent and per-bucket permissions, viewer and editor sharing, instant revocation and data ownership.'
+description: 'How Plurality controls access to your AI memory: per-agent and per-bucket permissions, viewer and contributor sharing, instant revocation and data ownership.'
 ---
 
 # Permissions and Privacy: Who Can See Your AI Memory
@@ -18,7 +18,7 @@ When an agent makes a request, the server verifies authentication, checks permis
 
 ## What happens when I share a bucket with someone?
 
-You can give another person **viewer** or **editor** access to a bucket. A viewer can read but cannot add information to that bucket, with or without MCP. You can revoke access at any time. See [Share a memory bucket](../how-to/share-a-memory-bucket.md).
+You can give another person **viewer** or **contributor** access to a bucket. A viewer can read but cannot add information to that bucket, with or without MCP. You can revoke access at any time. See [Share a memory bucket](../how-to/share-a-memory-bucket.md).
 
 ## Who owns my data?
 

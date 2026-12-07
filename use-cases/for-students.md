@@ -54,7 +54,7 @@ The extension works in Google Chrome, Microsoft Edge, and Brave. Firefox and Saf
 ### Can I share a course bucket with a study group?
 
 {% hint style="warning" %}
-**[verify]** The product FAQ and audience pages describe sharing a bucket with viewer or editor (sometimes "contributor") access through a single link, with revoke at any time, and the product FAQ says viewers do not need an account. Confirm the current permission names and whether this is appropriate for a study group before publishing this as a student workflow. Task steps will live on [Share a memory bucket](../how-to/share-a-memory-bucket.md). The broader team pattern is on [AI memory for teams](for-teams.md).
+**[verify]** Sharing uses viewer or contributor access through a single link, with revoke at any time. Confirm whether viewers need an account and whether this is appropriate for a study group before publishing this as a student workflow. Task steps will live on [Share a memory bucket](../how-to/share-a-memory-bucket.md). The broader team pattern is on [AI memory for teams](for-teams.md).
 {% endhint %}
 
 ### Is there a student discount or a free plan?

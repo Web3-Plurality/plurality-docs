@@ -39,7 +39,7 @@ In the browser extension, you pick the bucket yourself before you insert context
 
 ## Can I share a bucket?
 
-Yes. You can share a bucket with other people, with viewer or editor access. A viewer cannot add information to the bucket, with or without MCP. See [Share a memory bucket](../how-to/share-a-memory-bucket.md).
+Yes. You can share a bucket with other people, with viewer or contributor access. A viewer cannot add information to the bucket, with or without MCP. See [Share a memory bucket](../how-to/share-a-memory-bucket.md).
 
 ## Frequently asked questions
 

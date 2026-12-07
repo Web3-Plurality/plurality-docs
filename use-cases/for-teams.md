@@ -24,7 +24,7 @@ Teams share one source of context instead of copying prompts around, and the sam
 
 {% hint style="warning" %}
 
-**[verify] before you publish the sharing details.** The product FAQ says you can give teammates "viewer or editor" access, and that viewers do not need an account. The marketers and consultants pages also use the word "contributor." Confirm the exact permission names, what each permission can do, and whether viewers need an account. Confirm whether team sharing is included on the free plan (the product FAQ says it is).
+**[verify] before you publish the sharing details.** Confirm whether viewers need an account and whether team sharing is included on the free plan.
 
 {% endhint %}
 

@@ -81,7 +81,7 @@ Yes. Export a bucket as Markdown, delete individual memories, or delete your acc
 
 ### Can I share a bucket with my team?
 
-Yes, with viewer or editor access. See [Share a memory bucket](how-to/share-a-memory-bucket.md).
+Yes, with viewer or contributor access. See [Share a memory bucket](how-to/share-a-memory-bucket.md).
 
 ## Smart Profiles
 

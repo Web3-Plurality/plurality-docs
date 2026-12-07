@@ -28,7 +28,7 @@ Prefer working on the web? The [browser extension](../ai-context-flow/browser-ex
 
 ## How does a team share one voice?
 
-Share the brand bucket with teammates with viewer or editor access. Everyone drafts from the same context instead of forwarding documents. Update the bucket once, and every tool uses it. See [Share a memory bucket](../how-to/share-a-memory-bucket.md).
+Share the brand bucket with teammates with viewer or contributor access. Everyone drafts from the same context instead of forwarding documents. Update the bucket once, and every tool uses it. See [Share a memory bucket](../how-to/share-a-memory-bucket.md).
 
 ## Frequently asked questions
 
