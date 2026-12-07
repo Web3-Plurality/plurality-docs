@@ -14,7 +14,7 @@ description: 'Every AI tool that works with Plurality: ChatGPT, Claude, Claude C
 | Claude (web and desktop) | OAuth | Custom connector, or config file with `mcp-remote` on the free Desktop plan | [Claude Desktop/Web](../the-plurality-mcp-server/connect-your-agents-via-mcp/claude-desktop-web.md) |
 | Claude Code | OAuth | One `claude mcp add` command | [Claude Code](../the-plurality-mcp-server/connect-your-agents-via-mcp/claude-code.md) |
 | Cursor | OAuth | `mcp.json`, global or per project | [Cursor](../the-plurality-mcp-server/connect-your-agents-via-mcp/cursor.md) |
-| Windsurf | PAT | `mcp_config.json` | [Windsurf](../the-plurality-mcp-server/connect-your-agents-via-mcp/windsurf.md) |
+| Windsurf | OAuth or PAT | `mcp_config.json` | [Windsurf](../the-plurality-mcp-server/connect-your-agents-via-mcp/windsurf.md) |
 | GitHub Copilot (VS Code) | OAuth | Command palette → MCP: Add Server → HTTP | [GitHub Copilot](../the-plurality-mcp-server/connect-your-agents-via-mcp/github-copilot.md) |
 | LM Studio | PAT | `mcp.json` in Developer Mode | [LM Studio](../the-plurality-mcp-server/connect-your-agents-via-mcp/lm-studio.md) |
 | Lovable | OAuth or PAT | Connectors → Chat connectors → New MCP server | [Lovable](../the-plurality-mcp-server/connect-your-agents-via-mcp/lovable.md) |

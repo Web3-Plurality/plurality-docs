@@ -1,27 +1,39 @@
 ---
-description: 'Add the AI Context Flow MCP server to Windsurf with a Personal Access Token in mcp_config.json so Windsurf can read and save your memory buckets.'
+description: 'Add the AI Context Flow MCP server to Windsurf in mcp_config.json with OAuth or a Personal Access Token so Windsurf can read and save your memory buckets.'
 ---
 
-# Connect Windsurf to Plurality Memory via MCP (Token Setup)
+# Connect Windsurf to Plurality Memory via MCP (OAuth or Token Setup)
 
-> **TL;DR** Edit one JSON file, restart Windsurf, OAuth on first use.
+> **TL;DR** Edit one JSON file, restart Windsurf, then sign in with OAuth on first use or connect with a Personal Access Token.
 
 #### Prerequisites
 
 * Windsurf installed
-* Personal Access Token created on the Memory Studio
+* A Plurality account, or a Personal Access Token from Memory Studio if you use token setup
 
 #### Setup
 
-For remote http mcp connections, windsurf only allows with Personal Access Tokens (PATs).&#x20;
+Windsurf supports both OAuth and a Personal Access Token (PAT). Use OAuth if you can open a browser to sign in. Use a PAT if you prefer a token or the sign-in window does not open. [Create a PAT in Memory Studio](../../how-to/create-a-personal-access-token.md) first.
 
-Read more [here](../#personal-access-token-api-key) on how to create one from Memory Studio.
-
-
-
-1. Edit (or create) the raw mcp config file<br>
+1. Edit (or create) the raw MCP config file.
    * macOS: `~/.codeium/windsurf/mcp_config.json`
    * Windows: `%USERPROFILE%\.codeium\windsurf\mcp_config.json`
+2. Add the server.
+
+**Option A: OAuth.** Add the server URL without a token:
+
+```json
+{
+  "mcpServers": {
+    "plurality-memory": {
+      "disabled": false,
+      "serverUrl": "https://app.plurality.network/mcp"
+    }
+  }
+}
+```
+
+**Option B: Personal Access Token.** Add your token in an `Authorization` header:
 
 ```json
 {
@@ -37,9 +49,8 @@ Read more [here](../#personal-access-token-api-key) on how to create one from Me
 }
 ```
 
-2. Restart Windsurf.
-3. Open the Cascade panel (agent sidebar). The Plurality tools become available to the AI agent.
-4. On first use, Windsurf opens your browser for OAuth login.
+3. Restart Windsurf.
+4. Open the Cascade panel (agent sidebar). With OAuth, Windsurf opens your browser on first use so you can sign in with your Plurality account. The AI Context Flow tools then become available to the agent.
 
 #### Verify
 
@@ -53,7 +64,7 @@ If the agent calls `get_user_memory_buckets` and returns results, you're connect
 
 **OAuth completes but no response.** Restart Windsurf fully and try again.
 
-**Personal Access Token was correct.** Make sure the header name is exactly _Authorization_ and the value is _Bearer \<your access token starting with plur\_pat\_>_
+**Personal Access Token is rejected.** Make sure the header name is exactly _Authorization_ and the value is _Bearer \<your access token starting with plur\_pat\_>_
 
 #### Example prompts
 
@@ -63,10 +74,6 @@ If the agent calls `get_user_memory_buckets` and returns results, you're connect
 #### Limitations
 
 * Restart Windsurf fully after editing `mcp_config.json`.
-
-{% hint style="warning" %}
-**[verify]** This page's TL;DR says "OAuth on first use" but the connect hub table and the supported platforms page list Windsurf as PAT. Confirm which applies.
-{% endhint %}
 
 #### Frequently asked questions
 
