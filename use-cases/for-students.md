@@ -61,9 +61,7 @@ The extension works in Google Chrome, Microsoft Edge, and Brave. Firefox and Saf
 
 ### Will my notes be used to train AI models?
 
-{% hint style="warning" %}
-**[verify]** Audience pages state that AI Context Flow does not sell your data or use it to train AI models. Confirm this wording with the team (and against the privacy policy) before repeating it as a docs fact.
-{% endhint %}
+No. AI Context Flow does not sell your data or use it to train AI models. Your notes stay in your buckets, and you decide which AI tools can read them. See [Permissions and privacy](../concepts/permissions-and-privacy.md).
 
 ## Related
 

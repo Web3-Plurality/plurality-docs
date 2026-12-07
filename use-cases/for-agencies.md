@@ -53,9 +53,7 @@ Any tool listed in the [MCP client guides](../the-plurality-mcp-server/connect-y
 
 ### Is client data used to train AI models?
 
-{% hint style="warning" %}
-**[verify]** Audience pages state that AI Context Flow does not sell your data or use it to train AI models. Confirm this wording with the team and the privacy policy before publishing it as a docs fact.
-{% endhint %}
+No. AI Context Flow does not sell your clients' data or use it to train AI models. Each client's context stays in its own bucket, and you control who can access it. See [Permissions and privacy](../concepts/permissions-and-privacy.md).
 
 ## Related
 
