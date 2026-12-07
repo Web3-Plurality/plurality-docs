@@ -4,7 +4,7 @@ description: 'Portable AI memory means one memory that ChatGPT, Claude, Cursor a
 
 # What Is Portable AI Memory? One Memory Across AI Tools
 
-> **TL;DR** Portable AI memory is context that lives outside any single AI product, so every tool you use can read from and write to the same memory. With Plurality, that memory is a set of memory buckets you own, connected to ChatGPT, Claude, Cursor and other tools through the browser extension or the MCP server.
+> **TL;DR** Portable AI memory is context that lives outside any single AI product, so every tool you use can read from and write to the same memory. With Plurality, that memory is a set of memory buckets you own, connected to ChatGPT, Claude, Cursor and other tools. We recommend the MCP server wherever your tool supports it, and the browser extension as the fallback.
 
 ## Why does AI memory need to be portable?
 
@@ -18,10 +18,19 @@ There are two ways in, and both use the same buckets:
 
 | Way in | Where it works | How context gets in |
 | --- | --- | --- |
-| [Browser extension](../ai-context-flow/browser-extension.md) | ChatGPT, Claude, Gemini, Perplexity and Grok websites in Chrome, Edge and Brave | You pick a bucket and insert context or optimize a prompt |
-| [MCP server](../the-plurality-mcp-server/README.md) | Claude, ChatGPT, Cursor, Claude Code, GitHub Copilot, Windsurf, LM Studio, Lovable, TypingMind, OpenClaw and any MCP client | The AI reads and saves memory itself when it needs it |
+| [MCP server](../the-plurality-mcp-server/README.md) (recommended) | Claude, ChatGPT, Cursor, Claude Code, GitHub Copilot, Windsurf, LM Studio, Lovable, TypingMind, OpenClaw and any MCP client | The AI reads and saves memory itself when it needs it |
+| [Browser extension](../ai-context-flow/browser-extension.md) (fallback) | ChatGPT, Claude, Gemini, Perplexity and Grok websites in Chrome, Edge and Brave | You pick a bucket and insert context or optimize a prompt |
 
 Context saved in one tool is available in the others. For example, a decision saved from Cursor is available in Claude or ChatGPT with no manual syncing.
+
+### Which one should I use?
+
+Use the MCP server wherever possible. It connects directly to your AI tool, so the AI reads and saves memory on its own without copy and paste.
+
+Use the browser extension as a fallback when:
+
+* your AI tool doesn't support MCP, or
+* you need to capture web pages or web chats as context.
 
 ## What does this look like in practice?
 
