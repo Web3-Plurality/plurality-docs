@@ -32,7 +32,7 @@ The Plurality MCP Server is the bridge between your memory buckets and the AI to
 https://app.plurality.network/mcp
 ```
 
-When an AI agent connects to this URL, it gains **read and write access** to your Plurality memory layer — your documents, notes, conversations, and files stored across memory buckets — bounded by the permissions you set.
+When an AI agent connects to this URL, it gains **read and write access** to your Plurality memory layer (your documents, notes, conversations, and files stored across memory buckets), bounded by the permissions you set.
 
 The server is the _only_ component that talks to outside agents. Your memory buckets never leave your control; the MCP Server retrieves only what an agent is permitted to see, in the moment it's requested.
 
@@ -92,7 +92,7 @@ The Plurality MCP Server implements OAuth 2.1 with **Dynamic Client Registration
 
 #### Personal Access Token (API key)
 
-For environments where OAuth is impractical —  self-hosted agents, headless deployments, scripts — the Plurality MCP Server also accepts personal access tokens.
+For environments where OAuth is impractical (self-hosted agents, headless deployments, scripts), the Plurality MCP Server also accepts personal access tokens.
 
 **To use a PAT:**
 

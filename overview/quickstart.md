@@ -12,11 +12,11 @@ description: 'Create a memory bucket, connect ChatGPT, Claude or Cursor through 
 * Any AI tools: e.g. Claude (Website or Desktop), Claude Code, Cursor, ChatGPT, etc.
 * (optional) AI Context Flow Browser Extension → Download [here](https://chromewebstore.google.com/detail/ai-context-flow-use-your/cfegfckldnmbdnimjgfamhjnmjpcmgnf)
 
-#### Step 1 — Create your first memory bucket
+#### Step 1: Create your first memory bucket
 
 Open [Memory Studio](https://app.plurality.network/) and click **Create memory** . Give it a name (e.g. _Work_) and add a few starter pieces of context e.g. your role, current projects, anything you'd want a smart assistant to know.
 
-#### Step 2 — Connect to your AI tool
+#### Step 2: Connect to your AI tool
 
 Now let's connect this memory to your favorite AI agent or tool. \
 You have two connection options:
@@ -57,7 +57,7 @@ Quick Links to some of the most famous tools:
 
 </details>
 
-#### Step 3 — Try it
+#### Step 3: Try it
 
 Once connected, ask your agent something only your context could answer:
 
@@ -75,7 +75,7 @@ If the agent answers using information from your memory bucket, you're done. �
 
 * Add more context to your memory buckets directly from websites, AI chats, MCP or through the [memory studio](https://app.plurality.network/)
 * Create additional buckets for different parts of your life
-* Share Your Memories — add collaborators to your memory buckets (advanced team features coming soon)
+* Share Your Memories: add collaborators to your memory buckets (advanced team features coming soon)
 * Browse [use cases](../use-cases/README.md) for your role
 
 #### Something not working?

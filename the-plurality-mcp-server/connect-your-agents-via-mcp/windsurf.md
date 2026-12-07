@@ -49,7 +49,7 @@ If the agent calls `get_user_memory_buckets` and returns results, you're connect
 
 #### Troubleshoot
 
-**Tools missing in Cascade.** Confirm the JSON key is `serverUrl` (not `url`) — Windsurf is picky about this.
+**Tools missing in Cascade.** Confirm the JSON key is `serverUrl` (not `url`). Windsurf is picky about this.
 
 **OAuth completes but no response.** Restart Windsurf fully and try again.
 

@@ -15,7 +15,7 @@ description: 'Connect OpenClaw agents to Plurality memory buckets in openclaw.js
 
 #### Why connect OpenClaw to Plurality
 
-OpenClaw runs continuously and executes tasks autonomously — cron jobs, event listeners, background workflows. By default, every task starts from a blank slate. Connecting it to the Plurality MCP Server lets every OpenClaw run draw on your accumulated context: project history, past decisions, preferences, ongoing notes.
+OpenClaw runs continuously and executes tasks autonomously: cron jobs, event listeners, background workflows. By default, every task starts from a blank slate. Connecting it to the Plurality MCP Server lets every OpenClaw run draw on your accumulated context: project history, past decisions, preferences, ongoing notes.
 
 In practice: an OpenClaw agent that reviews your inbox each morning, drafts replies in your usual voice, and stores its summaries back into your memory bucket. The agent stays consistent across runs because the context is yours, not the agent's session.
 
@@ -84,7 +84,7 @@ Once connected, the Plurality tools are available to your OpenClaw agent in the 
 
 * **Read context into a task.** _"Look up what I know about Project X in Plurality before drafting this email."_
 * **Save context from a task.** _"After summarizing today's meetings, save the summary to my Work bucket."_
-* **Cross-tool continuity.** Anything OpenClaw saves is immediately available in Claude, ChatGPT, Cursor — and vice versa.
+* **Cross-tool continuity.** Anything OpenClaw saves is immediately available in Claude, ChatGPT, and Cursor, and vice versa.
 
 #### Troubleshoot
 

@@ -33,7 +33,7 @@ In Copilot Chat (Agent mode), ask: _"Search my Plurality memory for anything abo
 
 * _`MCP: Add Server` command not found._ Update VS Code to 1.99 or later.
 * _Tools missing in Copilot Chat._ Make sure you're in Agent mode, not Ask or Edit mode.
-* _401 Unauthorized from the server._ Your PAT is invalid, expired, or missing required scopes — regenerate it in Plurality, then run **MCP: List Servers**, pick the server, and reset stored inputs to re-enter it.
+* _401 Unauthorized from the server._ Your PAT is invalid, expired, or missing required scopes. Regenerate it in Plurality, then run **MCP: List Servers**, pick the server, and reset stored inputs to re-enter it.
 * _Tools fail to load after entering the PAT._ Reload the VS Code window (`Cmd/Ctrl+Shift+P → Developer: Reload Window`).
 
 #### Example prompts

@@ -37,7 +37,7 @@ Full guide: [Claude Desktop/Web](../the-plurality-mcp-server/connect-your-agents
 
 **Free plan: `npx` not found.** Install [Node.js](https://nodejs.org). The `mcp-remote` bridge requires it.
 
-**OAuth completes but tools still missing.** Check the URL in your config — no trailing slash, no extra characters should be there.
+**OAuth completes but tools still missing.** Check the URL in your config: no trailing slash, no extra characters should be there.
 
 ## Claude Code
 
@@ -53,9 +53,9 @@ Full guide: [Claude Code](../the-plurality-mcp-server/connect-your-agents-via-mc
 
 Full guide: [Cursor](../the-plurality-mcp-server/connect-your-agents-via-mcp/cursor.md)
 
-**Server shows red / inactive in Settings → MCP.** Check the JSON — most issues are typos or missing commas. Confirm the URL is exactly `https://app.plurality.network/mcp`.
+**Server shows red / inactive in Settings → MCP.** Check the JSON. Most issues are typos or missing commas. Confirm the URL is exactly `https://app.plurality.network/mcp`.
 
-**OAuth never opens.** Try sending a chat message — Cursor triggers OAuth lazily on first tool call.
+**OAuth never opens.** Try sending a chat message. Cursor triggers OAuth lazily on first tool call.
 
 **Tools work in one project but not another.** You added project-level config in one and not the other. Move the config to `~/.cursor/mcp.json` for global access.
 
@@ -63,7 +63,7 @@ Full guide: [Cursor](../the-plurality-mcp-server/connect-your-agents-via-mcp/cur
 
 Full guide: [Windsurf](../the-plurality-mcp-server/connect-your-agents-via-mcp/windsurf.md)
 
-**Tools missing in Cascade.** Confirm the JSON key is `serverUrl` (not `url`) — Windsurf is picky about this.
+**Tools missing in Cascade.** Confirm the JSON key is `serverUrl` (not `url`). Windsurf is picky about this.
 
 **OAuth completes but no response.** Restart Windsurf fully and try again.
 
@@ -109,7 +109,7 @@ Full guide: [Other MCP clients](../the-plurality-mcp-server/connect-your-agents-
 
 **Client doesn't support OAuth DCR.** Use a Personal Access Token instead.
 
-**Connection fails before authentication.** Confirm the URL is `https://app.plurality.network/mcp` exactly — no trailing slash, no extra characters.
+**Connection fails before authentication.** Confirm the URL is `https://app.plurality.network/mcp` exactly: no trailing slash, no extra characters.
 
 **Tools list is empty after connection.** Authentication likely didn't complete. Check the client's logs for OAuth errors, or fall back to PAT auth.
 

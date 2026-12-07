@@ -24,7 +24,7 @@ https://app.plurality.network/mcp
 
 **With OAuth (recommended).** Most modern MCP clients handle OAuth automatically: configure the URL, and on first use the client opens a browser window for authentication. Tokens are cached locally by the client.
 
-**With a Personal Access Token.** For headless environments — CI pipelines, scripts, server-side agents — generate a PAT in your Plurality dashboard and pass it as an Authorization header:
+**With a Personal Access Token.** For headless environments (CI pipelines, scripts, server-side agents), generate a PAT in your Plurality dashboard and pass it as an Authorization header:
 
 ```
 Authorization: Bearer <your_token>
@@ -44,7 +44,7 @@ Call the `get_user_memory_buckets` tool. If it returns your buckets, you're conn
 
 **Client doesn't support OAuth DCR.** Use a Personal Access Token instead.
 
-**Connection fails before authentication.** Confirm the URL is `https://app.plurality.network/mcp` exactly — no trailing slash, no extra characters.
+**Connection fails before authentication.** Confirm the URL is `https://app.plurality.network/mcp` exactly: no trailing slash, no extra characters.
 
 **Tools list is empty after connection.** Authentication likely didn't complete. Check the client's logs for OAuth errors, or fall back to PAT auth.
 

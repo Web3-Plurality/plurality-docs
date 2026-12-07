@@ -6,7 +6,7 @@ description: 'Step-by-step guides for connecting Plurality''s MCP server to Chat
 
 ### Overview
 
-Plurality uses the [Model Context Protocol (MCP)](https://modelcontextprotocol.io) — an open standard supported by Claude, ChatGPT, Cursor, and most modern AI tools — to connect your memory buckets to the agents you already use. Pick your tool below.
+Plurality uses the [Model Context Protocol (MCP)](https://modelcontextprotocol.io), an open standard supported by Claude, ChatGPT, Cursor, and most modern AI tools, to connect your memory buckets to the agents you already use. Pick your tool below.
 
 Each guide takes about five minutes. Most use OAuth, so there are no API keys to manage. Once connected, your agent gets read and write access to the memory buckets you permission, with no manual syncing.
 

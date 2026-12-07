@@ -30,13 +30,13 @@ The product FAQ says teams "share one source of context instead of copying promp
 
 ## What does a week on a shared project bucket look like?
 
-**Monday — write the brief once.** A lead adds the goals, constraints, and last week's decisions to the project bucket in Memory Studio, then shares the bucket with the working group.
+**Monday: write the brief once.** A lead adds the goals, constraints, and last week's decisions to the project bucket in Memory Studio, then shares the bucket with the working group.
 
-**Tuesday — a teammate drafts in Claude.** They open a new Claude chat (extension or MCP) and ask: "Using the [project] bucket, draft an outline that follows the constraints we already agreed." They do not paste the brief again.
+**Tuesday: a teammate drafts in Claude.** They open a new Claude chat (extension or MCP) and ask: "Using the [project] bucket, draft an outline that follows the constraints we already agreed." They do not paste the brief again.
 
-**Wednesday — someone else picks up in Cursor or ChatGPT.** A developer or writer in a different tool reads the same bucket. If Monday's outline or a decision was saved back to the bucket, it is available here too. See [Share memory between ChatGPT and Claude](share-memory-between-chatgpt-and-claude.md) and, for coding work, [AI memory for developers](for-developers.md).
+**Wednesday: someone else picks up in Cursor or ChatGPT.** A developer or writer in a different tool reads the same bucket. If Monday's outline or a decision was saved back to the bucket, it is available here too. See [Share memory between ChatGPT and Claude](share-memory-between-chatgpt-and-claude.md) and, for coding work, [AI memory for developers](for-developers.md).
 
-**Friday — update the bucket, not a side doc.** Ask a connected tool to save the week's decisions back to the shared bucket, or edit them in Memory Studio. Audience pages describe version history and rollback if a write should be undone.
+**Friday: update the bucket, not a side doc.** Ask a connected tool to save the week's decisions back to the shared bucket, or edit them in Memory Studio. Audience pages describe version history and rollback if a write should be undone.
 
 **When the project ends.** Revoke access for people who no longer need the bucket.
 

@@ -36,11 +36,11 @@ description: 'How Plurality works end to end: encrypted memory buckets, the AI C
    └──────────────────────────────────────────────────────┘
 ```
 
-#### Layer 1 — Memory Buckets (the primitive)
+#### Layer 1: Memory Buckets (the primitive)
 
 A memory bucket is an encrypted, user-owned container of context. You can have multiple buckets for different parts of your life e.g. work, personal, health, a side project, and each one holds whatever context belongs to that slice of you.
 
-#### Layer 2a — AI Context Flow (the product)
+#### Layer 2a: AI Context Flow (the product)
 
 Memory buckets on their own are just storage. AI Context Flow is the product layer that makes them useful. It's a browser extension that helps you capture context from your activity, help you organize it into the right bucket, and lets you set permissions on what gets shared and with whom.
 
@@ -50,17 +50,17 @@ Think of it as the operating system for your context: capture, sort, permission,
 
 → Download here: [AI Context Flow](https://chromewebstore.google.com/detail/ai-context-flow-use-your/cfegfckldnmbdnimjgfamhjnmjpcmgnf)
 
-#### Layer 2b — The Plurality MCP Server (the bridge)
+#### Layer 2b: The Plurality MCP Server (the bridge)
 
 The Plurality MCP Server speaks the [Model Context Protocol](https://modelcontextprotocol.io), an open standard for connecting AI agents to data sources. By exposing your Memory Buckets through MCP, any compatible agent can request context from your profile and (with your permission) receive it in real time.
 
 With MCP, you can also set it up as a context store for your programmatic agents to read and write from e.g. OpenClaw.
 
-You don't paste your background into every new ChatGPT conversation or every new agent session. The agent asks; the MCP Server answers — under the rules you set.
+You don't paste your background into every new ChatGPT conversation or every new agent session. The agent asks; the MCP Server answers, under the rules you set.
 
 → Read more: [The Plurality MCP Server](../the-plurality-mcp-server/)
 
-#### Layer 3 — Your AI agents (the consumers)
+#### Layer 3: Your AI agents (the consumers)
 
 The agents you already use. Claude (Desktop and Code), ChatGPT, Cursor, Windsurf, GitHub Copilot, LM Studio, Lovable, Replit, OpenClaw, and any other tool that speaks MCP. They see the context you choose to share, and nothing else.
 

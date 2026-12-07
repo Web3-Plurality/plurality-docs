@@ -13,14 +13,14 @@ Claude supports MCP on both free and paid plans, but the setup paths are differe
 * **Paid plan path:** A Claude paid plan (Pro, Max, Team, or Enterprise). Works on both Desktop and Web.
 * **Free plan path:** Claude Desktop installed (Mac or Windows). Node.js installed. Free plan only works on Desktop, not Web.
 
-#### Setup — paid plans (Pro, Max, Team, Enterprise)
+#### Setup for paid plans (Pro, Max, Team, Enterprise)
 
 1. Open **Settings → Connectors**.
 2. Click **Add** **Custom Connector**  and paste: `https://app.plurality.network/mcp`
 3. Claude opens a browser window for OAuth login. Sign in with your Plurality account.
 4. Once authenticated, the Plurality tools appear in the chat input.
 
-#### Setup — free plan (Desktop only)
+#### Setup for the free plan (Desktop only)
 
 Free-plan users can connect the Desktop app via the [`mcp-remote`](https://www.npmjs.com/package/mcp-remote) bridge.
 
@@ -49,7 +49,7 @@ Free-plan users can connect the Desktop app via the [`mcp-remote`](https://www.n
 > }
 > ```
 
-3. **Fully restart Claude Desktop** — quit and reopen, not just close the window.
+3. **Fully restart Claude Desktop**: quit and reopen, not just close the window.
 4. On first use, `mcp-remote` opens your browser for OAuth login. After authenticating, tokens are cached locally.
 
 #### Verify
@@ -68,7 +68,7 @@ If it calls the `get_user_memory_buckets` tool and returns your buckets, you're 
 
 **Free plan: `npx` not found.** Install [Node.js](https://nodejs.org). The `mcp-remote` bridge requires it.
 
-**OAuth completes but tools still missing.** Check the URL in your config — no trailing slash, no extra characters should be there.
+**OAuth completes but tools still missing.** Check the URL in your config: no trailing slash, no extra characters should be there.
 
 #### Example prompts
 
