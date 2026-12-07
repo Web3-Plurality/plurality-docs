@@ -45,7 +45,7 @@ Yes. You can share a bucket with other people, with viewer or editor access. A v
 
 ### Are memory buckets encrypted?
 
-The docs describe memory buckets as encrypted, user-owned containers. See [Permissions and privacy](permissions-and-privacy.md) for what that means for access.
+Yes. Memory buckets are encrypted, user-owned containers. See [Permissions and privacy](permissions-and-privacy.md) for what that means for access.
 
 ### Is a memory bucket the same as a Smart Profile?
 

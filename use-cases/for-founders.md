@@ -10,7 +10,7 @@ description: 'Keep product, positioning and investor context in memory buckets a
 
 Founders typically move between a chat assistant, a coding agent, and drafting tools in the same week. Each tool starts without the others' context: a product decision made in Claude is not in Cursor, and positioning you dialed in for a customer email is not in the next ChatGPT chat.
 
-The docs describe memory buckets as user-owned containers you can split by part of life or work (for example work versus personal, or one bucket per project). The [MCP server](../the-plurality-mcp-server/README.md) and the [browser extension](../ai-context-flow/browser-extension.md) both read from and write to those same buckets.
+Memory buckets are user-owned containers you can split by part of life or work (for example work versus personal, or one bucket per project). The [MCP server](../the-plurality-mcp-server/README.md) and the [browser extension](../ai-context-flow/browser-extension.md) both read from and write to those same buckets.
 
 ## How do I set this up for the company?
 

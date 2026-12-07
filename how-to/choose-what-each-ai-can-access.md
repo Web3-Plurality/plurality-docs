@@ -24,7 +24,7 @@ See [Permissions and privacy](../concepts/permissions-and-privacy.md) for the fu
 For headless agents, create a separate [Personal Access Token](create-a-personal-access-token.md) per agent or environment (for example dev, staging and prod), so you can revoke one without affecting the others.
 
 {% hint style="warning" %}
-**[verify]** Steps 2 to 4 are a placeholder. The docs say per-agent and per-bucket permissions exist and are managed in the dashboard, but do not describe the UI. Replace with the exact menu names and a screenshot.
+**[verify]** Steps 2 to 4 are a placeholder. Per-agent and per-bucket permissions exist and are managed in the dashboard, but the UI is not documented yet. Replace with the exact menu names and a screenshot.
 {% endhint %}
 
 ## How do I revoke an agent?
