@@ -1,5 +1,5 @@
 ---
-description: 'Portable AI memory means one memory that ChatGPT, Claude, Cursor and any MCP tool share. How Plurality makes context follow you between AI tools.'
+description: 'Portable AI memory means one memory that ChatGPT, Claude, Cursor and any MCP tool share. How Plurality enables you to carry context between AI tools.'
 ---
 
 # What Is Portable AI Memory? One Memory Across AI Tools
