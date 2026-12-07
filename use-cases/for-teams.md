@@ -1,5 +1,5 @@
 ---
-description: "Share one AI Context Flow memory bucket with your teammates so everyone works from the same brief, in ChatGPT, Claude, Cursor, or any connected MCP tool."
+description: 'Share one memory bucket with teammates so everyone works from the same brief in ChatGPT, Claude, Cursor or any connected MCP tool.'
 ---
 
 # AI memory for teams: one shared context, every teammate's tools

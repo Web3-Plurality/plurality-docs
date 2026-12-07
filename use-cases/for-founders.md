@@ -1,5 +1,5 @@
 ---
-description: "Give your company one AI Context Flow memory bucket for product decisions, positioning, and build context, then reuse it in ChatGPT, Claude, Cursor, and other connected tools."
+description: 'Keep product, positioning and investor context in memory buckets and reuse it in ChatGPT, Claude, Cursor and Lovable through AI Context Flow.'
 ---
 
 # AI memory for founders: one company context across every tool

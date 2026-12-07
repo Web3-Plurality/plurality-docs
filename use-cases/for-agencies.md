@@ -1,5 +1,5 @@
 ---
-description: "Run several client or brand memory buckets in AI Context Flow so each client's voice and brief stay separate, and your team can reuse that context in ChatGPT, Claude, and other connected tools."
+description: 'Keep one memory bucket per client account, share it with your team, and use it in ChatGPT, Claude, Cursor or any MCP tool with AI Context Flow.'
 ---
 
 # AI memory for agencies: one bucket per client, no mixed briefs

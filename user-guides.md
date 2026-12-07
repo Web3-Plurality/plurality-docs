@@ -79,6 +79,5 @@ See [Use cases](use-cases/README.md) for developers, marketers, consultants, age
 
 * [Connect your first AI agent](overview/quickstart.md) — five-minute setup
 * [The Plurality MCP Server](the-plurality-mcp-server/) — the bridge between your context and your tools
-
 * [Use cases](use-cases/README.md) — how different roles use AI Context Flow
 * [FAQ](faq.md)

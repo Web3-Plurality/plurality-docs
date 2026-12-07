@@ -1,5 +1,5 @@
 ---
-description: "Keep one memory bucket for your notes, course materials, and how you like to learn, then reuse it in ChatGPT, Claude, and other AI tools through AI Context Flow."
+description: 'Keep notes, course materials and how you like to learn in a memory bucket, then reuse it in ChatGPT, Claude and other AI tools.'
 ---
 
 # AI memory for students: notes and course materials in every chat

@@ -76,7 +76,6 @@ If the agent answers using information from your memory bucket, you're done. ðŸŽ
 * Add more context to your memory buckets directly from websites, AI chats, MCP or through the [memory studio](https://app.plurality.network/)
 * Create additional buckets for different parts of your life
 * Share Your Memories â€” add collaborators to your memory buckets (advanced team features coming soon)
-
 * Browse [use cases](../use-cases/README.md) for your role
 
 #### Something not working?
