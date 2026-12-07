@@ -20,7 +20,7 @@ description: 'Every AI tool that works with Plurality: ChatGPT, Claude, Claude C
 | Lovable | OAuth or PAT | Connectors → Chat connectors → New MCP server | [Lovable](../the-plurality-mcp-server/connect-your-agents-via-mcp/lovable.md) |
 | TypingMind | PAT | Plugins → MCP Connectors → Add Connector | [TypingMind](../the-plurality-mcp-server/connect-your-agents-via-mcp/typingmind.md) |
 | OpenClaw | PAT | `openclaw.json` | [OpenClaw](../the-plurality-mcp-server/connect-your-agents-via-mcp/openclaw.md) |
-| Grok and Grok bots | OAuth or PAT | Remote custom connector | [Grok](../the-plurality-mcp-server/connect-your-agents-via-mcp/grok.md) |
+| Grok and Grok bots | OAuth or PAT | Settings → Connect Apps → Add a custom connector | [Grok](../the-plurality-mcp-server/connect-your-agents-via-mcp/grok.md) |
 | n8n and agent workflows | PAT | Call the server over HTTP | [n8n](../the-plurality-mcp-server/connect-your-agents-via-mcp/n8n.md) |
 | Replit | OAuth or PAT | Remote MCP server | [Replit](../the-plurality-mcp-server/connect-your-agents-via-mcp/replit.md) |
 | Gemini CLI | OAuth | Add the server URL to `~/.gemini/settings.json` | No guide yet |
