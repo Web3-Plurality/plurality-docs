@@ -11,7 +11,7 @@ description: 'Connect OpenClaw agents to Plurality memory buckets in openclaw.js
 * A Plurality account
 * OpenClaw installed and running (see [OpenClaw's docs](https://docs.openclaw.ai))
 * Edit access to your `openclaw.json` config file
-* An access token from the Memory Studio
+* An access token from the Memory Studio. Personal Access Tokens need a paid AI Context Flow plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
 
 #### Why connect OpenClaw to Plurality
 

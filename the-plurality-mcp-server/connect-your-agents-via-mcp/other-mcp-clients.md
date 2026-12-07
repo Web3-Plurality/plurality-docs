@@ -24,7 +24,7 @@ https://app.plurality.network/mcp
 
 **With OAuth (recommended).** Most modern MCP clients handle OAuth automatically: configure the URL, and on first use the client opens a browser window for authentication. Tokens are cached locally by the client.
 
-**With a Personal Access Token.** For headless environments (CI pipelines, scripts, server-side agents), generate a PAT in your Plurality dashboard and pass it as an Authorization header:
+**With a Personal Access Token.** Personal Access Tokens need a paid AI Context Flow plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/). For headless environments (CI pipelines, scripts, server-side agents), generate a PAT in your Plurality dashboard and pass it as an Authorization header:
 
 ```
 Authorization: Bearer <your_token>

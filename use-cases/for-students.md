@@ -53,7 +53,7 @@ Yes. Share the bucket with viewer or contributor access through a single link, a
 
 ### Is there a student discount or a free plan?
 
-The MCP server is free on all plans, including Free. For current plans, pricing and any discounts, see [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
+The MCP server with OAuth sign-in is included on every plan, including Free. Personal Access Tokens need a paid plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
 
 ### Will my notes be used to train AI models?
 

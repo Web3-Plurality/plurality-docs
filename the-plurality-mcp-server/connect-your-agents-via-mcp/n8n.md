@@ -9,7 +9,7 @@ description: 'Give n8n workflows persistent memory: call the AI Context Flow MCP
 #### Prerequisites
 
 * A Plurality account → [sign up](https://app.plurality.network)
-* A [Personal Access Token](../../how-to/create-a-personal-access-token.md)
+* A [Personal Access Token](../../how-to/create-a-personal-access-token.md). Personal Access Tokens need a paid AI Context Flow plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
 * An n8n instance with an MCP client node
 
 #### Setup

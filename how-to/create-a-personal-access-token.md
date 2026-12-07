@@ -6,6 +6,10 @@ description: 'Create a Plurality Personal Access Token for headless agents, scri
 
 > **TL;DR** In Memory Studio go to **Connect via MCP → Manage MCP tokens → Create Token**, name the token and set its expiry, copy it (it is shown only once), and send it as `Authorization: Bearer plur_pat_xxx` from your MCP client.
 
+## What do I need?
+
+* A paid AI Context Flow plan.
+
 ## When should I use a PAT instead of OAuth?
 
 Use OAuth for desktop apps and IDEs where a browser window can open. Use a PAT where OAuth is impractical: self-hosted agents, headless deployments, scripts, n8n flows and CI pipelines, or clients that do not support OAuth with Dynamic Client Registration.
@@ -50,7 +54,7 @@ The exact format differs per client. See [Windsurf](../the-plurality-mcp-server/
 
 ### Which plans include Personal Access Tokens?
 
-See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/) for what each plan includes. The MCP server is free on all plans.
+A paid plan. The MCP server with OAuth sign-in is included on every plan, including Free. Personal Access Tokens need a paid plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
 
 ### I lost my token. Can I see it again?
 

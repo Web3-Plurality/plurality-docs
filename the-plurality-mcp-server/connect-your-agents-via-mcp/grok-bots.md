@@ -10,6 +10,7 @@ description: 'Give a team of Grok Bots one shared memory with the AI Context Flo
 
 * A Plurality account → [sign up](https://app.plurality.network)
 * One or more Grok Bots
+* For Personal Access Token setup: a paid AI Context Flow plan.
 
 #### Setup
 

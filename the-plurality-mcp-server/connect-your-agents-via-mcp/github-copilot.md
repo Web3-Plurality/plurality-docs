@@ -24,7 +24,7 @@ description: 'Connect GitHub Copilot in VS Code to Plurality memory: add the MCP
 6. Choose **User settings** (all projects) or **Workspace settings** (this project only).
 7. Sign in. GitHub Copilot supports both OAuth and a PAT.
    * **OAuth:** VS Code opens app.plurality.network in your browser. Sign in with your Plurality account, then return to VS Code.
-   * **Personal Access Token:** [Create a PAT in Memory Studio](../../how-to/create-a-personal-access-token.md), then open the `mcp.json` file VS Code created and add your token in an `Authorization` header:
+   * **Personal Access Token:** Personal Access Tokens need a paid AI Context Flow plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/). [Create a PAT in Memory Studio](../../how-to/create-a-personal-access-token.md), then open the `mcp.json` file VS Code created and add your token in an `Authorization` header:
 
 ```json
 {

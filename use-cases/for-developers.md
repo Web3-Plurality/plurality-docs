@@ -58,7 +58,7 @@ Claude Code, Cursor, Windsurf, GitHub Copilot (VS Code), LM Studio, Lovable, Rep
 
 ### Is the MCP server free?
 
-Yes. The MCP server is free on all plans, including Free. See [plans](https://plurality.network/ai-context-flow/).
+Yes. The MCP server with OAuth sign-in is included on every plan, including Free. Personal Access Tokens need a paid plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
 
 ## Related
 

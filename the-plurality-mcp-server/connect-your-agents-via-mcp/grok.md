@@ -16,7 +16,7 @@ description: 'Connect Grok and Grok bots to your Plurality memory buckets as a r
 1. In Grok, open **Settings → Connect Apps** and click **Add a custom connector** at the bottom of the list.
 2. Enter a name (for example _Plurality Memory_) and paste the server URL: `https://app.plurality.network/mcp`
 3. Sign in with your Plurality account when the OAuth window opens.
-4. For bots that cannot complete a sign-in, use a [Personal Access Token](../../how-to/create-a-personal-access-token.md) in an `Authorization: Bearer` header instead.
+4. For bots that cannot complete a sign-in, use a [Personal Access Token](../../how-to/create-a-personal-access-token.md) in an `Authorization: Bearer` header instead. Personal Access Tokens need a paid AI Context Flow plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
 
 #### Verify
 

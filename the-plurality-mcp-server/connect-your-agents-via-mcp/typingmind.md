@@ -8,7 +8,7 @@ description: 'Connect TypingMind to Plurality memory buckets through Plugins, MC
 
 #### Prerequisites
 
-* Personal Access Token from Memory Studio. Read [here](../#personal-access-token-api-key) how to create one.
+* Personal Access Token from Memory Studio. Read [here](../#personal-access-token-api-key) how to create one. Personal Access Tokens need a paid AI Context Flow plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
 
 #### Setup
 

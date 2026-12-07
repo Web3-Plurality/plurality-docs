@@ -20,7 +20,7 @@ description: 'Add the AI Context Flow MCP server to Lovable as a chat connector 
 5. **Server URL**: Enter the address where Lovable can reach your MCP server (https://app.plurality.network/mcp)
    1. **Authentication:**
       * **OAuth (default):** Lovable uses OAuth by default. After you click **Add & authorize**, you’ll be prompted to authorize.
-      * **Bearer token or API key:** If you want, you can also authenticate using a bearer token (PAT, read more [here](../#personal-access-token-api-key)).
+      * **Bearer token or API key:** If you want, you can also authenticate using a bearer token (PAT, read more [here](../#personal-access-token-api-key)). Personal Access Tokens need a paid AI Context Flow plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
    2. **Add server**. The AI Context Flow MCP server now appears in your list of chat connectors and can provide contextual data for builds.
 
 #### Use it

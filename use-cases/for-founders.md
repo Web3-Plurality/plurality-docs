@@ -52,7 +52,7 @@ Yes, any MCP-compatible agent you connect can read and write your buckets, plus 
 
 ### Which plan do I need?
 
-The MCP server is free on all plans, including Free. For plan details, see [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
+The MCP server with OAuth sign-in is included on every plan, including Free. Personal Access Tokens need a paid plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
 
 ## Related
 

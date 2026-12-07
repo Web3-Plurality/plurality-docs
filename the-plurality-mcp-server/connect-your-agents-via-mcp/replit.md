@@ -15,7 +15,7 @@ description: 'Connect Replit to your Plurality memory buckets through MCP so app
 
 1. In Replit, open the settings where you add MCP servers or integrations.
 2. Add a remote MCP server with the URL `https://app.plurality.network/mcp`.
-3. Sign in with OAuth when prompted. If OAuth is not offered, add the header `Authorization: Bearer plur_pat_xxx` with a [Personal Access Token](../../how-to/create-a-personal-access-token.md).
+3. Sign in with OAuth when prompted. If OAuth is not offered, add the header `Authorization: Bearer plur_pat_xxx` with a [Personal Access Token](../../how-to/create-a-personal-access-token.md). Personal Access Tokens need a paid AI Context Flow plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
 
 #### Verify
 

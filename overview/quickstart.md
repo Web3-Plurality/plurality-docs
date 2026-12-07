@@ -88,4 +88,4 @@ Ask _"What's in my Plurality memory?"_ in a new chat. If the agent does not call
 
 **Do I need to install anything?** Not for MCP in most clients. The browser extension is optional.
 
-**Is it free?** There is a free plan, and the MCP server is included on every plan.
+**Is it free?** There is a free plan. The MCP server with OAuth sign-in is included on every plan, including Free. Personal Access Tokens need a paid plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).

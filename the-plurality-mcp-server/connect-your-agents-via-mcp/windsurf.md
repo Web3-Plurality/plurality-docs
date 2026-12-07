@@ -33,7 +33,7 @@ Windsurf supports both OAuth and a Personal Access Token (PAT). Use OAuth if you
 }
 ```
 
-**Option B: Personal Access Token.** Add your token in an `Authorization` header:
+**Option B: Personal Access Token.** Personal Access Tokens need a paid AI Context Flow plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/). Add your token in an `Authorization` header:
 
 ```json
 {

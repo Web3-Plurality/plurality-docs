@@ -44,7 +44,7 @@ Then [verify the connection](../../how-to/verify-your-mcp-connection.md).
 
 #### Should I use OAuth or a Personal Access Token?
 
-Use OAuth for desktop apps and IDEs where a browser window can open. Use a PAT for headless agents, scripts, n8n flows, CI, and clients without OAuth support.
+Use OAuth for desktop apps and IDEs where a browser window can open. Use a PAT for headless agents, scripts, n8n flows, CI, and clients without OAuth support. The MCP server with OAuth sign-in is included on every plan, including Free. Personal Access Tokens need a paid plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
 
 #### Can I connect several tools at once?
 

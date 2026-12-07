@@ -135,7 +135,7 @@ Check out guides for individual tools and the different MCP setups in the next s
 
 #### Is the AI Context Flow MCP server free?
 
-The MCP server is included on every plan, including Free. See [plans](https://plurality.network/ai-context-flow/).
+The MCP server with OAuth sign-in is included on every plan, including Free. Personal Access Tokens need a paid plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
 
 #### Which AI tools can connect?
 

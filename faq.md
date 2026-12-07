@@ -59,7 +59,7 @@ Ask _"What's in my Plurality memory?"_. See [Verify your MCP connection](how-to/
 
 ### Is Plurality free?
 
-Yes. There is a free plan, and the MCP server is free on all plans. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
+Yes. There is a free plan. The MCP server with OAuth sign-in is included on every plan, including Free. Personal Access Tokens need a paid plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
 
 ## Privacy and data
 

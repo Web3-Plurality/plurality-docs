@@ -10,7 +10,7 @@ description: 'Connect LM Studio 0.3.5+ to the AI Context Flow MCP server with a 
 
 * LM Studio **0.3.5 or later**
 * A loaded model with tool calling capability (Mistral, Llama 3.1+, Qwen 2.5, or similar)
-* Plurality access token from memory studio. Read [here](../#personal-access-token-api-key) how to create it.
+* Plurality access token from memory studio. Read [here](../#personal-access-token-api-key) how to create it. Personal Access Tokens need a paid AI Context Flow plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
 
 #### Setup
 
