@@ -1,5 +1,5 @@
 ---
-description: 'Connect any MCP-compatible agent to your Plurality memory buckets. Server URL, OAuth 2.1 and token auth, the 7 tools it exposes, and permissions.'
+description: 'Connect any MCP-compatible agent to your Plurality memory buckets. Server URL, OAuth 2.1 and token auth, the 20 tools it exposes, and permissions.'
 icon: link-simple
 ---
 
@@ -14,9 +14,9 @@ icon: link-simple
 | Server URL | `https://app.plurality.network/mcp` |
 | Transport | Streamable HTTP (remote, nothing to install for most clients) |
 | Authentication | OAuth 2.1 with Dynamic Client Registration, or a Personal Access Token |
-| Tools | 7 ([reference](../reference/mcp-tools.md)) |
+| Tools | 20 ([reference](../reference/mcp-tools.md)) |
 | Source code | [github.com/Web3-Plurality/plurality-mcp-server](https://github.com/Web3-Plurality/plurality-mcp-server) |
-| Listed on | Glama, mcpservers.org, mcp.so |
+| Listed on | [Glama](https://glama.ai/mcp/servers/Web3-Plurality/plurality-mcp-server), [mcpservers.org](https://mcpservers.org/servers/web3-plurality/plurality-mcp-server), [mcp.so](https://mcp.so/servers/plurality-mcp-server) |
 
 ### What is MCP?
 
@@ -59,17 +59,17 @@ The server is the _only_ component that talks to outside agents. Your memory buc
 
 ### What's exposed
 
-The AI Context Flow MCP Server exposes the following tools to connected agents:
+The AI Context Flow MCP Server exposes 20 tools to connected agents:
 
-| Tool                          | Description                                            |
-| ----------------------------- | ------------------------------------------------------ |
-| `get_user_memory_buckets`     | List all memory buckets for the user                   |
-| `list_items_in_memory_bucket` | List stored items in a specific bucket (metadata only) |
-| `search_memory`               | Semantic search across buckets with relevance scoring  |
-| `read_context`                | Read the full content of a stored item (paginated)     |
-| `save_memory`                 | Save text content to a specific memory bucket          |
-| `save_conversation`           | Save a conversation (chat history) to a memory bucket  |
-| `create_memory_bucket`        | Create a new memory bucket                             |
+| Group | Tools |
+| --- | --- |
+| Find and read | `get_user_memory_buckets`, `list_items_in_memory_bucket`, `search_memory`, `read_context`, `get_bucket_activity`, `get_bucket_access` |
+| Save and create | `save_memory`, `save_conversation`, `create_memory_bucket` |
+| Edit and organize | `update_context_metadata`, `replace_context_content`, `move_context`, `copy_context`, `rename_bucket`, `duplicate_bucket` |
+| Delete and restore | `delete_context`, `restore_context` |
+| Version history | `get_context_versions`, `read_context_version`, `restore_context_to_version` |
+
+See the [MCP tools reference](../reference/mcp-tools.md) for what each tool does.
 
 Connected agents can **read** your context and **write** new context back to your buckets. For example, context saved from Cursor is immediately available in Claude or ChatGPT, with no manual syncing.
 

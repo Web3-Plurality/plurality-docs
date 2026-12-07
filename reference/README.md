@@ -9,7 +9,7 @@ icon: book
 
 | Page | Use it for |
 | --- | --- |
-| [MCP tools](mcp-tools.md) | The 7 tools the MCP server exposes, and what each one does |
+| [MCP tools](mcp-tools.md) | The 20 tools the MCP server exposes, and what each one does |
 | [Supported AI clients](supported-ai-clients.md) | Every supported tool, its auth method and setup guide |
 | [Troubleshooting](troubleshooting.md) | Fixes for common connection problems, by client |
 | [Glossary](glossary.md) | Definitions of Plurality terms |

@@ -18,7 +18,7 @@ description: 'Definitions of Plurality terms: memory bucket, AI Context Flow, Me
 
 **MCP server (Plurality).** The bridge at `https://app.plurality.network/mcp` that exposes your memory buckets to MCP-compatible agents. See [The AI Context Flow MCP Server](../the-plurality-mcp-server/README.md).
 
-**MCP tool.** A function an agent can call on an MCP server. Plurality exposes seven. See [MCP tools](mcp-tools.md).
+**MCP tool.** A function an agent can call on an MCP server. The AI Context Flow MCP server exposes 20. See [MCP tools](mcp-tools.md).
 
 **Memory bucket.** An encrypted, user-owned container of context, for example _Work_ or _Client A_. See [Memory buckets](../concepts/memory-buckets.md).
 

@@ -34,7 +34,7 @@ See Authentication on the MCP Server page for the full PAT setup.
 
 #### What the server exposes
 
-Once connected, the client has access to seven tools: `get_user_memory_buckets`, `list_items_in_memory_bucket`, `search_memory`, `read_context`, `save_memory`, `save_conversation`, `create_memory_bucket`. See The AI Context Flow MCP Server for details.
+Once connected, the client has access to 20 tools for finding, reading, saving, editing, organizing, deleting, restoring and versioning your memory. See the [MCP tools reference](../../reference/mcp-tools.md) for the full list.
 
 #### Verify
 
