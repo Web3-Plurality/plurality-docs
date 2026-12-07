@@ -1,4 +1,5 @@
 ---
+description: 'Use the Smart Profiles Wallet SDK for web3 functions: connected accounts, signatures, balances, transactions, block number and contract calls.'
 metaLinks:
   alternates:
     - >-

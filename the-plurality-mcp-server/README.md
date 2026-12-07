@@ -1,10 +1,22 @@
 ---
+description: 'Connect any MCP-compatible agent to your Plurality memory buckets. Server URL, OAuth 2.1 and token auth, the 7 tools it exposes, and permissions.'
 icon: link-simple
 ---
 
-# The Plurality MCP Server
+# Plurality MCP Server: Give AI Agents Persistent Memory
 
 > **TL;DR** The Plurality MCP Server exposes your memory buckets to any AI agent that speaks the Model Context Protocol. Connect once per tool, authenticate (via OAuth or a personal access token), and your context flows automatically (in both directions).
+
+### Quick facts
+
+| | |
+| --- | --- |
+| Server URL | `https://app.plurality.network/mcp` |
+| Transport | Streamable HTTP (remote, nothing to install for most clients) |
+| Authentication | OAuth 2.1 with Dynamic Client Registration, or a Personal Access Token |
+| Tools | 7 ([reference](../reference/mcp-tools.md)) |
+| Source code | [github.com/Web3-Plurality/plurality-mcp-server](https://github.com/Web3-Plurality/plurality-mcp-server) |
+| Listed on | Glama, mcpservers.org, mcp.so |
 
 ### What is MCP?
 
@@ -87,7 +99,7 @@ For environments where OAuth is impractical —  self-hosted agents, headless de
 1. Generate a token in your Plurality dashboard under \
    &#xNAN;**`Connect via MCP → Manage MCP Tokens → Create Token`**.
 
-<figure><img src="../.gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (6).png" alt="Memory Studio Connect via MCP screen with Manage MCP Tokens and the Create Token button"><figcaption></figcaption></figure>
 
 1. When you click on Create Token, you need to give your token a name and set its expiry. Copy the PAT that gets generated (we show it only once)
 2. In your MCP client's configuration, add an `Authorization` header:
@@ -118,3 +130,28 @@ Tokens (both OAuth and PAT) are cached locally by the client. Plurality never re
 ### Next Steps
 
 Check out guides for individual tools and the different MCP setups in the next section.&#x20;
+
+### Frequently asked questions
+
+#### Is the Plurality MCP server free?
+
+The product site says the MCP server is included on every plan, including Free.
+
+#### Which AI tools can connect?
+
+Claude, ChatGPT, Claude Code, Cursor, Windsurf, GitHub Copilot, LM Studio, Lovable, TypingMind, OpenClaw, Grok, n8n, Replit and any other client with streamable HTTP. See [Supported AI clients](../reference/supported-ai-clients.md).
+
+#### Can agents write to my memory, or only read?
+
+Both. Agents can save memories, save conversations and create buckets, within the permissions you set.
+
+#### Does Plurality see the credentials of my AI tools?
+
+No. Tokens are cached locally by the client, and Plurality never receives, stores or sees the credentials of the AI tools you connect.
+
+### Related
+
+* [Connect your agents via MCP](connect-your-agents-via-mcp/README.md)
+* [MCP tools reference](../reference/mcp-tools.md)
+* [Create a Personal Access Token](../how-to/create-a-personal-access-token.md)
+* [Troubleshooting](../reference/troubleshooting.md)

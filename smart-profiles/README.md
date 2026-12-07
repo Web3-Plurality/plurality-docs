@@ -1,11 +1,12 @@
 ---
+description: 'Smart Profiles are Plurality''s earlier decentralized, user-owned profiles for apps and AI agents, and the model that today''s memory buckets grew from.'
 icon: address-card
 metaLinks:
   alternates:
     - https://app.gitbook.com/s/5fQAYcOwyn4lTcBwpkV4/tokenomics
 ---
 
-# Smart Profiles
+# Smart Profiles: Plurality's Original User-Owned Context Model
 
 > 📜 **Smart Profiles are a previous product iteration of Plurality Network.**
 >
@@ -40,3 +41,8 @@ Users retain 100% ownership of their data. No platform owns, controls, or can ma
 #### Integration into Apps
 
 Smart Profiles are a decentralized login mechanism that can be integrated into any app. We cover the developer guides for its integration in the next sections.
+
+#### Related
+
+* [Smart Profiles vs memory buckets](smart-profiles-and-memory-buckets.md)
+* [Memory buckets](../concepts/memory-buckets.md)

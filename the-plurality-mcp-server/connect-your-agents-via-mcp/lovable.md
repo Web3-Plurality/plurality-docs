@@ -1,8 +1,8 @@
 ---
-description: 'Last updated: April, 2026'
+description: 'Add the Plurality MCP server to Lovable as a chat connector with OAuth or a Personal Access Token so app builds start from your saved context.'
 ---
 
-# Lovable
+# Connect Lovable to Plurality Memory via MCP
 
 > **TL;DR** Lovable's paid plans support MCP directly in the builder. Connect once and your memory becomes a live data source for whatever you build.
 
@@ -40,3 +40,25 @@ In a Lovable prompt, ask the builder to read from Plurality. If it returns conte
 **MCP option missing in Connectors.** You're on a Free plan. MCP requires a paid plan.
 
 **OAuth completes but Lovable doesn't see the tools.** Refresh the project page after authentication.
+
+#### Example prompts
+
+* _"Read my product bucket and build the onboarding screen to match our brand rules."_
+* _"Save the component decisions we made to my product bucket."_
+
+#### Limitations
+
+* MCP in the Lovable builder needs a paid Lovable plan.
+
+#### Frequently asked questions
+
+**Which memory buckets can Lovable see?** Only the buckets you permit for this connection. See [Choose what each AI can access](../../how-to/choose-what-each-ai-can-access.md).
+
+**Will context saved here show up in my other AI tools?** Yes. Every connected tool reads and writes the same buckets, so a memory saved from Lovable is available in ChatGPT, Claude, Cursor and the rest.
+
+#### Related
+
+* [For founders](../../use-cases/for-founders.md)
+* [For marketers](../../use-cases/for-marketers.md)
+* [Verify your MCP connection](../../how-to/verify-your-mcp-connection.md)
+* [Troubleshooting](../../reference/troubleshooting.md)

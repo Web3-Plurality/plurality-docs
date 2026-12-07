@@ -1,4 +1,8 @@
-# Architecture at a Glance
+---
+description: 'How Plurality works end to end: encrypted memory buckets, the AI Context Flow extension, the MCP server and the AI agents that read your context.'
+---
+
+# Plurality Architecture: Memory Buckets, MCP Server & Agents
 
 > **TL;DR** OCL has three layers. \
 > \
@@ -9,7 +13,7 @@
 > \
 > You own everything in the bottom layer (your memory buckets).
 
-#### The four layers
+#### The three layers
 
 ```
                     ┌─────────────────────────────────┐
@@ -34,7 +38,7 @@
 
 #### Layer 1 — Memory Buckets (the primitive)
 
-A memory bucket is an encrypted, user-owned container of context. You can have multiple bucket for different parts of your life e.g. work, personal, health, a side project, and each one holds whatever context belongs to that slice of you.
+A memory bucket is an encrypted, user-owned container of context. You can have multiple buckets for different parts of your life e.g. work, personal, health, a side project, and each one holds whatever context belongs to that slice of you.
 
 #### Layer 2a — AI Context Flow (the product)
 
@@ -83,3 +87,17 @@ When you ask ChatGPT website _"what was I working on last week?"_ and then press
 > Note: The prompt optimization feature in AI Context Flow browser extension currently only works on the websites of ChatGPT, Claude, Gemini, Perplexity and Grok.
 
 In both cases, you see a better, more fitting answer. The context never leaves your control without permission, and the answer is grounded in _your_ history and is not a generic guess.
+
+#### Frequently asked questions
+
+**Where is my context stored?** In your memory buckets: encrypted, user-owned containers. See [Memory buckets](../concepts/memory-buckets.md).
+
+**Do I need both the extension and the MCP server?** No. Use either or both; they read from and write to the same buckets.
+
+**Can a connected agent see all my buckets?** No. Permissions are per agent and per bucket. See [Permissions and privacy](../concepts/permissions-and-privacy.md).
+
+#### Related
+
+* [Concepts](../concepts/README.md)
+* [MCP tools reference](../reference/mcp-tools.md)
+* [Glossary](../reference/glossary.md)

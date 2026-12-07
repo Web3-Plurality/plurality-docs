@@ -1,8 +1,8 @@
 ---
-description: 'Last updated: April, 2026'
+description: 'Connect Claude Desktop or Claude.ai to Plurality memory with a custom connector, or with mcp-remote on the free plan. OAuth setup, verify and fixes.'
 ---
 
-# Claude Desktop/Web
+# Add Plurality Memory to Claude Desktop & Claude.ai via MCP
 
 > **TL;DR** Paid plans connect via the Connectors UI in Settings. Free plans on Desktop connect via the `mcp-remote` config bridge.
 
@@ -69,3 +69,29 @@ If it calls the `get_user_memory_buckets` tool and returns your buckets, you're 
 **Free plan: `npx` not found.** Install [Node.js](https://nodejs.org). The `mcp-remote` bridge requires it.
 
 **OAuth completes but tools still missing.** Check the URL in your config — no trailing slash, no extra characters should be there.
+
+#### Example prompts
+
+* _"What's in my Plurality memory?"_
+* _"Read my Atlas API bucket and help me plan this sprint."_
+* _"Save the decision we just made, with the trade-offs, to Atlas API."_
+
+#### Limitations
+
+* On the free Desktop plan you need Node.js for the `mcp-remote` bridge.
+* Claude decides when to call Plurality tools. Ask explicitly if it does not.
+
+#### Frequently asked questions
+
+**Which memory buckets can Claude see?** Only the buckets you permit for this connection. See [Choose what each AI can access](../../how-to/choose-what-each-ai-can-access.md).
+
+**Will context saved here show up in my other AI tools?** Yes. Every connected tool reads and writes the same buckets, so a memory saved from Claude is available in ChatGPT, Claude, Cursor and the rest.
+
+**Does this work on claude.ai in the browser?** Yes, on paid plans through the Connectors UI. The [browser extension](../../ai-context-flow/browser-extension.md) also works on claude.ai.
+
+#### Related
+
+* [Share memory between ChatGPT and Claude](../../use-cases/share-memory-between-chatgpt-and-claude.md)
+* [For consultants](../../use-cases/for-consultants.md)
+* [Verify your MCP connection](../../how-to/verify-your-mcp-connection.md)
+* [Troubleshooting](../../reference/troubleshooting.md)

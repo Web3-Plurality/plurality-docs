@@ -1,4 +1,8 @@
-# Quickstart
+---
+description: 'Create a memory bucket, connect ChatGPT, Claude or Cursor through MCP, and ask your first context-aware question in about five minutes.'
+---
+
+# Plurality Quickstart: Connect AI Memory in 5 Minutes
 
 > **TL;DR** Get your first AI agent reading your context in under five minutes
 
@@ -72,3 +76,16 @@ If the agent answers using information from your memory bucket, you're done. ðŸŽ
 * Add more context to your memory buckets directly from websites, AI chats, MCP or through the [memory studio](https://app.plurality.network/)
 * Create additional buckets for different parts of your life
 * Share Your Memories â€” add collaborators to your memory buckets (advanced team features coming soon)
+* Browse [use cases](../use-cases/README.md) for your role
+
+#### Something not working?
+
+Ask _"What's in my Plurality memory?"_ in a new chat. If the agent does not call `get_user_memory_buckets`, see [Verify your MCP connection](../how-to/verify-your-mcp-connection.md) and [Troubleshooting](../reference/troubleshooting.md).
+
+#### Frequently asked questions
+
+**How long does setup take?** About five minutes: one to two minutes per tool for most MCP clients.
+
+**Do I need to install anything?** Not for MCP in most clients. The browser extension is optional.
+
+**Is it free?** There is a free plan, and the MCP server is included on every plan.

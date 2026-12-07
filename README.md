@@ -1,11 +1,12 @@
 ---
+description: 'Docs for Plurality: user-owned memory buckets, the AI Context Flow extension and an MCP server that gives ChatGPT, Claude and Cursor your context.'
 icon: telescope
 metaLinks:
   alternates:
     - https://app.gitbook.com/s/5fQAYcOwyn4lTcBwpkV4/
 ---
 
-# Overview
+# Plurality Docs: Open Context Layer, AI Context Flow & MCP
 
 > **TL;DR** The Open Context Layer (OCL) is a user-owned system for managing and sharing context across AI agents and apps. You control the context you generate (preferences, identity, history, knowledge, intent) and decide who can access it, when, and how.
 
@@ -40,13 +41,41 @@ OCL has three pieces that build on each other:
 
 [**AI Context Flow**](https://chromewebstore.google.com/detail/ai-context-flow-ai-memory/cfegfckldnmbdnimjgfamhjnmjpcmgnf) is the browser extension that makes memory buckets useful day-to-day. It captures context from your existing apps, websites and conversations. It allows you to organize your context, and prepares it to be shared with the AI tools you actually use.
 
-**The Plurality MCP Server** is the bridge. It exposes your memory buckets to any AI agent that speaks the [Model Context Protocol](https://modelcontextprotocol.io) — Claude, Claude Code, ChatGPT, OpenClaw, Cursor, GitHub Copilot, Lovable, LMStudio, and others — so they can read your context (with your permission) without you provide context in each new session.
+**The Plurality MCP Server** is the bridge. It exposes your memory buckets to any AI agent that speaks the [Model Context Protocol](https://modelcontextprotocol.io) — Claude, Claude Code, ChatGPT, OpenClaw, Cursor, GitHub Copilot, Lovable, LMStudio, and others — so they can read your context (with your permission) without you having to provide context again in each new session.
 
 #### Where to go next
 
 * **New here?** Read [Architecture at a glance](overview/architecture-at-a-glance.md) for a one-page overview of the system.
 * **Want to try it now?** Jump to the [Quickstart](overview/quickstart.md) — five minutes to your first context-aware agent.
 * **Just interested in connecting MCP?** Jump to the relevant [guides](the-plurality-mcp-server/connect-your-agents-via-mcp/).
+
+## Explore the docs
+
+| Section | What you will find |
+| --- | --- |
+| [Concepts](concepts/README.md) | Memory buckets, permissions, portable AI memory |
+| [Use cases](use-cases/README.md) | Developers, marketers, consultants, agencies, teams, founders, students, AI workflows |
+| [How-to guides](how-to/README.md) | Create a bucket, control access, create a token, share, export |
+| [Reference](reference/README.md) | MCP tools, supported clients, troubleshooting, glossary |
+| [FAQ](faq.md) | Short answers to common questions |
+
+## Frequently asked questions
+
+#### What is Plurality?
+
+Plurality Network builds the Open Context Layer: a user-owned system that stores your context in encrypted memory buckets and shares it with the AI tools you choose.
+
+#### What is AI Context Flow?
+
+The product that makes memory buckets useful: [Memory Studio](ai-context-flow/memory-studio.md) plus a [browser extension](ai-context-flow/browser-extension.md) for ChatGPT, Claude, Gemini, Perplexity and Grok.
+
+#### Which AI tools work with Plurality?
+
+Through the MCP server: Claude, ChatGPT, Claude Code, Cursor, Windsurf, GitHub Copilot, LM Studio, Lovable, TypingMind, OpenClaw, Grok, n8n, Replit and other MCP clients. See [Supported AI clients](reference/supported-ai-clients.md).
+
+#### Who owns my context?
+
+You do. You decide which agent or person can access each bucket, and you can revoke access at any time. See [Permissions and privacy](concepts/permissions-and-privacy.md).
 
 ## Join Our Community
 

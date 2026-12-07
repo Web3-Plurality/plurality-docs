@@ -1,8 +1,8 @@
 ---
-description: 'Last updated: April, 2026'
+description: 'Connect Cursor to Plurality memory buckets by adding the MCP server to mcp.json, globally or per project, then sign in with OAuth on first use.'
 ---
 
-# Cursor
+# Add Persistent Memory to Cursor with the Plurality MCP Server
 
 > **TL;DR** Edit one JSON file, restart Cursor, OAuth on first use.
 
@@ -43,3 +43,27 @@ On first use, Cursor opens your browser to complete OAuth. After authentication,
 **OAuth never opens.** Try sending a chat message — Cursor triggers OAuth lazily on first tool call.
 
 **Tools work in one project but not another.** You added project-level config in one and not the other. Move the config to `~/.cursor/mcp.json` for global access.
+
+#### Example prompts
+
+* _"Search my project bucket for the API conventions, then implement the endpoint."_
+* _"Save this architecture decision to my project bucket."_
+
+#### Limitations
+
+* Project-level config only applies to that project. Use the global `~/.cursor/mcp.json` to connect every project.
+
+#### Frequently asked questions
+
+**Which memory buckets can Cursor see?** Only the buckets you permit for this connection. See [Choose what each AI can access](../../how-to/choose-what-each-ai-can-access.md).
+
+**Will context saved here show up in my other AI tools?** Yes. Every connected tool reads and writes the same buckets, so a memory saved from Cursor is available in ChatGPT, Claude, Cursor and the rest.
+
+**Global or project-level config?** Global connects every project; project-level lets you limit Plurality to specific repos.
+
+#### Related
+
+* [For developers](../../use-cases/for-developers.md)
+* [For teams](../../use-cases/for-teams.md)
+* [Verify your MCP connection](../../how-to/verify-your-mcp-connection.md)
+* [Troubleshooting](../../reference/troubleshooting.md)

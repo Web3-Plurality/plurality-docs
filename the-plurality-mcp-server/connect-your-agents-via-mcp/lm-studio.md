@@ -1,8 +1,8 @@
 ---
-description: 'Last updated: April, 2026'
+description: 'Connect LM Studio 0.3.5+ to the Plurality MCP server with a Personal Access Token so local tool-calling models can read and save your context.'
 ---
 
-# LM Studio
+# Use Plurality Memory with Local Models in LM Studio via MCP
 
 > **TL;DR** LM Studio 0.3.5+ supports MCP, so locally-running models can call Plurality tools.
 
@@ -18,7 +18,7 @@ description: 'Last updated: April, 2026'
    * If you don't see it, enable Developer Mode in **Settings → Advanced**.
 2. Click on mcp.json and add the following json
 
-<figure><img src="../../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (7).png" alt="LM Studio Developer tab with mcp.json open for adding the Plurality MCP server"><figcaption></figcaption></figure>
 
 ```json
 {
@@ -26,7 +26,7 @@ description: 'Last updated: April, 2026'
     "plurality-memory": {
       "url": "https://app.plurality.network/mcp",
       "headers": {
-        "Authorization": "Bearer <plur_pat_your-acces-token"
+        "Authorization": "Bearer <plur_pat_your-access-token>"
       }
     }
   }
@@ -34,10 +34,10 @@ description: 'Last updated: April, 2026'
 ```
 
 3. Make sure require authentication is turned on in server settings.\
-   ![](<../../.gitbook/assets/image (8).png>)
+   ![LM Studio server settings with Require Authentication turned on](<../../.gitbook/assets/image (8).png>)
 4. Open a new chat and load a model with tool calling capability. Then on the right side in the program tab, make sure you turn plurality mcp on.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (9).png" alt="LM Studio chat with the Plurality MCP integration switched on in the Program tab"><figcaption></figcaption></figure>
 
 5. Now chat to the model and it will call the plurality mcp tools where necessary.
 
@@ -52,3 +52,28 @@ If the model invokes `search_memory` and returns results, you're connected.
 **Model doesn't call tools even when enabled.** This is a model capability issue, not a connection issue. Some smaller models don't reliably call tools. Try Mistral, Llama 3.1+, or Qwen 2.5.
 
 **Tools fail with timeout.** Local models can be slow on tool calls. Increase the request timeout in LM Studio's developer settings.
+
+#### Example prompts
+
+* _"What's in my Plurality memory?"_
+* _"Search my notes bucket for the outline and expand section two."_
+
+#### Limitations
+
+* You need LM Studio 0.3.5 or later and a model with tool calling, such as Mistral, Llama 3.1+ or Qwen 2.5.
+* LM Studio connects with a Personal Access Token.
+
+#### Frequently asked questions
+
+**Which memory buckets can LM Studio see?** Only the buckets you permit for this connection. See [Choose what each AI can access](../../how-to/choose-what-each-ai-can-access.md).
+
+**Will context saved here show up in my other AI tools?** Yes. Every connected tool reads and writes the same buckets, so a memory saved from LM Studio is available in ChatGPT, Claude, Cursor and the rest.
+
+**Does my local model send my memory anywhere?** The model runs locally; it fetches from your buckets through the MCP server only what the connection is permitted to read.
+
+#### Related
+
+* [For developers](../../use-cases/for-developers.md)
+* [Permissions and privacy](../../concepts/permissions-and-privacy.md)
+* [Verify your MCP connection](../../how-to/verify-your-mcp-connection.md)
+* [Troubleshooting](../../reference/troubleshooting.md)

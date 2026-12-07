@@ -1,8 +1,8 @@
 ---
-description: 'Last updated: April, 2026'
+description: 'Connect OpenClaw agents to Plurality memory buckets in openclaw.json with a Personal Access Token so headless agents read and write shared context.'
 ---
 
-# OpenClaw
+# Give OpenClaw Agents Shared Memory with the Plurality MCP Server
 
 > **TL;DR** Add the Plurality MCP Server to your `openclaw.json`, restart OpenClaw, and authenticate. Your OpenClaw agent gets read and write access to your memory buckets.
 
@@ -93,3 +93,25 @@ Once connected, the Plurality tools are available to your OpenClaw agent in the 
 **`401 Unauthorized` on every call.** Either the PAT expired or the PAT is invalid.Regenerate the token in your memory studio and update the environment variable.
 
 **Tools call slowly or time out.** Semantic search on large buckets can exceed default timeouts. Increase the timeout settings in `openclaw.json`.
+
+#### Example prompts
+
+* _"Before the task, read your bucket and the BUILD bucket. After, save what you learned."_
+* _"Search my memory for open bugs and pick the oldest."_
+
+#### Limitations
+
+* Semantic search on large buckets can exceed default timeouts; see Troubleshoot above.
+
+#### Frequently asked questions
+
+**Which memory buckets can OpenClaw see?** Only the buckets you permit for this connection. See [Choose what each AI can access](../../how-to/choose-what-each-ai-can-access.md).
+
+**Will context saved here show up in my other AI tools?** Yes. Every connected tool reads and writes the same buckets, so a memory saved from OpenClaw is available in ChatGPT, Claude, Cursor and the rest.
+
+#### Related
+
+* [For AI workflows](../../use-cases/for-ai-workflows.md)
+* [For developers](../../use-cases/for-developers.md)
+* [Verify your MCP connection](../../how-to/verify-your-mcp-connection.md)
+* [Troubleshooting](../../reference/troubleshooting.md)
