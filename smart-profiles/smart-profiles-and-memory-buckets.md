@@ -27,10 +27,6 @@ description: 'How Plurality Smart Profiles relate to memory buckets: what carrie
 * Building with ChatGPT, Claude, Cursor or your own agents: use [memory buckets](../concepts/memory-buckets.md) through the [MCP server](../the-plurality-mcp-server/README.md).
 * Maintaining an existing Smart Profiles login integration: see the [Developer Guides](developer-guides/README.md).
 
-{% hint style="warning" %}
-**[verify]** Confirm whether Smart Profiles and their SDKs are still maintained, and whether Smart Profiles data can be moved into memory buckets. Neither is stated in the current docs.
-{% endhint %}
-
 ## Related
 
 * [Smart Profiles](README.md)

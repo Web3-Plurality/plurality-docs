@@ -9,13 +9,11 @@ description: 'Share a Plurality memory bucket with teammates, clients or subcont
 ## How do I share a bucket?
 
 1. Open [Memory Studio](https://app.plurality.network) and select the bucket.
-2. Choose **Share**.
+2. Open the sharing options for that bucket.
 3. Pick the access level: **viewer** (read only) or **contributor** (can add and change context).
 4. Send the link to the person.
 
-{% hint style="warning" %}
-**[verify]** Confirm button names, whether viewers need an account, and whether sharing is on the Free plan.
-{% endhint %}
+For which plans include sharing, see [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
 
 ## What can each role do?
 

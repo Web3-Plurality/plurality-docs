@@ -16,16 +16,9 @@ See [Permissions and privacy](../concepts/permissions-and-privacy.md) for the fu
 
 ## How do I limit an agent to specific buckets?
 
-1. Open your Plurality dashboard ([Memory Studio](https://app.plurality.network)).
-2. Go to the connected agent or MCP connection.
-3. Choose the buckets this agent may use.
-4. Save.
+Permissions are set per agent connection and per bucket, and you manage them in [Memory Studio](https://app.plurality.network), your Plurality dashboard. Only permit the buckets that agent needs for its task.
 
 For headless agents, create a separate [Personal Access Token](create-a-personal-access-token.md) per agent or environment (for example dev, staging and prod), so you can revoke one without affecting the others.
-
-{% hint style="warning" %}
-**[verify]** Steps 2 to 4 are a placeholder. Per-agent and per-bucket permissions exist and are managed in the dashboard, but the UI is not documented yet. Replace with the exact menu names and a screenshot.
-{% endhint %}
 
 ## How do I revoke an agent?
 

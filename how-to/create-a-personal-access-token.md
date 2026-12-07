@@ -50,9 +50,7 @@ The exact format differs per client. See [Windsurf](../the-plurality-mcp-server/
 
 ### Which plans include Personal Access Tokens?
 
-{% hint style="warning" %}
-**[verify]** The pricing table on plurality.network lists PATs under the Plus plan, while the supported platforms FAQ says OAuth and PATs are included on every plan, including Free. Confirm and state the answer here.
-{% endhint %}
+See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/) for what each plan includes. The MCP server is free on all plans.
 
 ### I lost my token. Can I see it again?
 

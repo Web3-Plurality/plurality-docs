@@ -17,8 +17,6 @@ description: 'How Plurality AI Context Flow compares with ChatGPT memory, Claude
 | Control | Limited view of what is stored | View, edit, export and delete every memory |
 | Agents and automations | Not reachable from your own agents | Any MCP agent, including headless agents with a Personal Access Token |
 
-Source: the [AI Context Flow product FAQ](https://plurality.network/ai-context-flow/).
-
 ## When is built-in memory enough?
 
 If you only ever use one AI assistant, its built-in memory may be enough. If you switch between tools, run agents, or work with a team, Plurality gives all of them the same memory.

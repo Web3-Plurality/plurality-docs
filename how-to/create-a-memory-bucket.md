@@ -38,9 +38,7 @@ As many as you need for separate contexts. Storage limits depend on your plan; s
 
 ### Can I rename or delete a bucket later?
 
-{% hint style="warning" %}
-**[verify]** Renaming and deleting buckets are not described in the current docs. Confirm the Memory Studio steps and document them here.
-{% endhint %}
+Yes. You can rename or delete a bucket in [Memory Studio](https://app.plurality.network). Connected agents can also rename a bucket with the `rename_bucket` MCP tool (owner only); the new name must be unique among your buckets. See [MCP tools](../reference/mcp-tools.md).
 
 ## Related
 

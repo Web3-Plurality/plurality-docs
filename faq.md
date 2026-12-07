@@ -59,11 +59,7 @@ Ask _"What's in my Plurality memory?"_. See [Verify your MCP connection](how-to/
 
 ### Is Plurality free?
 
-Yes. There is a free plan, and every new account gets 7 days of Pro free. The MCP server is included on every plan. See current plans on [plurality.network](https://plurality.network/ai-context-flow/).
-
-{% hint style="warning" %}
-**[verify]** Plan details (credits, storage, and whether Personal Access Tokens are on Free or only on Plus and Pro) conflict between pages on plurality.network. Confirm before adding numbers here.
-{% endhint %}
+Yes. There is a free plan, and every new account gets 7 days of Pro free. The MCP server is included on every plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
 
 ## Privacy and data
 

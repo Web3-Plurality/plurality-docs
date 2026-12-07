@@ -23,13 +23,7 @@ description: 'Every AI tool that works with Plurality: ChatGPT, Claude, Claude C
 | Grok and Grok bots | OAuth or PAT | Settings → Connect Apps → Add a custom connector | [Grok](../the-plurality-mcp-server/connect-your-agents-via-mcp/grok.md) |
 | n8n and agent workflows | PAT | Call the server over HTTP | [n8n](../the-plurality-mcp-server/connect-your-agents-via-mcp/n8n.md) |
 | Replit | OAuth or PAT | Remote MCP server | [Replit](../the-plurality-mcp-server/connect-your-agents-via-mcp/replit.md) |
-| Gemini CLI | OAuth | Add the server URL to `~/.gemini/settings.json` | No guide yet |
-| Perplexity | OAuth | Remote MCP connector | No guide yet |
 | Any other MCP client | OAuth or PAT | Streamable HTTP plus OAuth 2.1 with DCR, or a custom Authorization header | [Other MCP clients](../the-plurality-mcp-server/connect-your-agents-via-mcp/other-mcp-clients.md) |
-
-{% hint style="warning" %}
-**[verify]** Gemini CLI and Perplexity are listed as MCP clients on the supported platforms page, but have no docs guide. Confirm the auth method and setup, then add guides. The Replit auth method is also unconfirmed.
-{% endhint %}
 
 ## Which AI websites does the browser extension support?
 
@@ -48,7 +42,7 @@ Browsers: Chrome, Edge and Brave. Firefox and Safari are not supported. See [Bro
 
 * There is no mobile app yet.
 * The extension does not run in Firefox or Safari.
-* In the Gemini app, custom MCP connectors have reached only some personal accounts. Use the extension or Gemini CLI.
+* In the Gemini app, custom MCP connectors have reached only some personal accounts. Use the extension instead.
 * Over MCP, the AI decides when to read or save memory. The extension inserts context only when you ask.
 
 ## Related

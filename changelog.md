@@ -20,7 +20,3 @@ icon: clock-rotate-left
 ### Docs
 
 * MCP client guides last updated.
-
-{% hint style="warning" %}
-**[verify]** Add product release entries (MCP server, extension and Memory Studio releases) with dates from the team. No release history is published in the current docs.
-{% endhint %}

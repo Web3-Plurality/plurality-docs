@@ -12,15 +12,11 @@ Open a memory in [Memory Studio](https://app.plurality.network), click the three
 
 ## How do I delete a memory?
 
-Open the item in Memory Studio and delete it. If an agent saved something wrong, you can also restore an earlier version instead of deleting: click the three dots on the memory and choose **Version history**.
+Open the memory in Memory Studio, click the three dots and choose **Move to trash**. If an agent saved something wrong, you can also restore an earlier version instead of deleting: click the three dots on the memory and choose **Version history**.
 
 ## How do I delete my account?
 
 Follow Plurality's [data delete instructions](https://plurality.network/data-delete-instructions/). Deleting your account permanently erases all your memories, files and account data, except records that must be kept by law, such as invoices.
-
-{% hint style="warning" %}
-**[verify]** These capabilities come from the product FAQ on plurality.network. The exact export, delete and account-deletion steps are not documented yet. Add the menu path, and check that the data delete instructions page matches.
-{% endhint %}
 
 ## Related
 

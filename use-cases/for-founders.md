@@ -28,23 +28,13 @@ The [Quickstart](../overview/quickstart.md) covers the shortest path to a first 
 
 ## What does a week with one company bucket look like?
 
-**Make the product call in Claude.** Talk through an option, then ask Claude to save the decision and the reasons to the company bucket (MCP `save_memory`, or edit the item in Memory Studio). The developers audience page uses this pattern for architecture decisions.
+**Make the product call in Claude.** Talk through an option, then ask Claude to save the decision and the reasons to the company bucket (MCP `save_memory`, or edit the item in Memory Studio).
 
 **Build from the same decision in Cursor or Claude Code.** In a new coding session, ask the agent to search the company bucket before it edits files, so it follows the decision you just saved. See [AI memory for developers](for-developers.md).
 
 **Draft an update or launch note in ChatGPT.** Switch to ChatGPT, still connected to the same bucket, and ask it to draft from the current positioning and the decision you saved. You should not need to paste that context again if the connection is working. See [Share memory between ChatGPT and Claude](share-memory-between-chatgpt-and-claude.md). If you maintain brand or voice rules, the marketers pattern (one bucket for voice and approved claims) is on [AI memory for marketers](for-marketers.md).
 
 **Optional: a cofounder picks up the same bucket.** Share the bucket and let them connect their own tools.
-
-{% hint style="warning" %}
-**[verify]** Sharing permission names, whether a viewer needs an account, and plan limits are listed on the teams page and still need confirmation before you treat them as docs facts.
-{% endhint %}
-
-{% hint style="info" %}
-
-This page does not describe fundraising CRMs, investor databases, cap-table tools, or Slack/email integrations. Those are not documented as AI Context Flow features.
-
-{% endhint %}
 
 ## Frequently asked questions
 
@@ -62,9 +52,7 @@ Yes, any MCP-compatible agent you connect can read and write buckets you permiss
 
 ### Which plan do I need?
 
-{% hint style="warning" %}
-**[verify]** Do not copy pricing here. The product page describes a free plan, a trial, and paid plans. Some marketing copy treats Personal Access Tokens as a Plus or Pro feature, while current MCP docs describe tokens as available for headless use. Confirm plan limits in the docs FAQ before publishing.
-{% endhint %}
+The MCP server is free on all plans, including Free. For plan details, see [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
 
 ## Related
 

@@ -17,7 +17,7 @@ description: 'Reference for all 20 AI Context Flow MCP server tools: search, rea
 | `search_memory` | Semantic search across all your buckets, including buckets shared with you, or only the buckets you pick. Returns previews and relevance scores. Works best with English queries. | `query`, `profile_ids`, `k` | _"Search my memory for the event store decision."_ |
 | `read_context` | Read the full content of an item, with pagination for large documents. | `context_id`, `start_chunk`, `limit` | _"Open the CSV export spec and read it fully."_ |
 | `get_bucket_activity` | Show recent activity in a bucket: items created, edited, renamed, moved, deleted and restored, with who did it and when. | `bucket_id`, `limit` (default 20, max 50) | _"What changed in the Atlas bucket this week?"_ |
-| `get_bucket_access` | List who has access to a bucket and their role (editor or viewer). Owner only. | `bucket_id` | _"Who is my Brand bucket shared with?"_ |
+| `get_bucket_access` | List who has access to a bucket and their role (contributor or viewer). Owner only. | `bucket_id` | _"Who is my Brand bucket shared with?"_ |
 
 ### Save and create
 

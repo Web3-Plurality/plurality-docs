@@ -27,7 +27,7 @@ If you are new to the product, the [Quickstart](../overview/quickstart.md) walks
 
 This walkthrough uses only capture, organize, and reuse. It does not assume a school or LMS integration (none is documented).
 
-**Add the source material.** In Memory Studio, put this week's readings, lecture notes, and a short note about how you like things explained (for example: "use simple examples first, then the formal definition") into the course bucket. The product describes uploading files, pasting notes, and capturing context from the browser.
+**Add the source material.** In Memory Studio, put this week's readings, lecture notes, and a short note about how you like things explained (for example: "use simple examples first, then the formal definition") into the course bucket. You can upload files, paste notes, and capture context from the browser.
 
 **Study a webpage or PDF in the browser.** With the [extension](../ai-context-flow/browser-extension.md) installed, open the reading in Chrome, Edge, or Brave. The sidebar can answer questions about the page you are on and save what matters back to your memory. You can switch between 30+ models in the sidebar.
 
@@ -49,15 +49,11 @@ The extension works in Google Chrome, Microsoft Edge, and Brave. Firefox and Saf
 
 ### Can I share a course bucket with a study group?
 
-{% hint style="warning" %}
-**[verify]** Sharing uses viewer or contributor access through a single link, with revoke at any time. Confirm whether viewers need an account and whether this is appropriate for a study group before publishing this as a student workflow. Task steps will live on [Share a memory bucket](../how-to/share-a-memory-bucket.md). The broader team pattern is on [AI memory for teams](for-teams.md).
-{% endhint %}
+Yes. Share the bucket with viewer or contributor access through a single link, and revoke access at any time. See [Share a memory bucket](../how-to/share-a-memory-bucket.md) for the steps and [AI memory for teams](for-teams.md) for the broader team pattern.
 
 ### Is there a student discount or a free plan?
 
-{% hint style="warning" %}
-**[verify]** Do not publish pricing or a student discount here until the team confirms it. The product page describes a free plan and a trial; treat those figures as marketing copy until they are checked against the shipped product and restated in the docs FAQ.
-{% endhint %}
+The MCP server is free on all plans, including Free. For current plans, pricing and any discounts, see [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
 
 ### Will my notes be used to train AI models?
 
