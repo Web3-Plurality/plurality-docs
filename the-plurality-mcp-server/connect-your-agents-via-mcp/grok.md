@@ -39,6 +39,7 @@ In a new chat, ask: _"What's in my Plurality memory?"_ If Grok calls `get_user_m
 
 #### Related
 
+* [Grok Bots: shared memory for a team of bots](grok-bots.md)
 * [For AI workflows](../../use-cases/for-ai-workflows.md)
 * [MCP tools reference](../../reference/mcp-tools.md)
 * [Connect your agents via MCP](README.md)

@@ -24,6 +24,7 @@
     * [TypingMind](the-plurality-mcp-server/connect-your-agents-via-mcp/typingmind.md)
     * [OpenClaw](the-plurality-mcp-server/connect-your-agents-via-mcp/openclaw.md)
     * [Grok](the-plurality-mcp-server/connect-your-agents-via-mcp/grok.md)
+    * [Grok Bots](the-plurality-mcp-server/connect-your-agents-via-mcp/grok-bots.md)
     * [n8n](the-plurality-mcp-server/connect-your-agents-via-mcp/n8n.md)
     * [Replit](the-plurality-mcp-server/connect-your-agents-via-mcp/replit.md)
     * [Other MCP Clients](the-plurality-mcp-server/connect-your-agents-via-mcp/other-mcp-clients.md)
