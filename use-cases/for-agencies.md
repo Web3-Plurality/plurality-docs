@@ -41,13 +41,13 @@ Separate [memory buckets](../concepts/memory-buckets.md) are the documented way 
 **[verify]** The consultants page says you can download a client's context as Markdown for handover or records, and that you can restore an earlier version from version history. Confirm those steps, then point to [Export or delete your data](../how-to/export-or-delete-your-data.md).
 {% endhint %}
 
-If you also run agents (for example scheduled drafts), give each agent access only to the client buckets it should see, and keep a human approval step for anything that goes to a client. The workflows page states that AI Context Flow does not post, send, or pay on its own. See [AI memory for AI workflows](for-ai-workflows.md).
+If you also run agents (for example scheduled drafts), give each agent access only to the client buckets it should see, and keep a human approval step for anything that goes to a client. AI Context Flow does not post, send, or pay on its own. See [AI memory for AI workflows](for-ai-workflows.md).
 
 ## Frequently asked questions
 
 ### Can one client's context leak into another client's work?
 
-The consultants page states that each client gets its own bucket, and that your AI reads from the bucket you name rather than from one shared account memory. That is the intended control. Built-in ChatGPT or Claude memory is still a single profile per account if you leave it on and do not separate work into Plurality buckets; do not treat that built-in store as client-separated. See [Permissions and privacy](../concepts/permissions-and-privacy.md).
+Each client gets its own bucket, and your AI reads from the bucket you name rather than from one shared account memory. That is the intended control. Built-in ChatGPT or Claude memory is still a single profile per account if you leave it on and do not separate work into Plurality buckets; do not treat that built-in store as client-separated. See [Permissions and privacy](../concepts/permissions-and-privacy.md).
 
 ### Should I use one bucket per client or per brand?
 

@@ -17,7 +17,7 @@ AI Context Flow is built to capture context, organize it into [memory buckets](.
 1. Create an account and open [Memory Studio](../ai-context-flow/memory-studio.md) (the dashboard at [app.plurality.network](https://app.plurality.network)).
 2. [Create a memory bucket](../how-to/create-a-memory-bucket.md) for a course or subject. Add notes, and upload files or paste text into that bucket.
 3. Connect the AI tools you study with:
-   - Use the [browser extension](../ai-context-flow/browser-extension.md) inside web assistants. The [supported platforms](https://plurality.network/ai-context-flow/platforms/) page lists ChatGPT, Claude, Gemini, Perplexity, and Grok, and states that the extension works in Chrome, Edge, and Brave (not Firefox or Safari). On Firefox or Safari you can still use Memory Studio in the browser, or connect tools through the MCP server.
+   - Use the [browser extension](../ai-context-flow/browser-extension.md) inside web assistants. It works with ChatGPT, Claude, Gemini, Perplexity, and Grok in Chrome, Edge, and Brave (not Firefox or Safari). See [supported platforms](https://plurality.network/ai-context-flow/platforms/). On Firefox or Safari you can still use Memory Studio in the browser, or connect tools through the MCP server.
    - Or connect the [Plurality MCP server](../the-plurality-mcp-server/README.md) at `https://app.plurality.network/mcp` and sign in. See the [ChatGPT](../the-plurality-mcp-server/connect-your-agents-via-mcp/chatgpt.md) and [Claude Desktop/Web](../the-plurality-mcp-server/connect-your-agents-via-mcp/claude-desktop-web.md) guides, or the [client list](../the-plurality-mcp-server/connect-your-agents-via-mcp/README.md).
 4. [Verify the connection](../how-to/verify-your-mcp-connection.md) if you used MCP, then start a new chat and ask with the course bucket in mind.
 
@@ -29,7 +29,7 @@ This walkthrough uses only capture, organize, and reuse. It does not assume a sc
 
 **Add the source material.** In Memory Studio, put this week's readings, lecture notes, and a short note about how you like things explained (for example: "use simple examples first, then the formal definition") into the course bucket. The product describes uploading files, pasting notes, and capturing context from the browser.
 
-**Study a webpage or PDF in the browser.** With the [extension](../ai-context-flow/browser-extension.md) installed, open the reading in Chrome, Edge, or Brave. The product page describes a sidebar that can ask about the page you are on and save what matters back to your memory.
+**Study a webpage or PDF in the browser.** With the [extension](../ai-context-flow/browser-extension.md) installed, open the reading in Chrome, Edge, or Brave. The sidebar can answer questions about the page you are on and save what matters back to your memory.
 
 {% hint style="warning" %}
 **[verify]** The product page also says you can switch between "30+ models" in that sidebar. Confirm the current model list and whether this is available on every plan before stating a number in the published docs.
@@ -49,7 +49,7 @@ Yes. Connect them through the [browser extension](../ai-context-flow/browser-ext
 
 ### Does the extension work in Firefox or Safari?
 
-The [supported platforms](https://plurality.network/ai-context-flow/platforms/) page says the extension works in Google Chrome, Microsoft Edge, and Brave, and that Firefox and Safari are not supported. On those browsers you can use Memory Studio or connect tools through the MCP server.
+The extension works in Google Chrome, Microsoft Edge, and Brave. Firefox and Safari are not supported. See [supported platforms](https://plurality.network/ai-context-flow/platforms/). On those browsers you can use Memory Studio or connect tools through the MCP server.
 
 ### Can I share a course bucket with a study group?
 

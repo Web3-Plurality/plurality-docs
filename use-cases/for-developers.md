@@ -48,7 +48,7 @@ No. Keep repo-specific rules in the repo. Put the knowledge that spans tools, re
 * Every MCP connection is scoped per agent, and you can revoke an agent's access at any time.
 * Version history shows what an agent or teammate changed, so you can restore an earlier version.
 * OAuth sign-in for desktop tools, Personal Access Tokens for headless agents and pipelines.
-* Per the product site, your data is never sold or used for training, and you can export everything as Markdown.
+* Your data is never sold or used for training, and you can export everything as Markdown.
 
 ## Frequently asked questions
 
@@ -58,7 +58,7 @@ Claude Code, Cursor, Windsurf, GitHub Copilot (VS Code), LM Studio, Lovable, Rep
 
 ### Is the MCP server free?
 
-The product site says the MCP server is included on every plan, including Free.
+The MCP server is included on every plan, including Free. See [plans](https://plurality.network/ai-context-flow/).
 
 {% hint style="warning" %}
 **[verify]** The pricing table lists Personal Access Tokens under the Plus plan, while the platforms FAQ says PATs are on every plan. Confirm which plans include PATs.

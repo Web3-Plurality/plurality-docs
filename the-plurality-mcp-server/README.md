@@ -135,7 +135,7 @@ Check out guides for individual tools and the different MCP setups in the next s
 
 #### Is the Plurality MCP server free?
 
-The product site says the MCP server is included on every plan, including Free.
+The MCP server is included on every plan, including Free. See [plans](https://plurality.network/ai-context-flow/).
 
 #### Which AI tools can connect?
 

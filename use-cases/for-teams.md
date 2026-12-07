@@ -12,7 +12,7 @@ To create a share link step by step, see [Share a memory bucket](../how-to/share
 
 Each person prompts differently and keeps their own copy of the brief. Built-in memory in a single assistant also stays inside that assistant, so a decision captured in Claude is not in a teammate's ChatGPT or Cursor session.
 
-The product FAQ says teams "share one source of context instead of copying prompts around," and that the same memory can work for teammates and for connected agents. Audience pages describe a single link that grants access to a bucket, with the ability to revoke it later, plus version history so you can see what changed and restore an earlier version.
+Teams share one source of context instead of copying prompts around, and the same memory works for teammates and for connected agents. A single link grants access to a bucket, and you can revoke it later. Version history shows what changed and lets you restore an earlier version.
 
 ## How do I share a bucket with my team?
 
@@ -66,7 +66,7 @@ See [Memory buckets](../concepts/memory-buckets.md).
 
 ### Can our agents use the same shared bucket?
 
-The product FAQ says the same memory can work for teammates, automations, and multi-agent setups. For that pattern, see [AI memory for AI workflows](for-ai-workflows.md). The workflows page states that AI Context Flow stores and serves context and does not post, send, or pay on its own; approvals for those actions belong in your agent or task tools.
+The same memory works for teammates, automations, and multi-agent setups. For that pattern, see [AI memory for AI workflows](for-ai-workflows.md). AI Context Flow stores and serves context and does not post, send, or pay on its own; approvals for those actions belong in your agent or task tools.
 
 ### Is client or brand work any different?
 

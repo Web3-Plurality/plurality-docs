@@ -40,7 +40,7 @@ No. Memory Studio runs in any modern browser, including Firefox and Safari, wher
 
 ### Is there a mobile app?
 
-Not yet, according to the [supported platforms](https://plurality.network/ai-context-flow/platforms/) page.
+Not yet. See [supported platforms](https://plurality.network/ai-context-flow/platforms/) for what works today.
 
 ### Where do I create a Personal Access Token?
 

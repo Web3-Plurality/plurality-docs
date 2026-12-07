@@ -59,7 +59,7 @@ Ask _"What's in my Plurality memory?"_. See [Verify your MCP connection](how-to/
 
 ### Is Plurality free?
 
-There is a free plan, and per the product site every new account gets 7 days of Pro free. The MCP server is included on every plan. See current plans on [plurality.network](https://plurality.network/ai-context-flow/).
+Yes. There is a free plan, and every new account gets 7 days of Pro free. The MCP server is included on every plan. See current plans on [plurality.network](https://plurality.network/ai-context-flow/).
 
 {% hint style="warning" %}
 **[verify]** Plan details (credits, storage, and whether Personal Access Tokens are on Free or only on Plus and Pro) conflict between pages on plurality.network. Confirm before adding numbers here.
@@ -73,7 +73,7 @@ Only the agents and people you allow, per bucket. Revocation is instant. See [Pe
 
 ### Is my data used to train AI models?
 
-According to the product site, Plurality does not sell your data or use it to train AI models.
+No. Plurality does not sell your data or use it to train AI models. See [AI Context Flow](https://plurality.network/ai-context-flow/).
 
 ### Can I export or delete my data?
 
