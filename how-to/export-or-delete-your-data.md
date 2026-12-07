@@ -8,7 +8,7 @@ description: 'Export individual Plurality memories as Markdown, delete individua
 
 ## How do I export my memories?
 
-Open a memory in [Memory Studio](https://app.plurality.network), click the three dots and choose **Download as text**. Export works one memory at a time, not for a whole bucket.
+Open a memory in [Memory Studio](https://app.plurality.network), click the three dots and choose **Download as text**. The memory downloads as a Markdown (`.md`) file. Export works one memory at a time, not for a whole bucket.
 
 ## How do I delete a memory?
 
