@@ -1,5 +1,6 @@
 ---
 description: 'Core ideas behind Plurality: memory buckets, per-agent permissions, portable AI memory and how it compares with the memory built into ChatGPT or Claude.'
+icon: lightbulb
 ---
 
 # Plurality Concepts: How User-Owned AI Memory Works

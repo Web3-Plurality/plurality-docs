@@ -1,5 +1,6 @@
 ---
 description: 'Answers to common questions about Plurality and AI Context Flow: what it is, supported AI tools, MCP setup, pricing, privacy, sharing and data deletion.'
+icon: circle-question
 ---
 
 # Plurality FAQ: AI Context Flow, MCP and Memory Buckets

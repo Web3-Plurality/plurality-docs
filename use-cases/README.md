@@ -1,5 +1,6 @@
 ---
 description: 'How developers, marketers, consultants, agencies, teams, founders, students and AI workflow builders use Plurality to share one AI memory across tools.'
+icon: briefcase
 ---
 
 # Plurality Use Cases: One AI Memory for Every Workflow

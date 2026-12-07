@@ -1,5 +1,6 @@
 ---
 description: 'Changes to Plurality, AI Context Flow, the MCP server and these docs, newest first.'
+icon: clock-rotate-left
 ---
 
 # Plurality Changelog

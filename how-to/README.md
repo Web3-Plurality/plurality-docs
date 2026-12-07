@@ -1,5 +1,6 @@
 ---
 description: 'Task-based Plurality guides: create a memory bucket, control which AI can access it, create a Personal Access Token, verify MCP, share and export data.'
+icon: list-check
 ---
 
 # Plurality How-to Guides

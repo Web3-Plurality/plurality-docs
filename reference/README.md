@@ -1,5 +1,6 @@
 ---
 description: 'Plurality reference: MCP tools, supported AI clients and auth methods, troubleshooting for every client, and a glossary of Plurality terms.'
+icon: book
 ---
 
 # Plurality Reference
