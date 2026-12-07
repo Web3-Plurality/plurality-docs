@@ -19,7 +19,7 @@ Teams share one source of context instead of copying prompts around, and the sam
 1. Create the shared bucket in [Memory Studio](../ai-context-flow/memory-studio.md) and add the brief, decisions, and files the team should work from. See [Create a memory bucket](../how-to/create-a-memory-bucket.md).
 2. Share that bucket with the people who need it. Follow [Share a memory bucket](../how-to/share-a-memory-bucket.md).
 3. Each teammate connects the AI tools they actually use, through the [browser extension](../ai-context-flow/browser-extension.md) or the [MCP server](../the-plurality-mcp-server/README.md). Setup guides: [ChatGPT](../the-plurality-mcp-server/connect-your-agents-via-mcp/chatgpt.md), [Claude Desktop/Web](../the-plurality-mcp-server/connect-your-agents-via-mcp/claude-desktop-web.md), [Cursor](../the-plurality-mcp-server/connect-your-agents-via-mcp/cursor.md), [Claude Code](../the-plurality-mcp-server/connect-your-agents-via-mcp/claude-code.md), and the [full client list](../the-plurality-mcp-server/connect-your-agents-via-mcp/README.md).
-4. Agree which bucket is the source of truth for the project, and [choose what each AI or person can access](../how-to/choose-what-each-ai-can-access.md).
+4. Agree which bucket is the source of truth for the project, and [manage AI agent connections and access](../how-to/choose-what-each-ai-can-access.md).
 5. When someone leaves the project, revoke their access to that bucket.
 
 For which plans include sharing, see [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
@@ -40,11 +40,11 @@ For which plans include sharing, see [AI Context Flow plans and pricing](https:/
 
 ### Can each person use a different AI tool?
 
-Yes, if each tool is connected to the same Plurality memory (extension or MCP). The MCP server exposes the same buckets to any connected client, bounded by the permissions you set. See [The AI Context Flow MCP Server](../the-plurality-mcp-server/README.md) and [permissions and privacy](../concepts/permissions-and-privacy.md).
+Yes, if each tool is connected to the same Plurality memory (extension or MCP). The MCP server exposes the same buckets to any connected client. See [The AI Context Flow MCP Server](../the-plurality-mcp-server/README.md) and [permissions and privacy](../concepts/permissions-and-privacy.md).
 
-### What is the difference between this page and "share a memory bucket"?
+### How is AI memory for teams different from sharing a memory bucket?
 
-This page is the team use case: when to use a shared bucket, how a week of work looks, and what to watch out for. [Share a memory bucket](../how-to/share-a-memory-bucket.md) is the step-by-step task for creating and revoking a share link.
+AI memory for teams covers the team use case: when to use a shared bucket, how a week of work looks, and what to watch out for. [Share a memory bucket](../how-to/share-a-memory-bucket.md) is the step-by-step task for creating and revoking a share link.
 
 ### Can we keep some buckets private to one person?
 

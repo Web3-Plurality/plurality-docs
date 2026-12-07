@@ -1,11 +1,11 @@
 ---
-description: 'Changes to Plurality, AI Context Flow, the MCP server and these docs, newest first.'
+description: 'Changes to Plurality, AI Context Flow and the MCP server, newest first.'
 icon: clock-rotate-left
 ---
 
 # Plurality Changelog
 
-> **TL;DR** Notable changes to the product and the docs, newest first.
+> **TL;DR** Notable changes to Plurality, AI Context Flow and the MCP server, newest first.
 
 ## December 2026
 

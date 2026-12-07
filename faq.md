@@ -59,13 +59,13 @@ Ask _"What's in my Plurality memory?"_. See [Verify your MCP connection](how-to/
 
 ### Is Plurality free?
 
-Yes. There is a free plan, and every new account gets 7 days of Pro free. The MCP server is included on every plan. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
+Yes. There is a free plan, and the MCP server is free on all plans. See [AI Context Flow plans and pricing](https://plurality.network/ai-context-flow/).
 
 ## Privacy and data
 
 ### Who can see my memory?
 
-Only the agents and people you allow, per bucket. Revocation is instant. See [Permissions and privacy](concepts/permissions-and-privacy.md).
+People you share with see only the buckets you share with them, per bucket, with viewer or contributor access. A connected AI agent can reach all of your buckets, plus buckets shared with you; per-bucket permissions for agents are in development. You can revoke any agent connection or person's access at any time, and revocation is instant. See [Permissions and privacy](concepts/permissions-and-privacy.md).
 
 ### Is my data used to train AI models?
 

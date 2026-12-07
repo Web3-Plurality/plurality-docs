@@ -61,7 +61,7 @@ Call the `get_user_memory_buckets` tool. If it returns your buckets, you're conn
 
 #### Frequently asked questions
 
-**Which memory buckets can my client see?** Only the buckets you permit for this connection. See [Choose what each AI can access](../../how-to/choose-what-each-ai-can-access.md).
+**Which memory buckets can my client see?** All of your buckets, plus buckets shared with you. Name the bucket you want in your prompt. Per-bucket permissions for agents are in development. See [Choose what each AI can access](../../how-to/choose-what-each-ai-can-access.md).
 
 **Will context saved here show up in my other AI tools?** Yes. Every connected tool reads and writes the same buckets, so a memory saved from your client is available in ChatGPT, Claude, Cursor and the rest.
 

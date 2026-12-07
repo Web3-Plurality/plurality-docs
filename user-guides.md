@@ -43,11 +43,11 @@ Sort what you've captured into the right memory bucket. You might have one bucke
 
 #### 3. Permission
 
-Decide what each AI agent or other users are allowed to see. Permissions are per-bucket
+Share buckets with other people per bucket, with viewer or contributor access. Each connected AI agent can reach all of your buckets, plus buckets shared with you; per-bucket permissions for agents are in development.
 
 #### 4. Connect
 
-Connect your buckets to AI agents through the **AI Context Flow MCP server**. Once an agent is connected and permissioned, it can read your context the moment it needs to. No more pasting your background into every new conversation or session.
+Connect your buckets to AI agents through the **AI Context Flow MCP server**. Once an agent is connected, it can read your context the moment it needs to. No more pasting your background into every new conversation or session.
 
 ### Why this matters
 

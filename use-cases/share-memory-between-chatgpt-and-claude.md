@@ -30,7 +30,7 @@ This is also useful when a long Claude chat hits its limit: save it, start a new
 
 ### Does this copy my whole ChatGPT memory into Claude?
 
-No. Only what you save to a bucket is shared, and each assistant sees only the buckets you permit.
+No. Only what you save to a bucket is shared. A connected assistant can reach all of your buckets, plus buckets shared with you, so name the bucket you want in your prompt.
 
 ### Does it work with Gemini, Grok and Perplexity too?
 

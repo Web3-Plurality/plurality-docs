@@ -12,7 +12,7 @@ icon: list-check
 | I want to... | Guide |
 | --- | --- |
 | Create a bucket for a project, client or course | [Create a memory bucket](create-a-memory-bucket.md) |
-| Control which AI tools can read each bucket | [Choose what each AI can access](choose-what-each-ai-can-access.md) |
+| Control AI agent connections and revoke access | [Choose what each AI can access](choose-what-each-ai-can-access.md) |
 | Connect a headless agent, script or CI job | [Create a Personal Access Token](create-a-personal-access-token.md) |
 | Check that my AI tool is connected | [Verify your MCP connection](verify-your-mcp-connection.md) |
 | Give a teammate or client access | [Share a memory bucket](share-a-memory-bucket.md) |

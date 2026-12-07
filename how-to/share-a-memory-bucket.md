@@ -19,7 +19,7 @@ For which plans include sharing, see [AI Context Flow plans and pricing](https:/
 
 | Role | Read | Add or edit | Over MCP |
 | --- | --- | --- | --- |
-| Owner | Yes | Yes | Yes, within agent permissions |
+| Owner | Yes | Yes | Yes |
 | Contributor | Yes | Yes | Yes |
 | Viewer | Yes | No | Read only; cannot add information with or without MCP |
 

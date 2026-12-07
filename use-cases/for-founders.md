@@ -38,17 +38,17 @@ The [Quickstart](../overview/quickstart.md) covers the shortest path to a first 
 
 ## Frequently asked questions
 
-### Is this different from the developers or marketers pages?
+### How is AI memory for founders different from AI memory for developers or marketers?
 
-The product is the same. If most of your pain is coding agents forgetting the project, start with [AI memory for developers](for-developers.md). If most of it is keeping a voice or claims consistent, start with [AI memory for marketers](for-marketers.md). This page is for people who do both, and who switch tools in the same week.
+The product is the same. If most of your pain is coding agents forgetting the project, start with [AI memory for developers](for-developers.md). If most of it is keeping a voice or claims consistent, start with [AI memory for marketers](for-marketers.md). AI memory for founders is for people who do both, and who switch tools in the same week.
 
 ### Can I keep company context out of a personal ChatGPT memory?
 
-Use separate buckets and only name or attach the company bucket when you want the tool to see it. Built-in ChatGPT or Claude memory is a different store; this page is about Plurality buckets. See [Permissions and privacy](../concepts/permissions-and-privacy.md).
+Use separate buckets and only name or attach the company bucket when you want the tool to see it. Built-in ChatGPT or Claude memory is a different store from Plurality buckets. See [Permissions and privacy](../concepts/permissions-and-privacy.md).
 
 ### Can a small agent team use the same company bucket?
 
-Yes, any MCP-compatible agent you connect can read and write buckets you permission it for. For multi-agent and automation patterns (including the limit that AI Context Flow does not post, send, or pay on its own), see [AI memory for AI workflows](for-ai-workflows.md).
+Yes, any MCP-compatible agent you connect can read and write your buckets, plus buckets shared with you. Name the company bucket in your prompt so the agent uses it. For multi-agent and automation patterns (including the limit that AI Context Flow does not post, send, or pay on its own), see [AI memory for AI workflows](for-ai-workflows.md).
 
 ### Which plan do I need?
 

@@ -52,7 +52,7 @@ In a Lovable prompt, ask the builder to read from Plurality. If it returns conte
 
 #### Frequently asked questions
 
-**Which memory buckets can Lovable see?** Only the buckets you permit for this connection. See [Choose what each AI can access](../../how-to/choose-what-each-ai-can-access.md).
+**Which memory buckets can Lovable see?** All of your buckets, plus buckets shared with you. Name the bucket you want in your prompt. Per-bucket permissions for agents are in development. See [Choose what each AI can access](../../how-to/choose-what-each-ai-can-access.md).
 
 **Will context saved here show up in my other AI tools?** Yes. Every connected tool reads and writes the same buckets, so a memory saved from Lovable is available in ChatGPT, Claude, Cursor and the rest.
 

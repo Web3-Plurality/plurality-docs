@@ -1,20 +1,21 @@
 ---
-description: 'How Plurality controls access to your AI memory: per-agent and per-bucket permissions, viewer and contributor sharing, instant revocation and data ownership.'
+description: 'How Plurality controls access to your AI memory: separate agent connections, per-bucket sharing with people, viewer and contributor roles, instant revocation and data ownership.'
 ---
 
 # Permissions and Privacy: Who Can See Your AI Memory
 
-> **TL;DR** You own your memory buckets. Each connected AI agent and each person you share with gets access only to the buckets you allow, and you can revoke that access at any time. Plurality does not sell your data or use it to train AI models.
+> **TL;DR** You own your memory buckets. Each connected AI agent can reach all of your buckets, plus buckets shared with you, and you can revoke any connection at any time. People you share with get access only to the buckets you share, per bucket. Plurality does not sell your data or use it to train AI models.
 
 ## How do permissions work?
 
-The [AI Context Flow MCP Server](../the-plurality-mcp-server/README.md) enforces three rules:
+The [AI Context Flow MCP Server](../the-plurality-mcp-server/README.md) enforces these rules:
 
-1. **Per-agent permissions.** Each connected agent has its own access scope. Granting Claude Desktop access to your _Work_ bucket does not grant any other tool access to it.
-2. **Per-bucket permissions.** Buckets are independent units. An agent permitted on one is not automatically permitted on others.
-3. **Revocation is instant.** Remove a permission in your Plurality dashboard and the agent loses access on its next request.
+1. **Agents reach all your buckets.** Today, a connected agent can reach all of your buckets, plus buckets shared with you. Per-bucket permissions for agents are in development. Name the bucket you want in your prompt.
+2. **Separate connections.** Each connection, OAuth client and Personal Access Token is separate. Revoking one does not affect the others.
+3. **Per-bucket sharing with people.** When you share with another person, you share one bucket at a time with viewer or contributor access.
+4. **Revocation is instant.** Revoke a connection or delete a token in your Plurality dashboard and the agent loses access on its next request.
 
-When an agent makes a request, the server verifies authentication, checks permissions, and only then fetches or writes context.
+When an agent makes a request, the server verifies authentication and then fetches or writes context.
 
 ## What happens when I share a bucket with someone?
 
@@ -36,11 +37,11 @@ Treat them like passwords. Never commit them to source control, and rotate them 
 
 ### Can an AI agent see all of my buckets?
 
-No. It sees only the buckets you have permitted for that agent.
+Yes. Today, a connected agent can reach all of your buckets, plus buckets shared with you. Per-bucket permissions for agents are in development. To keep an agent's work focused, name the bucket you want in your prompt, for example _"Using my Work bucket, ..."_.
 
 ### Does the browser extension send context automatically?
 
-No. The extension inserts context when you ask for it. Over MCP, the AI decides when to read or save memory, within the permissions you set.
+No. The extension inserts context when you ask for it. Over MCP, the AI decides when to read or save memory.
 
 ### What happens to my data if I delete my account?
 

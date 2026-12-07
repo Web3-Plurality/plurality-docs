@@ -32,9 +32,9 @@ The AI Context Flow MCP Server is the bridge between your memory buckets and the
 https://app.plurality.network/mcp
 ```
 
-When an AI agent connects to this URL, it gains **read and write access** to your Plurality memory layer (your documents, notes, conversations, and files stored across memory buckets), bounded by the permissions you set.
+When an AI agent connects to this URL, it gains **read and write access** to your Plurality memory layer (your documents, notes, conversations, and files stored across memory buckets). It can reach all of your buckets, plus buckets shared with you.
 
-The server is the _only_ component that talks to outside agents. Your memory buckets never leave your control; the MCP Server retrieves only what an agent is permitted to see, in the moment it's requested.
+The server is the _only_ component that talks to outside agents. Your memory buckets never leave your control; the MCP Server retrieves context for an agent only in the moment it's requested.
 
 ### How it fits
 
@@ -111,19 +111,19 @@ Authorization: Bearer plur_pat_xxx
 **Why use it:**
 
 * Works in environments without a browser
-* Easy to scope to specific buckets or operations
+* Good for headless agents, scripts and CI
 * Can be set per-environment (different tokens for dev/staging/prod)
 
 **Treat PATs like passwords:** never commit them to source control, and rotate them when team members leave or you need to disallow a certain agent to access your memory buckets.
 
 ### Permissions and security
 
-Three things to know:
+Four things to know:
 
-1. **Per-agent permissions.** Each connected agent has its own access scope. Granting Claude Desktop access to your _Work_ bucket doesn't grant any other tool access to it.
-2. **Per-bucket permissions.** Buckets are independent units. An agent permitted on one is not automatically permitted on others.
-3. **Shared Buckets:** If someone shared their buckets with you but only "Viewer" access, then you will not be able to add any information to that bucket (with or without MCP).
-4. **Revocation is instant.** Pull permission in your Plurality dashboard and the agent loses access on its next request.
+1. **Agents reach all your buckets.** Today, a connected agent can reach all of your buckets, plus buckets shared with you. Per-bucket permissions for agents are in development. Name the bucket you want in your prompt.
+2. **Connections are separate.** Each connection, OAuth client and Personal Access Token is separate. You can revoke any one of them without affecting the others.
+3. **Sharing with people is per bucket.** The roles are owner, contributor and viewer. If someone shared a bucket with you with viewer access, you cannot add any information to that bucket, with or without MCP. See [Share a memory bucket](../how-to/share-a-memory-bucket.md).
+4. **Revocation is instant.** Revoke a connection or delete a token in your Plurality dashboard and the agent loses access on its next request.
 
 Tokens (both OAuth and PAT) are cached locally by the client. Plurality never receives, stores, or sees the credentials of the AI tools you connect.
 
@@ -143,7 +143,7 @@ Claude, ChatGPT, Claude Code, Cursor, Windsurf, GitHub Copilot, LM Studio, Lovab
 
 #### Can agents write to my memory, or only read?
 
-Both. Agents can save memories, save conversations and create buckets, within the permissions you set.
+Both. Agents can save memories, save conversations and create buckets. They cannot add information to buckets that were shared with you with viewer access.
 
 #### Does Plurality see the credentials of my AI tools?
 

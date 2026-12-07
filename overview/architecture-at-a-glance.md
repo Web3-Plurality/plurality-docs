@@ -98,7 +98,7 @@ In both cases, you see a better, more fitting answer. The context never leaves y
 
 **Do I need both the extension and the MCP server?** No. Use either or both; they read from and write to the same buckets.
 
-**Can a connected agent see all my buckets?** No. Permissions are per agent and per bucket. See [Permissions and privacy](../concepts/permissions-and-privacy.md).
+**Can a connected agent see all my buckets?** Yes. Today, a connected agent can reach all of your buckets, plus buckets shared with you. Per-bucket permissions for agents are in development. See [Permissions and privacy](../concepts/permissions-and-privacy.md).
 
 #### Related
 

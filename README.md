@@ -41,7 +41,7 @@ OCL has three pieces that build on each other:
 
 [**AI Context Flow**](https://chromewebstore.google.com/detail/ai-context-flow-ai-memory/cfegfckldnmbdnimjgfamhjnmjpcmgnf) is the browser extension that makes memory buckets useful day-to-day. It captures context from your existing apps, websites and conversations. It allows you to organize your context, and prepares it to be shared with the AI tools you actually use.
 
-**The AI Context Flow MCP Server** is the bridge. It exposes your memory buckets to any AI agent that speaks the [Model Context Protocol](https://modelcontextprotocol.io) (Claude, Claude Code, ChatGPT, OpenClaw, Cursor, GitHub Copilot, Lovable, LMStudio, and others), so they can read your context (with your permission) without you having to provide context again in each new session.
+**The AI Context Flow MCP Server** is the bridge. It exposes your memory buckets to any AI agent that speaks the [Model Context Protocol](https://modelcontextprotocol.io) (Claude, Claude Code, ChatGPT, OpenClaw, Cursor, GitHub Copilot, Lovable, LMStudio, and others), so they can read your context without you having to provide context again in each new session.
 
 #### Where to go next
 
@@ -49,7 +49,7 @@ OCL has three pieces that build on each other:
 * **Want to try it now?** Jump to the [Quickstart](overview/quickstart.md): five minutes to your first context-aware agent.
 * **Just interested in connecting MCP?** Jump to the relevant [guides](the-plurality-mcp-server/connect-your-agents-via-mcp/).
 
-## Explore the docs
+## Explore Plurality
 
 | Section | What you will find |
 | --- | --- |
@@ -75,7 +75,7 @@ Through the MCP server: Claude, ChatGPT, Claude Code, Cursor, Windsurf, GitHub C
 
 #### Who owns my context?
 
-You do. You decide which agent or person can access each bucket, and you can revoke access at any time. See [Permissions and privacy](concepts/permissions-and-privacy.md).
+You do. You share buckets per bucket with people, and you can revoke any agent connection or person's access at any time. See [Permissions and privacy](concepts/permissions-and-privacy.md).
 
 ## Join Our Community
 

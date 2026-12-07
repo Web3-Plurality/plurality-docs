@@ -26,7 +26,7 @@ icon: briefcase
 1. **Create buckets** in [Memory Studio](../ai-context-flow/memory-studio.md). See [Create a memory bucket](../how-to/create-a-memory-bucket.md).
 2. **Connect your tools** through the [MCP server](../the-plurality-mcp-server/connect-your-agents-via-mcp/README.md) or the [browser extension](../ai-context-flow/browser-extension.md).
 3. **Let tools read and write.** Agents search the bucket for what is relevant and save what they learn back, with version history.
-4. **Control access.** Each agent and each person gets only the buckets you allow. See [Permissions and privacy](../concepts/permissions-and-privacy.md).
+4. **Control access.** Share buckets per bucket with people, and revoke any agent connection at any time. See [Permissions and privacy](../concepts/permissions-and-privacy.md).
 
 ## Related
 

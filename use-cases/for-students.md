@@ -57,7 +57,7 @@ The MCP server is free on all plans, including Free. For current plans, pricing 
 
 ### Will my notes be used to train AI models?
 
-No. AI Context Flow does not sell your data or use it to train AI models. Your notes stay in your buckets, and you decide which AI tools can read them. See [Permissions and privacy](../concepts/permissions-and-privacy.md).
+No. AI Context Flow does not sell your data or use it to train AI models. Your notes stay in your buckets, and you decide which people you share them with and which AI connections stay active. See [Permissions and privacy](../concepts/permissions-and-privacy.md).
 
 ## Related
 

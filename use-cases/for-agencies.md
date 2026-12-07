@@ -15,7 +15,7 @@ Separate [memory buckets](../concepts/memory-buckets.md) are the documented way 
 ## How do I set this up for several clients?
 
 1. In [Memory Studio](../ai-context-flow/memory-studio.md), [create one memory bucket per client or brand](../how-to/create-a-memory-bucket.md). Add the brief, voice rules, approved claims, stakeholders, and files for that client only.
-2. Connect the tools your account team uses, once, to the [AI Context Flow MCP server](../the-plurality-mcp-server/README.md) (`https://app.plurality.network/mcp`) or via the [browser extension](../ai-context-flow/browser-extension.md). One connection can reach all of the buckets you have permission to use. Guides: [ChatGPT](../the-plurality-mcp-server/connect-your-agents-via-mcp/chatgpt.md), [Claude Desktop/Web](../the-plurality-mcp-server/connect-your-agents-via-mcp/claude-desktop-web.md), [Lovable](../the-plurality-mcp-server/connect-your-agents-via-mcp/lovable.md), and the [full client list](../the-plurality-mcp-server/connect-your-agents-via-mcp/README.md).
+2. Connect the tools your account team uses, once, to the [AI Context Flow MCP server](../the-plurality-mcp-server/README.md) (`https://app.plurality.network/mcp`) or via the [browser extension](../ai-context-flow/browser-extension.md). One connection can reach all of your buckets, plus buckets shared with you. Guides: [ChatGPT](../the-plurality-mcp-server/connect-your-agents-via-mcp/chatgpt.md), [Claude Desktop/Web](../the-plurality-mcp-server/connect-your-agents-via-mcp/claude-desktop-web.md), [Lovable](../the-plurality-mcp-server/connect-your-agents-via-mcp/lovable.md), and the [full client list](../the-plurality-mcp-server/connect-your-agents-via-mcp/README.md).
 3. Share each client bucket only with the people on that account, as a contributor (can add and change context) or a viewer (read only). You stay the owner. See [Share a memory bucket](../how-to/share-a-memory-bucket.md) and [AI memory for teams](for-teams.md). Revoke access when a freelancer or teammate leaves the account.
 4. In every chat, name the client or brand whose bucket should be used. Do not rely on a single built-in assistant memory across clients.
 
@@ -31,7 +31,7 @@ Separate [memory buckets](../concepts/memory-buckets.md) are the documented way 
 
 **Handover or archive.** Download the client's memories as Markdown, one memory at a time, for handover or your records. If a change needs undoing, restore an earlier version from version history. See [Export or delete your data](../how-to/export-or-delete-your-data.md).
 
-If you also run agents (for example scheduled drafts), give each agent access only to the client buckets it should see, and keep a human approval step for anything that goes to a client. AI Context Flow does not post, send, or pay on its own. See [AI memory for AI workflows](for-ai-workflows.md).
+If you also run agents (for example scheduled drafts), tell each agent which client bucket to use in its instructions, and keep a human approval step for anything that goes to a client. AI Context Flow does not post, send, or pay on its own. See [AI memory for AI workflows](for-ai-workflows.md).
 
 ## Frequently asked questions
 
@@ -45,7 +45,7 @@ Use whatever matches how you staff the work. Marketing work usually fits one buc
 
 ### How do I add a freelancer without giving them every client?
 
-Share only the bucket for that account, then revoke it when the work ends. Details and open questions about permission labels are on [AI memory for teams](for-teams.md).
+Share only the bucket for that account, then revoke it when the work ends. For the team pattern, see [AI memory for teams](for-teams.md).
 
 ### Which AI tools can the account team connect?
 

@@ -33,7 +33,7 @@ Create one bucket per context that should stay separate. Common patterns:
 
 ## How do AI agents use a bucket?
 
-Over MCP, agents call tools such as `get_user_memory_buckets` to list buckets, `search_memory` for a semantic search, `read_context` to read an item and `save_memory` to write. The agent only sees buckets you have permitted. See [MCP tools reference](../reference/mcp-tools.md).
+Over MCP, agents call tools such as `get_user_memory_buckets` to list buckets, `search_memory` for a semantic search, `read_context` to read an item and `save_memory` to write. A connected agent can reach all of your buckets, plus buckets shared with you, and reads the bucket you name in your prompt. See [MCP tools reference](../reference/mcp-tools.md).
 
 In the browser extension, you pick the bucket yourself before you insert context or optimize a prompt.
 
