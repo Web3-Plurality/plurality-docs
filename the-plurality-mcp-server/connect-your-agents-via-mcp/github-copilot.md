@@ -1,12 +1,12 @@
 ---
-description: 'Connect GitHub Copilot in VS Code to Plurality memory: add the MCP server over HTTP, sign in with OAuth, and use your memory buckets in Copilot chat.'
+description: 'Connect GitHub Copilot in VS Code to Plurality memory: add the MCP server over HTTP, sign in with OAuth or a Personal Access Token, and use your memory buckets in Copilot chat.'
 ---
 
 # Add Plurality Memory to GitHub Copilot in VS Code via MCP
 
 ### GitHub Copilot (VS Code)
 
-> **TL;DR** Add the AI Context Flow MCP Server through VS Code's native MCP configuration with a Plurality PAT, then use it from Copilot Chat in Agent mode.
+> **TL;DR** Add the AI Context Flow MCP Server through VS Code's native MCP configuration, sign in with OAuth or a Personal Access Token (PAT), then use it from Copilot Chat in Agent mode.
 
 #### Prerequisites
 
@@ -22,8 +22,23 @@ description: 'Connect GitHub Copilot in VS Code to Plurality memory: add the MCP
 4. Enter the server URL: `https://app.plurality.network/mcp`
 5. Name the server: `plurality-memory`
 6. Choose **User settings** (all projects) or **Workspace settings** (this project only).
-7. It will then ask to authenticate from your account and open the app.plurality.network webpage. After authentication you return back to vscode.
-8. If you want you can also edit the created mcp.json to authenticate via PAT.&#x20;
+7. Sign in. GitHub Copilot supports both OAuth and a PAT.
+   * **OAuth:** VS Code opens app.plurality.network in your browser. Sign in with your Plurality account, then return to VS Code.
+   * **Personal Access Token:** [Create a PAT in Memory Studio](../../how-to/create-a-personal-access-token.md), then open the `mcp.json` file VS Code created and add your token in an `Authorization` header:
+
+```json
+{
+  "servers": {
+    "plurality-memory": {
+      "type": "http",
+      "url": "https://app.plurality.network/mcp",
+      "headers": {
+        "Authorization": "Bearer plur_pat_xxx"
+      }
+    }
+  }
+}
+```
 
 **Verify**
 
@@ -44,10 +59,6 @@ In Copilot Chat (Agent mode), ask: _"Search my Plurality memory for anything abo
 #### Limitations
 
 * The `MCP: Add Server` command needs VS Code 1.99 or later.
-
-{% hint style="warning" %}
-**[verify]** The TL;DR mentions a PAT while the connect hub table lists OAuth for GitHub Copilot. Confirm the default auth method.
-{% endhint %}
 
 #### Frequently asked questions
 

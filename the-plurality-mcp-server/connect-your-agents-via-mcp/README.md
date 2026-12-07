@@ -19,7 +19,7 @@ Each guide takes about five minutes. Most use OAuth, so there are no API keys to
 | [Claude Code](claude-code.md)                 | 1 min      | OAuth        |
 | [Cursor](cursor.md)                           | 2 min      | OAuth        |
 | [Windsurf](windsurf.md)                       | 2 min      | OAuth or PAT |
-| [GitHub Copilot (VS Code)](github-copilot.md) | 2 min      | OAuth        |
+| [GitHub Copilot (VS Code)](github-copilot.md) | 2 min      | OAuth or PAT |
 | [LM Studio](lm-studio.md)                     | 3 min      | PAT          |
 | [Lovable](lovable.md)                         | 2 min      | OAuth or PAT |
 | [TypingMind](typingmind.md)                   | 2 min      | PAT          |
