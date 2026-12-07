@@ -1,8 +1,8 @@
 ---
-description: 'Last updated: April, 2026'
+description: 'Connect Cursor to Plurality memory buckets by adding the MCP server to mcp.json, globally or per project, then sign in with OAuth on first use.'
 ---
 
-# Cursor
+# Add Persistent Memory to Cursor with the Plurality MCP Server
 
 > **TL;DR** Edit one JSON file, restart Cursor, OAuth on first use.
 

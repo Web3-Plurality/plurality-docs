@@ -1,8 +1,8 @@
 ---
-description: 'Last updated: April, 2026'
+description: 'Connect GitHub Copilot in VS Code to Plurality memory: add the MCP server over HTTP, sign in with OAuth, and use your memory buckets in Copilot chat.'
 ---
 
-# GitHub Copilot
+# Add Plurality Memory to GitHub Copilot in VS Code via MCP
 
 ### GitHub Copilot (VS Code)
 

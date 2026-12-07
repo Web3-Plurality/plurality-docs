@@ -1,8 +1,8 @@
 ---
-description: 'Last updated: April, 2026'
+description: 'Connect LM Studio 0.3.5+ to the Plurality MCP server with a Personal Access Token so local tool-calling models can read and save your context.'
 ---
 
-# LM Studio
+# Use Plurality Memory with Local Models in LM Studio via MCP
 
 > **TL;DR** LM Studio 0.3.5+ supports MCP, so locally-running models can call Plurality tools.
 

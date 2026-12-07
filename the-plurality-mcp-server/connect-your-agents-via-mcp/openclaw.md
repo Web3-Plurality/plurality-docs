@@ -1,8 +1,8 @@
 ---
-description: 'Last updated: April, 2026'
+description: 'Connect OpenClaw agents to Plurality memory buckets in openclaw.json with a Personal Access Token so headless agents read and write shared context.'
 ---
 
-# OpenClaw
+# Give OpenClaw Agents Shared Memory with the Plurality MCP Server
 
 > **TL;DR** Add the Plurality MCP Server to your `openclaw.json`, restart OpenClaw, and authenticate. Your OpenClaw agent gets read and write access to your memory buckets.
 

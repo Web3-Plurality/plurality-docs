@@ -1,4 +1,5 @@
 ---
+description: 'Embed the Smart Profiles wallet widget in a React app: install the npm packages, add the widget, create a clientId and style the connect button.'
 metaLinks:
   alternates:
     - >-

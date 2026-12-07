@@ -1,4 +1,8 @@
-# Architecture at a Glance
+---
+description: 'How Plurality works end to end: encrypted memory buckets, the AI Context Flow extension, the MCP server and the AI agents that read your context.'
+---
+
+# Plurality Architecture: Memory Buckets, MCP Server & Agents
 
 > **TL;DR** OCL has three layers. \
 > \

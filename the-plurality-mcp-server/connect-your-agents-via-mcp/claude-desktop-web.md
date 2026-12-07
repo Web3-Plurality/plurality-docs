@@ -1,8 +1,8 @@
 ---
-description: 'Last updated: April, 2026'
+description: 'Connect Claude Desktop or Claude.ai to Plurality memory with a custom connector, or with mcp-remote on the free plan. OAuth setup, verify and fixes.'
 ---
 
-# Claude Desktop/Web
+# Add Plurality Memory to Claude Desktop & Claude.ai via MCP
 
 > **TL;DR** Paid plans connect via the Connectors UI in Settings. Free plans on Desktop connect via the `mcp-remote` config bridge.
 

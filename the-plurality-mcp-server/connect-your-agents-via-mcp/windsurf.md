@@ -1,8 +1,8 @@
 ---
-description: 'Last updated: April, 2026'
+description: 'Add the Plurality MCP server to Windsurf with a Personal Access Token in mcp_config.json so Windsurf can read and save your memory buckets.'
 ---
 
-# Windsurf
+# Connect Windsurf to Plurality Memory via MCP (Token Setup)
 
 > **TL;DR** Edit one JSON file, restart Windsurf, OAuth on first use.
 

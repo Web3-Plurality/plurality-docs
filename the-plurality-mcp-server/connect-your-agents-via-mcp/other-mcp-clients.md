@@ -1,8 +1,8 @@
 ---
-description: 'Last updated: April, 2026'
+description: 'Connect any MCP client with streamable HTTP to Plurality: OAuth 2.1 with Dynamic Client Registration, or a Personal Access Token in a header.'
 ---
 
-# Other MCP Clients
+# Connect Any MCP Client to Plurality Memory (OAuth or Token)
 
 > **TL;DR** Any MCP client that supports streamable HTTP transport and OAuth 2.1 with Dynamic Client Registration can connect.
 

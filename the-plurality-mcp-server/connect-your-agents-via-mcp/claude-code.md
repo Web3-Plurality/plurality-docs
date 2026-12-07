@@ -1,8 +1,8 @@
 ---
-description: 'Last updated: April, 2026'
+description: 'Add the Plurality MCP server to Claude Code with one claude mcp add command so project context and decisions persist across sessions and tools.'
 ---
 
-# Claude Code
+# Give Claude Code Persistent Memory with the Plurality MCP Server
 
 > **TL;DR** One CLI command, one OAuth flow.
 

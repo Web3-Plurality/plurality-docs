@@ -1,4 +1,5 @@
 ---
+description: 'Integrate Plurality Smart Profiles into your app: embedded wallet login, profile-based sign-in, and the Wallet and Smart Profiles SDKs.'
 icon: gear-complex-code
 metaLinks:
   alternates:

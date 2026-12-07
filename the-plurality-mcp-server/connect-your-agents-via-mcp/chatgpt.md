@@ -1,8 +1,8 @@
 ---
-description: 'Last updated: April, 2026'
+description: 'Connect ChatGPT to your Plurality memory buckets: create an app with the MCP server URL, sign in with OAuth, and let ChatGPT read and save context.'
 ---
 
-# ChatGPT
+# Add Plurality Memory to ChatGPT via MCP (Setup Guide)
 
 > **TL;DR** Add `https://app.plurality.network/mcp` as a custom connector in ChatGPT settings. OAuth handles the rest.
 

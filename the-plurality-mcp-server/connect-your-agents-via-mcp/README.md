@@ -1,4 +1,8 @@
-# Connect Your Agents via MCP
+---
+description: 'Step-by-step guides for connecting Plurality''s MCP server to ChatGPT, Claude, Claude Code, Cursor, Windsurf, GitHub Copilot, LM Studio and Lovable.'
+---
+
+# Connect ChatGPT, Claude, Cursor & More to Plurality via MCP
 
 ### Overview
 

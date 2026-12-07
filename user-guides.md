@@ -1,11 +1,12 @@
 ---
+description: 'AI Context Flow captures context from chats and webpages, organizes it into memory buckets and shares it with AI agents through the Plurality MCP server.'
 icon: plug-circle-check
 metaLinks:
   alternates:
     - https://app.gitbook.com/s/5fQAYcOwyn4lTcBwpkV4/user-guides
 ---
 
-# AI Context Flow
+# AI Context Flow: Capture, Organize & Share Context with AI
 
 > **TL;DR** AI Context Flow is the product that makes your context useful. It captures what you know and care about, helps you organize it into memory buckets, lets you control what gets shared, and exposes it to your AI agents through the Plurality MCP Server.
 

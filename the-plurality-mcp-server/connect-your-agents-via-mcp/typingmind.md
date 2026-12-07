@@ -1,8 +1,8 @@
 ---
-description: 'Last updated: April, 2026'
+description: 'Connect TypingMind to Plurality memory buckets through Plugins, MCP Connectors and a Personal Access Token, then use your context with any model.'
 ---
 
-# TypingMind
+# Add Plurality Memory to TypingMind via MCP Connectors
 
 > **TL;DR** TypingMind doesn't use OAuth based MCP connections, therefore, the only way to authenticate is with Personal Access Tokens&#x20;
 

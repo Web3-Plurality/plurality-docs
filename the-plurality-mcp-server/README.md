@@ -1,8 +1,9 @@
 ---
+description: 'Connect any MCP-compatible agent to your Plurality memory buckets. Server URL, OAuth 2.1 and token auth, the 7 tools it exposes, and permissions.'
 icon: link-simple
 ---
 
-# The Plurality MCP Server
+# Plurality MCP Server: Give AI Agents Persistent Memory
 
 > **TL;DR** The Plurality MCP Server exposes your memory buckets to any AI agent that speaks the Model Context Protocol. Connect once per tool, authenticate (via OAuth or a personal access token), and your context flows automatically (in both directions).
 

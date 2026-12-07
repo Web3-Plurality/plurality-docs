@@ -1,11 +1,12 @@
 ---
+description: 'Docs for Plurality: user-owned memory buckets, the AI Context Flow extension and an MCP server that gives ChatGPT, Claude and Cursor your context.'
 icon: telescope
 metaLinks:
   alternates:
     - https://app.gitbook.com/s/5fQAYcOwyn4lTcBwpkV4/
 ---
 
-# Overview
+# Plurality Docs: Open Context Layer, AI Context Flow & MCP
 
 > **TL;DR** The Open Context Layer (OCL) is a user-owned system for managing and sharing context across AI agents and apps. You control the context you generate (preferences, identity, history, knowledge, intent) and decide who can access it, when, and how.
 

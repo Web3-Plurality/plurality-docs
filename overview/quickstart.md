@@ -1,4 +1,8 @@
-# Quickstart
+---
+description: 'Create a memory bucket, connect ChatGPT, Claude or Cursor through MCP, and ask your first context-aware question in about five minutes.'
+---
+
+# Plurality Quickstart: Connect AI Memory in 5 Minutes
 
 > **TL;DR** Get your first AI agent reading your context in under five minutes
 

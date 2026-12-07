@@ -1,8 +1,8 @@
 ---
-description: 'Last updated: April, 2026'
+description: 'Add the Plurality MCP server to Lovable as a chat connector with OAuth or a Personal Access Token so app builds start from your saved context.'
 ---
 
-# Lovable
+# Connect Lovable to Plurality Memory via MCP
 
 > **TL;DR** Lovable's paid plans support MCP directly in the builder. Connect once and your memory becomes a live data source for whatever you build.
 

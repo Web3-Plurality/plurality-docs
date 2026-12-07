@@ -1,4 +1,5 @@
 ---
+description: 'Use the Smart Profiles SDK to work with the profile attached to each wallet, including the app-specific profile tagged to your application.'
 metaLinks:
   alternates:
     - >-
