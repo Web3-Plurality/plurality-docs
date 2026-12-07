@@ -10,14 +10,10 @@ description: 'The AI Context Flow browser extension for Chrome, Edge and Brave i
 
 ## What does the browser extension do?
 
-* **Insert context.** Pull the memory you need from a bucket into the chat you are writing in.
+* **Insert context.** Press **Ctrl+I** to pull the memory you need from a bucket into the chat you are writing in.
 * **Optimize prompts.** Write a prompt, select your memory bucket and press **Optimize**. The extension improves your prompt and adds the relevant context from that bucket.
 * **Save context.** Save content from an AI chat or from a webpage into a memory bucket.
-* **Sidebar.** Open a sidebar on any website to ask about what you are reading, summarize it and save what matters.
-
-{% hint style="warning" %}
-**[verify]** The plurality.network site lists **Ctrl+I** as the insert shortcut and says the sidebar can switch between 30+ models. Confirm the shortcut (including the macOS key) and the model count.
-{% endhint %}
+* **Sidebar.** Open a sidebar on any website to ask about what you are reading, summarize it and save what matters. You can switch between 30+ models in the sidebar.
 
 ## Which browsers and AI websites are supported?
 
