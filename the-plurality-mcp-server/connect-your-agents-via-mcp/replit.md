@@ -17,10 +17,6 @@ description: 'Connect Replit to your Plurality memory buckets through MCP so app
 2. Add a remote MCP server with the URL `https://app.plurality.network/mcp`.
 3. Sign in with OAuth when prompted. If OAuth is not offered, add the header `Authorization: Bearer plur_pat_xxx` with a [Personal Access Token](../../how-to/create-a-personal-access-token.md).
 
-{% hint style="warning" %}
-**[verify]** The docs list Replit as an MCP-compatible tool but there is no tested Replit guide yet. Confirm where Replit adds remote MCP servers, whether it supports OAuth with Dynamic Client Registration, and add screenshots.
-{% endhint %}
-
 #### Verify
 
 Ask the Replit agent: _"What's in my Plurality memory?"_ If it calls `get_user_memory_buckets`, you are connected.
