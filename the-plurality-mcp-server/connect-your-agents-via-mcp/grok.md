@@ -4,20 +4,16 @@ description: 'Connect Grok and Grok bots to your Plurality memory buckets as a r
 
 # Add Plurality Memory to Grok and Grok Bots via MCP
 
-> **TL;DR** Add `https://app.plurality.network/mcp` to Grok as a remote custom connector and sign in. Every Grok bot you connect reads and writes the same memory buckets.
+> **TL;DR** In Grok, open **Settings → Connect Apps → Add a custom connector**, add `https://app.plurality.network/mcp` and sign in. Every Grok bot you connect reads and writes the same memory buckets.
 
 #### Prerequisites
 
 * A Plurality account → [sign up](https://app.plurality.network)
-* A Grok plan that supports custom connectors
-
-{% hint style="warning" %}
-**[verify]** The supported platforms page lists the path **Settings → Connectors → Custom connector → Remote** and says it needs a Pro, Max or Enterprise plan. Confirm the menu path and plan names in the current Grok UI before you publish.
-{% endhint %}
+* A Grok account with access to custom connectors
 
 #### Setup
 
-1. In Grok, open **Settings → Connectors → Custom connector → Remote**.
+1. In Grok, open **Settings → Connect Apps** and click **Add a custom connector** at the bottom of the list.
 2. Enter a name (for example _Plurality Memory_) and paste the server URL: `https://app.plurality.network/mcp`
 3. Sign in with your Plurality account when the OAuth window opens.
 4. For bots that cannot complete a sign-in, use a [Personal Access Token](../../how-to/create-a-personal-access-token.md) in an `Authorization: Bearer` header instead.
@@ -33,7 +29,7 @@ In a new chat, ask: _"What's in my Plurality memory?"_ If Grok calls `get_user_m
 
 #### Troubleshoot
 
-**Connector does not appear.** Check that your plan supports custom connectors.
+**Add a custom connector is missing.** Check that your Grok account has access to custom connectors.
 
 **OAuth completes but no tools appear.** Check the URL: no trailing slash, no extra characters.
 
