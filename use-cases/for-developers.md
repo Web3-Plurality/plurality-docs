@@ -48,7 +48,7 @@ No. Keep repo-specific rules in the repo. Put the knowledge that spans tools, re
 * Every MCP connection is scoped per agent, and you can revoke an agent's access at any time.
 * Version history shows what an agent or teammate changed, so you can restore an earlier version.
 * OAuth sign-in for desktop tools, Personal Access Tokens for headless agents and pipelines.
-* Your data is never sold or used for training, and you can export everything as Markdown.
+* Your data is never sold or used for training, and you can export individual memories as Markdown.
 
 ## Frequently asked questions
 

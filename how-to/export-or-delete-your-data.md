@@ -1,14 +1,14 @@
 ---
-description: 'Export a Plurality memory bucket as Markdown, delete individual memories, or delete your account and all memories, files and account data.'
+description: 'Export individual Plurality memories as Markdown, delete individual memories, or delete your account and all memories, files and account data.'
 ---
 
 # How to Export or Delete Your Data
 
-> **TL;DR** You can export any bucket as Markdown, delete individual memories, or delete your account. Deleting your account permanently erases your memories, files and account data, except records Plurality is legally required to keep, such as invoices.
+> **TL;DR** You can export individual memories as Markdown, delete individual memories, or delete your account. Deleting your account permanently erases your memories, files and account data, except records Plurality is legally required to keep, such as invoices.
 
-## How do I export a bucket?
+## How do I export my memories?
 
-Open the bucket in [Memory Studio](https://app.plurality.network) and export or download it as Markdown. You can also download individual items from the editor.
+Open a memory in [Memory Studio](https://app.plurality.network) and download it as Markdown. Export works one memory at a time, not for a whole bucket.
 
 ## How do I delete a memory?
 

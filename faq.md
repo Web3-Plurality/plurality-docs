@@ -77,7 +77,7 @@ No. Plurality does not sell your data or use it to train AI models. See [AI Cont
 
 ### Can I export or delete my data?
 
-Yes. Export a bucket as Markdown, delete individual memories, or delete your account. See [Export or delete your data](how-to/export-or-delete-your-data.md).
+Yes. Export individual memories as Markdown, delete individual memories, or delete your account. See [Export or delete your data](how-to/export-or-delete-your-data.md).
 
 ### Can I share a bucket with my team?
 

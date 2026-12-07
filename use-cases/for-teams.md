@@ -36,13 +36,9 @@ Teams share one source of context instead of copying prompts around, and the sam
 
 **Wednesday: someone else picks up in Cursor or ChatGPT.** A developer or writer in a different tool reads the same bucket. If Monday's outline or a decision was saved back to the bucket, it is available here too. See [Share memory between ChatGPT and Claude](share-memory-between-chatgpt-and-claude.md) and, for coding work, [AI memory for developers](for-developers.md).
 
-**Friday: update the bucket, not a side doc.** Ask a connected tool to save the week's decisions back to the shared bucket, or edit them in Memory Studio. Audience pages describe version history and rollback if a write should be undone.
+**Friday: update the bucket, not a side doc.** Ask a connected tool to save the week's decisions back to the shared bucket, or edit them in Memory Studio. If a write should be undone, restore an earlier version from version history.
 
-**When the project ends.** Revoke access for people who no longer need the bucket.
-
-{% hint style="info" %}
-**[verify]** The consultants page mentions export as Markdown for handover or records. Confirm export steps on [Export or delete your data](../how-to/export-or-delete-your-data.md) before linking this as a standard offboarding step.
-{% endhint %}
+**When the project ends.** Revoke access for people who no longer need the bucket. To keep a record, download the memories you need as Markdown, one memory at a time. See [Export or delete your data](../how-to/export-or-delete-your-data.md).
 
 ## Frequently asked questions
 

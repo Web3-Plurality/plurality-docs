@@ -22,7 +22,7 @@ You can give another person **viewer** or **contributor** access to a bucket. A 
 
 ## Who owns my data?
 
-You do. The same ownership model that Plurality built for [Smart Profiles](../smart-profiles/README.md) applies to memory buckets: no platform owns, controls or can manipulate your data. Plurality does not sell your data or use it to train AI models, and you can export a bucket as Markdown, delete individual memories, or delete your account. See [Export or delete your data](../how-to/export-or-delete-your-data.md).
+You do. The same ownership model that Plurality built for [Smart Profiles](../smart-profiles/README.md) applies to memory buckets: no platform owns, controls or can manipulate your data. Plurality does not sell your data or use it to train AI models, and you can export individual memories as Markdown, delete individual memories, or delete your account. See [Export or delete your data](../how-to/export-or-delete-your-data.md).
 
 ## What does an AI tool's credential have to do with Plurality?
 

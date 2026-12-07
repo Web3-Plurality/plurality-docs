@@ -36,7 +36,7 @@ description: 'Keep one memory bucket per client and connect ChatGPT, Claude, Gro
 * **Separate buckets.** Each client's context lives in its own bucket, not in one shared account memory.
 * **Share and revoke.** Give a colleague or subcontractor viewer or contributor access to one client's bucket. Revoke anytime.
 * **Version history.** See what your AI or your team changed and restore an earlier version.
-* **Handover.** Download a client's context as Markdown for handover or your records.
+* **Handover.** Download a client's memories as Markdown, one memory at a time, for handover or your records.
 
 ## Frequently asked questions
 
