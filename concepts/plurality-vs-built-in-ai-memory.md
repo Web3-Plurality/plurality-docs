@@ -31,7 +31,9 @@ Yes. Plurality does not switch off the memory inside ChatGPT or Claude. Many peo
 
 ### Can I move what ChatGPT already knows into Plurality?
 
-You can save chats from the ChatGPT website into a bucket with the [browser extension](../ai-context-flow/browser-extension.md), or ask an MCP-connected assistant to save a conversation with `save_conversation`.
+Yes. You can move your existing ChatGPT memory into AI Context Flow with the guide [How to switch from ChatGPT to Claude without losing context](https://plurality.network/blogs/switch-from-chatgpt-to-claude/). It shows how to export what ChatGPT knows about you and bring it into a memory bucket.
+
+After that, you can keep saving chats from the ChatGPT website into a bucket with the [browser extension](../ai-context-flow/browser-extension.md), or ask an MCP-connected assistant to save a conversation with `save_conversation`.
 
 ### Is Plurality a replacement for Mem0 or Supermemory?
 
