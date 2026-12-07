@@ -42,7 +42,7 @@ Use the browser extension as a fallback when:
 
 ### Is portable memory the same as exporting my chat history?
 
-No. Export gives you a file. Portable memory stays live: every connected tool reads the current version of your buckets and can write back to them.
+No. Portable memory is a live sync, not an export. An export gives you a static file that goes out of date. With portable memory, every connected tool reads the current version of your buckets and writes back to them, so a change saved in one tool is available in the others right away.
 
 ### Do I need to use the same AI model everywhere?
 
