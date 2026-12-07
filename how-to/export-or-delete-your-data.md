@@ -4,7 +4,7 @@ description: 'Export individual Plurality memories as Markdown, delete individua
 
 # How to Export or Delete Your Data
 
-> **TL;DR** You can export individual memories as Markdown, delete individual memories, or delete your account from **Help & Support → Account → Delete Account**. Deleting your account permanently erases your memories, files and account data, except records Plurality is legally required to keep, such as invoices.
+> **TL;DR** You can export individual memories as Markdown, delete individual memories (they stay in your trash for 30 days before permanent deletion), or delete your account from **Help & Support → Account → Delete Account**. Deleting your account permanently erases your memories, files and account data, except records Plurality is legally required to keep, such as invoices.
 
 ## How do I export my memories?
 
@@ -12,7 +12,7 @@ Open a memory in [Memory Studio](https://app.plurality.network), click the three
 
 ## How do I delete a memory?
 
-Open the memory in Memory Studio, click the three dots and choose **Move to trash**. If an agent saved something wrong, you can also restore an earlier version instead of deleting: click the three dots on the memory and choose **Version history**.
+Open the memory in Memory Studio, click the three dots and choose **Move to trash**. Deleted memories stay in your trash for 30 days, and you can restore them at any time during that period. After 30 days they are permanently deleted. If an agent saved something wrong, you can also restore an earlier version instead of deleting: click the three dots on the memory and choose **Version history**.
 
 ## How do I delete my account?
 

@@ -43,7 +43,7 @@ description: 'Reference for all 20 AI Context Flow MCP server tools: search, rea
 | Tool | What it does | Key parameters | Example prompt |
 | --- | --- | --- | --- |
 | `delete_context` | Move an item to the trash. It disappears from search and lists right away. | `context_id` | _"Delete the old roadmap note."_ |
-| `restore_context` | Restore a trashed item to its bucket. How far back you can restore depends on your plan: Plus keeps 30 days and Pro keeps 90 days. | `context_id` | _"Bring back the roadmap note I deleted."_ |
+| `restore_context` | Restore a trashed item to its bucket. Deleted items stay in the trash for 30 days before they are permanently deleted. | `context_id` | _"Bring back the roadmap note I deleted."_ |
 
 ### Version history
 
