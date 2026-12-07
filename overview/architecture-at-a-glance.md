@@ -87,3 +87,17 @@ When you ask ChatGPT website _"what was I working on last week?"_ and then press
 > Note: The prompt optimization feature in AI Context Flow browser extension currently only works on the websites of ChatGPT, Claude, Gemini, Perplexity and Grok.
 
 In both cases, you see a better, more fitting answer. The context never leaves your control without permission, and the answer is grounded in _your_ history and is not a generic guess.
+
+#### Frequently asked questions
+
+**Where is my context stored?** In your memory buckets: encrypted, user-owned containers. See [Memory buckets](../concepts/memory-buckets.md).
+
+**Do I need both the extension and the MCP server?** No. Use either or both; they read from and write to the same buckets.
+
+**Can a connected agent see all my buckets?** No. Permissions are per agent and per bucket. See [Permissions and privacy](../concepts/permissions-and-privacy.md).
+
+#### Related
+
+* [Concepts](../concepts/README.md)
+* [MCP tools reference](../reference/mcp-tools.md)
+* [Glossary](../reference/glossary.md)

@@ -54,3 +54,28 @@ If the agent calls `get_user_memory_buckets` and returns results, you're connect
 **OAuth completes but no response.** Restart Windsurf fully and try again.
 
 **Personal Access Token was correct.** Make sure the header name is exactly _Authorization_ and the value is _Bearer \<your access token starting with plur\_pat\_>_
+
+#### Example prompts
+
+* _"Search my project bucket for the deployment checklist."_
+* _"Save today's debugging notes to my project bucket."_
+
+#### Limitations
+
+* Restart Windsurf fully after editing `mcp_config.json`.
+
+{% hint style="warning" %}
+**[verify]** This page's TL;DR says "OAuth on first use" but the connect hub table and the supported platforms page list Windsurf as PAT. Confirm which applies.
+{% endhint %}
+
+#### Frequently asked questions
+
+**Which memory buckets can Windsurf see?** Only the buckets you permit for this connection. See [Choose what each AI can access](../../how-to/choose-what-each-ai-can-access.md).
+
+**Will context saved here show up in my other AI tools?** Yes. Every connected tool reads and writes the same buckets, so a memory saved from Windsurf is available in ChatGPT, Claude, Cursor and the rest.
+
+#### Related
+
+* [For developers](../../use-cases/for-developers.md)
+* [Verify your MCP connection](../../how-to/verify-your-mcp-connection.md)
+* [Troubleshooting](../../reference/troubleshooting.md)

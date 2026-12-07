@@ -49,3 +49,25 @@ Call the `get_user_memory_buckets` tool. If it returns your buckets, you're conn
 **Tools list is empty after connection.** Authentication likely didn't complete. Check the client's logs for OAuth errors, or fall back to PAT auth.
 
 **Need to test the connection without a client?** Use [`mcp-cli`](https://www.npmjs.com/package/mcp-cli) or any MCP debugger to hit the endpoint directly.
+
+#### Example prompts
+
+* _"What's in my Plurality memory?"_
+* _"Search my memory for ..."_
+
+#### Limitations
+
+* stdio-only clients cannot connect directly; they need streamable HTTP or a bridge such as `mcp-remote`.
+
+#### Frequently asked questions
+
+**Which memory buckets can my client see?** Only the buckets you permit for this connection. See [Choose what each AI can access](../../how-to/choose-what-each-ai-can-access.md).
+
+**Will context saved here show up in my other AI tools?** Yes. Every connected tool reads and writes the same buckets, so a memory saved from your client is available in ChatGPT, Claude, Cursor and the rest.
+
+#### Related
+
+* [Supported AI clients](../../reference/supported-ai-clients.md)
+* [MCP tools reference](../../reference/mcp-tools.md)
+* [Verify your MCP connection](../../how-to/verify-your-mcp-connection.md)
+* [Troubleshooting](../../reference/troubleshooting.md)

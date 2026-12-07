@@ -35,3 +35,28 @@ If ChatGPT calls the `get_user_memory_buckets` tool and returns your buckets, yo
 **OAuth login window won't open.** Disable any browser pop-up blockers and try again.
 
 **Connector shows "Disconnected" after authentication.** Sign out of the connector and re-add it. Confirm the URL is exactly `https://app.plurality.network/mcp` with no trailing slash.
+
+#### Example prompts
+
+* _"What's in my Plurality memory?"_
+* _"Search my Work bucket for last week's decisions and summarize them."_
+* _"Save this conversation to my Work bucket."_
+
+#### Limitations
+
+* ChatGPT decides when to call Plurality tools. If it answers without your memory, ask it explicitly to search your Plurality memory.
+
+#### Frequently asked questions
+
+**Which memory buckets can ChatGPT see?** Only the buckets you permit for this connection. See [Choose what each AI can access](../../how-to/choose-what-each-ai-can-access.md).
+
+**Will context saved here show up in my other AI tools?** Yes. Every connected tool reads and writes the same buckets, so a memory saved from ChatGPT is available in ChatGPT, Claude, Cursor and the rest.
+
+**Can I use the browser extension instead?** Yes. On chatgpt.com the [browser extension](../../ai-context-flow/browser-extension.md) can insert context and optimize prompts without an MCP connection.
+
+#### Related
+
+* [Share memory between ChatGPT and Claude](../../use-cases/share-memory-between-chatgpt-and-claude.md)
+* [For marketers](../../use-cases/for-marketers.md)
+* [Verify your MCP connection](../../how-to/verify-your-mcp-connection.md)
+* [Troubleshooting](../../reference/troubleshooting.md)

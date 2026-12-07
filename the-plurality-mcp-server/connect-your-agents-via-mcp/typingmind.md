@@ -39,3 +39,25 @@ In the chats when you reference something that needs information from your bucke
 **Error in authentication.** Make sure you are using the correct access token
 
 **Can't see the headers while making connection.** Make sure you click on advanced settings so the dropdown gets expanded, and then you turn on the Custom HTTP headers option.
+
+#### Example prompts
+
+* _"What's in my Plurality memory?"_
+* _"Search my Work bucket and draft the weekly update."_
+
+#### Limitations
+
+* TypingMind does not use OAuth-based MCP connections, so it needs a Personal Access Token.
+
+#### Frequently asked questions
+
+**Which memory buckets can TypingMind see?** Only the buckets you permit for this connection. See [Choose what each AI can access](../../how-to/choose-what-each-ai-can-access.md).
+
+**Will context saved here show up in my other AI tools?** Yes. Every connected tool reads and writes the same buckets, so a memory saved from TypingMind is available in ChatGPT, Claude, Cursor and the rest.
+
+#### Related
+
+* [Share memory between ChatGPT and Claude](../../use-cases/share-memory-between-chatgpt-and-claude.md)
+* [Create a Personal Access Token](../../how-to/create-a-personal-access-token.md)
+* [Verify your MCP connection](../../how-to/verify-your-mcp-connection.md)
+* [Troubleshooting](../../reference/troubleshooting.md)

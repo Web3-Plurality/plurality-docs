@@ -30,3 +30,31 @@ Each guide takes about five minutes. Most use OAuth, so there are no API keys to
 | [Other MCP clients](other-mcp-clients.md)     | varies     | OAuth or PAT |
 
 > Want to know what's happening under the hood? See The [Plurality MCP Server.](../)
+
+### How do I connect any AI tool in three steps?
+
+1. **Copy the server URL:** `https://app.plurality.network/mcp`
+2. **Add it to your AI tool** as a custom connector or MCP server in the tool's settings.
+3. **Sign in** with OAuth, or use a [Personal Access Token](../../how-to/create-a-personal-access-token.md) for headless setups.
+
+Then [verify the connection](../../how-to/verify-your-mcp-connection.md).
+
+### Frequently asked questions
+
+#### Should I use OAuth or a Personal Access Token?
+
+Use OAuth for desktop apps and IDEs where a browser window can open. Use a PAT for headless agents, scripts, n8n flows, CI, and clients without OAuth support.
+
+#### Can I connect several tools at once?
+
+Yes. Each tool gets its own connection and access scope, and all of them read and write the same buckets.
+
+#### My tool is not listed. Can I still connect?
+
+Yes, if it supports streamable HTTP and OAuth 2.1 with Dynamic Client Registration, or a custom Authorization header. See [Other MCP clients](other-mcp-clients.md).
+
+### Related
+
+* [Supported AI clients](../../reference/supported-ai-clients.md)
+* [MCP tools reference](../../reference/mcp-tools.md)
+* [Use cases](../../use-cases/README.md)

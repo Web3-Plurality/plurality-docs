@@ -49,6 +49,34 @@ OCL has three pieces that build on each other:
 * **Want to try it now?** Jump to the [Quickstart](overview/quickstart.md) — five minutes to your first context-aware agent.
 * **Just interested in connecting MCP?** Jump to the relevant [guides](the-plurality-mcp-server/connect-your-agents-via-mcp/).
 
+## Explore the docs
+
+| Section | What you will find |
+| --- | --- |
+| [Concepts](concepts/README.md) | Memory buckets, permissions, portable AI memory |
+| [Use cases](use-cases/README.md) | Developers, marketers, consultants, agencies, teams, founders, students, AI workflows |
+| [How-to guides](how-to/README.md) | Create a bucket, control access, create a token, share, export |
+| [Reference](reference/README.md) | MCP tools, supported clients, troubleshooting, glossary |
+| [FAQ](faq.md) | Short answers to common questions |
+
+## Frequently asked questions
+
+#### What is Plurality?
+
+Plurality Network builds the Open Context Layer: a user-owned system that stores your context in encrypted memory buckets and shares it with the AI tools you choose.
+
+#### What is AI Context Flow?
+
+The product that makes memory buckets useful: [Memory Studio](ai-context-flow/memory-studio.md) plus a [browser extension](ai-context-flow/browser-extension.md) for ChatGPT, Claude, Gemini, Perplexity and Grok.
+
+#### Which AI tools work with Plurality?
+
+Through the MCP server: Claude, ChatGPT, Claude Code, Cursor, Windsurf, GitHub Copilot, LM Studio, Lovable, TypingMind, OpenClaw, Grok, n8n, Replit and other MCP clients. See [Supported AI clients](reference/supported-ai-clients.md).
+
+#### Who owns my context?
+
+You do. You decide which agent or person can access each bucket, and you can revoke access at any time. See [Permissions and privacy](concepts/permissions-and-privacy.md).
+
 ## Join Our Community
 
 Plurality has a healthy user and developer community. Here's how you can connect with us:

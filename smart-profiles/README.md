@@ -41,3 +41,8 @@ Users retain 100% ownership of their data. No platform owns, controls, or can ma
 #### Integration into Apps
 
 Smart Profiles are a decentralized login mechanism that can be integrated into any app. We cover the developer guides for its integration in the next sections.
+
+#### Related
+
+* [Smart Profiles vs memory buckets](smart-profiles-and-memory-buckets.md)
+* [Memory buckets](../concepts/memory-buckets.md)

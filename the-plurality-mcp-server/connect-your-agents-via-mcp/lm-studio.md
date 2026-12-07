@@ -52,3 +52,28 @@ If the model invokes `search_memory` and returns results, you're connected.
 **Model doesn't call tools even when enabled.** This is a model capability issue, not a connection issue. Some smaller models don't reliably call tools. Try Mistral, Llama 3.1+, or Qwen 2.5.
 
 **Tools fail with timeout.** Local models can be slow on tool calls. Increase the request timeout in LM Studio's developer settings.
+
+#### Example prompts
+
+* _"What's in my Plurality memory?"_
+* _"Search my notes bucket for the outline and expand section two."_
+
+#### Limitations
+
+* You need LM Studio 0.3.5 or later and a model with tool calling, such as Mistral, Llama 3.1+ or Qwen 2.5.
+* LM Studio connects with a Personal Access Token.
+
+#### Frequently asked questions
+
+**Which memory buckets can LM Studio see?** Only the buckets you permit for this connection. See [Choose what each AI can access](../../how-to/choose-what-each-ai-can-access.md).
+
+**Will context saved here show up in my other AI tools?** Yes. Every connected tool reads and writes the same buckets, so a memory saved from LM Studio is available in ChatGPT, Claude, Cursor and the rest.
+
+**Does my local model send my memory anywhere?** The model runs locally; it fetches from your buckets through the MCP server only what the connection is permitted to read.
+
+#### Related
+
+* [For developers](../../use-cases/for-developers.md)
+* [Permissions and privacy](../../concepts/permissions-and-privacy.md)
+* [Verify your MCP connection](../../how-to/verify-your-mcp-connection.md)
+* [Troubleshooting](../../reference/troubleshooting.md)

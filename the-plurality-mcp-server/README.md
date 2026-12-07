@@ -7,6 +7,17 @@ icon: link-simple
 
 > **TL;DR** The Plurality MCP Server exposes your memory buckets to any AI agent that speaks the Model Context Protocol. Connect once per tool, authenticate (via OAuth or a personal access token), and your context flows automatically (in both directions).
 
+### Quick facts
+
+| | |
+| --- | --- |
+| Server URL | `https://app.plurality.network/mcp` |
+| Transport | Streamable HTTP (remote, nothing to install for most clients) |
+| Authentication | OAuth 2.1 with Dynamic Client Registration, or a Personal Access Token |
+| Tools | 7 ([reference](../reference/mcp-tools.md)) |
+| Source code | [github.com/Web3-Plurality/plurality-mcp-server](https://github.com/Web3-Plurality/plurality-mcp-server) |
+| Listed on | Glama, mcpservers.org, mcp.so |
+
 ### What is MCP?
 
 The [Model Context Protocol](https://modelcontextprotocol.io) is an open standard, originally developed by Anthropic, for connecting AI models to external data and tools. Think of it as a universal adapter: any agent that speaks MCP can talk to any data source that speaks MCP, without custom integration work on either side.
@@ -119,3 +130,28 @@ Tokens (both OAuth and PAT) are cached locally by the client. Plurality never re
 ### Next Steps
 
 Check out guides for individual tools and the different MCP setups in the next section.&#x20;
+
+### Frequently asked questions
+
+#### Is the Plurality MCP server free?
+
+The product site says the MCP server is included on every plan, including Free.
+
+#### Which AI tools can connect?
+
+Claude, ChatGPT, Claude Code, Cursor, Windsurf, GitHub Copilot, LM Studio, Lovable, TypingMind, OpenClaw, Grok, n8n, Replit and any other client with streamable HTTP. See [Supported AI clients](../reference/supported-ai-clients.md).
+
+#### Can agents write to my memory, or only read?
+
+Both. Agents can save memories, save conversations and create buckets, within the permissions you set.
+
+#### Does Plurality see the credentials of my AI tools?
+
+No. Tokens are cached locally by the client, and Plurality never receives, stores or sees the credentials of the AI tools you connect.
+
+### Related
+
+* [Connect your agents via MCP](connect-your-agents-via-mcp/README.md)
+* [MCP tools reference](../reference/mcp-tools.md)
+* [Create a Personal Access Token](../how-to/create-a-personal-access-token.md)
+* [Troubleshooting](../reference/troubleshooting.md)
