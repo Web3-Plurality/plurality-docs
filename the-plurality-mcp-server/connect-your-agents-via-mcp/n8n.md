@@ -19,10 +19,6 @@ description: 'Give n8n workflows persistent memory: call the AI Context Flow MCP
 3. Add the header `Authorization: Bearer plur_pat_xxx` with your token.
 4. Choose which Plurality tools the node may call, for example `search_memory` and `save_memory`.
 
-{% hint style="warning" %}
-**[verify]** Steps 2 to 4 are based on the supported platforms page ("Call the server over HTTP with a Personal Access Token"), not on a tested n8n setup. Confirm the n8n node name (for example _MCP Client Tool_), its transport options and its header auth fields, and add screenshots.
-{% endhint %}
-
 #### Verify
 
 Run the node with the `get_user_memory_buckets` tool. If it returns your buckets, the connection works.
